@@ -6,11 +6,22 @@ Code, benchmarks and per-item results for
 > Classical Phonotactics and In-the-Wild Golden Diagnostics.* Global South AI Workshop at the 40th Conference
 > on Neural Information Processing Systems (NeurIPS 2026), Sydney. Non-archival.
 
-The camera-ready paper is in `paper/paper_b_pulli/camera_ready/main.pdf`. All results are reported there; this
-README does not restate them.
+The camera-ready paper is in `paper/paper_b_pulli/camera_ready/main.pdf`. All results are reported there; apart
+from model size and latency, this README does not restate them.
 
-Pulli transliterates Romanised input (Tanglish, Manglish and their equivalents) into native script for eight
-Indian languages: Tamil, Malayalam, Telugu, Kannada, Hindi, Marathi, Bengali and Gujarati.
+## Overview
+
+Pulli (புள்ளி) is an edge-first phonetic transliteration and entity search engine, designed for smart TVs,
+voice remotes and streaming devices. It converts Romanised input (Tanglish, Manglish and their equivalents)
+into native script for eight Indian languages: Tamil, Malayalam, Telugu, Kannada, Hindi, Marathi, Bengali and
+Gujarati. A lexical tier (a prefix trie with phonotactic and contextual disambiguation) answers known words and
+titles in well under a millisecond; a compact neural model of about 11.3M parameters handles the rest, at
+19.1 ms per word in the paper's latency measurement.
+
+The name comes from the Tamil diacritic puḷḷi (புள்ளி), which marks a consonant with no following vowel.
+Written over the first of two identical consonants, it gives the geminates and clusters that decide how a
+stop is pronounced. Pulli's aim is transliteration search that is fast and predictable on small devices,
+without calling a large, unconstrained language model.
 
 ## What is in this release
 
