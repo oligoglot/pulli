@@ -1,0 +1,2183 @@
+[
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "thalaivaa",
+  "proposed_target": "தலைவா",
+  "challenge": "Conversational Vocative",
+  "a0": "தலைவா",
+  "a1_mt": "தலைவா",
+  "a2_mt": "தலைவா"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "neraya",
+  "proposed_target": "நிறைய",
+  "challenge": "Colloquial Vowel Shift (e <-> i)",
+  "a0": "நேராய",
+  "a1_mt": "நேரயா",
+  "a2_mt": "நேராய"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "podunga",
+  "proposed_target": "போடுங்க",
+  "challenge": "Lossy Short/Long Vowel (o -> போ)",
+  "a0": "பொடுங்க",
+  "a1_mt": "பொடுங்க",
+  "a2_mt": "பொடுங்க"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "solren",
+  "proposed_target": "சொல்றேன்",
+  "challenge": "Conversational Present Verb",
+  "a0": "சோல்ரன்",
+  "a1_mt": "சொல்ரென்",
+  "a2_mt": "சோல்ரென்"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "engada",
+  "proposed_target": "எங்கடா",
+  "challenge": "Interrogative Vocative Particle",
+  "a0": "எங்கட",
+  "a1_mt": "எங்கடா",
+  "a2_mt": "எங்கட"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "sollitu",
+  "proposed_target": "சொல்லிட்டு",
+  "challenge": "Spoken Participle Gemination",
+  "a0": "சொல்லிட்டு",
+  "a1_mt": "சொல்லிட்டு",
+  "a2_mt": "சொல்லிட்டு"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "gommala",
+  "proposed_target": "கொம்மால",
+  "challenge": "Colloquial Slang Exclamation",
+  "a0": "கொம்மல",
+  "a1_mt": "கொம்மலா",
+  "a2_mt": "கோம்மலா"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "theriyala",
+  "proposed_target": "தெரியல",
+  "challenge": "Negative Colloquial Modal",
+  "a0": "தெரியல",
+  "a1_mt": "தெரியல",
+  "a2_mt": "தெரியல"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "kadaisila",
+  "proposed_target": "கடைசில",
+  "challenge": "Spoken Locative Contraction",
+  "a0": "கடைசில",
+  "a1_mt": "கடைசில",
+  "a2_mt": "கடைசில"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "saapda",
+  "proposed_target": "சாப்பிட",
+  "challenge": "Syncopated Spoken Infinitive",
+  "a0": "சாப்ட",
+  "a1_mt": "சாப்ட",
+  "a2_mt": "சாப்ட"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "vidamaten",
+  "proposed_target": "விடமாட்டேன்",
+  "challenge": "Negative Finite Verb",
+  "a0": "விடமதென்",
+  "a1_mt": "விடமாட்டன்",
+  "a2_mt": "விடமாட்டேன்"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "theedhum",
+  "proposed_target": "தீதும்",
+  "challenge": "Sangam Initial Voiceless Stop",
+  "a0": "தீதும்",
+  "a1_mt": "தீதும்",
+  "a2_mt": "தீதும்"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "nandrum",
+  "proposed_target": "நன்றும்",
+  "challenge": "Post-Nasal Mellinam Assimilation",
+  "a0": "நன்றும்",
+  "a1_mt": "நன்றும்",
+  "a2_mt": "நன்றும்"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "pirarthara",
+  "proposed_target": "பிறர்தர",
+  "challenge": "Sangam Minimal Pair Invariance",
+  "a0": "பிறர்தர",
+  "a1_mt": "பிறர்தர",
+  "a2_mt": "பிரார்த்தர"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "vaathiyaar",
+  "proposed_target": "வாத்தியார்",
+  "challenge": "Intervocalic Geminate Disambiguation",
+  "a0": "வாதியார்",
+  "a1_mt": "வாதியார்",
+  "a2_mt": "வாதியார்"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "vettukku",
+  "proposed_target": "வெட்டுக்கு",
+  "challenge": "Intra-family Short Vowel Invariance",
+  "a0": "வெட்டுக்கு",
+  "a1_mt": "வெட்டுக்கு",
+  "a2_mt": "வெட்டுக்கு"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "veettukku",
+  "proposed_target": "வீட்டுக்கு",
+  "challenge": "Intra-family Long Vowel Invariance",
+  "a0": "வீட்டுக்கு",
+  "a1_mt": "வீட்டுக்கு",
+  "a2_mt": "வீட்டுக்கு"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "automation",
+  "proposed_target": "ஆட்டோமேஷன்",
+  "challenge": "English Loanword Geminate",
+  "a0": "ஆட்டோமேஷன்",
+  "a1_mt": "ஆட்டோமேஷன்",
+  "a2_mt": "ஆட்டோமேஷன்"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "camera",
+  "proposed_target": "கேமரா",
+  "challenge": "English Loanword Vowel Quality",
+  "a0": "கேமரா",
+  "a1_mt": "கேமரா",
+  "a2_mt": "கேமரா"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "acting",
+  "proposed_target": "ஆக்டிங்",
+  "challenge": "Everyday Media Loanword",
+  "a0": "ஆக்டிங்",
+  "a1_mt": "ஆக்டிங்",
+  "a2_mt": "ஆக்டிங்"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "interview",
+  "proposed_target": "இன்டர்வியூ",
+  "challenge": "Everyday Media Loanword",
+  "a0": "இன்டர்வியூ",
+  "a1_mt": "இன்டர்வியூ",
+  "a2_mt": "இன்டர்வியூ"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "director",
+  "proposed_target": "டைரக்டர்",
+  "challenge": "Everyday Media Loanword",
+  "a0": "டைரக்டர்",
+  "a1_mt": "டைரக்டர்",
+  "a2_mt": "டைரக்டர்"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "super",
+  "proposed_target": "சூப்பர்",
+  "challenge": "Colloquial Loanword",
+  "a0": "சூப்பர்",
+  "a1_mt": "சூப்பர்",
+  "a2_mt": "சூப்பர்"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "semma",
+  "proposed_target": "செம்ம",
+  "challenge": "Colloquial Intensity Adjective",
+  "a0": "செம்மா",
+  "a1_mt": "செம்மா",
+  "a2_mt": "செம்மா"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "romba",
+  "proposed_target": "ரொம்ப",
+  "challenge": "Colloquial Adverb",
+  "a0": "ரோம்பா",
+  "a1_mt": "ரோம்பா",
+  "a2_mt": "ரோம்பா"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "verithanam",
+  "proposed_target": "வெறித்தனம்",
+  "challenge": "Colloquial Social Media Slang",
+  "a0": "வெறிதனம்",
+  "a1_mt": "வெறிதனம்",
+  "a2_mt": "வெறித்தனம்"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "sambavam",
+  "proposed_target": "சம்பவம்",
+  "challenge": "Colloquial Pop-culture Noun",
+  "a0": "சம்பவம்",
+  "a1_mt": "சம்பவம்",
+  "a2_mt": "சம்பவம்"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "marana",
+  "proposed_target": "மரண",
+  "challenge": "Colloquial Intensity Prefix",
+  "a0": "மரண",
+  "a1_mt": "மரண",
+  "a2_mt": "மரண"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "thalaivar",
+  "proposed_target": "தலைவர்",
+  "challenge": "Honorific Title",
+  "a0": "தலைவர்",
+  "a1_mt": "தலைவர்",
+  "a2_mt": "தலைவர்"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "irukku",
+  "proposed_target": "இருக்கு",
+  "challenge": "Stative Copula Verb",
+  "a0": "இருக்கு",
+  "a1_mt": "இருக்கு",
+  "a2_mt": "இருக்கு"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "irukken",
+  "proposed_target": "இருக்கேன்",
+  "challenge": "First Person Stative Verb",
+  "a0": "இருக்கென்",
+  "a1_mt": "இருக்கென்",
+  "a2_mt": "இருக்கென்"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "irukanga",
+  "proposed_target": "இருக்காங்க",
+  "challenge": "Third Person Plural Verb",
+  "a0": "இருகங்க",
+  "a1_mt": "இருகங்க",
+  "a2_mt": "இருகாங்க"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "panunga",
+  "proposed_target": "பண்ணுங்க",
+  "challenge": "Imperative Colloquial Verb",
+  "a0": "பணுங்க",
+  "a1_mt": "பனுங்க",
+  "a2_mt": "பணுங்க"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "pesunga",
+  "proposed_target": "பேசுங்க",
+  "challenge": "Imperative Colloquial Verb",
+  "a0": "பேசுங்க",
+  "a1_mt": "பேசுங்கா",
+  "a2_mt": "பேசுங்க"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "paathu",
+  "proposed_target": "பார்த்து",
+  "challenge": "Spoken Participle",
+  "a0": "பாது",
+  "a1_mt": "பாது",
+  "a2_mt": "பாது"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "vanthu",
+  "proposed_target": "வந்து",
+  "challenge": "Post-nasal Dental Participle",
+  "a0": "வந்து",
+  "a1_mt": "வந்து",
+  "a2_mt": "வந்து"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "vandhu",
+  "proposed_target": "வந்து",
+  "challenge": "Post-nasal Voiced Spelling Variant",
+  "a0": "வந்து",
+  "a1_mt": "வந்து",
+  "a2_mt": "வந்து"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "chennai",
+  "proposed_target": "சென்னை",
+  "challenge": "Major Indic Toponym",
+  "a0": "சென்னை",
+  "a1_mt": "சென்னை",
+  "a2_mt": "சென்னை"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "madurai",
+  "proposed_target": "மதுரை",
+  "challenge": "Major Indic Toponym",
+  "a0": "மதுரை",
+  "a1_mt": "மதுரை",
+  "a2_mt": "மதுரை"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "coimbatore",
+  "proposed_target": "கோயம்புத்தூர்",
+  "challenge": "Anglicized Toponym Mapping",
+  "a0": "கோயிம்பேட்டோர்",
+  "a1_mt": "காய்ம்பேட்டர்",
+  "a2_mt": "கொயிம்பட்டோர்"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "thiruvalluvar",
+  "proposed_target": "திருவள்ளுவர்",
+  "challenge": "Classical Named Entity",
+  "a0": "திருவல்லுவர்",
+  "a1_mt": "திருவள்ளுவர்",
+  "a2_mt": "திருவள்ளுவர்"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "kamban",
+  "proposed_target": "கம்பன்",
+  "challenge": "Classical Named Entity",
+  "a0": "கம்பன்",
+  "a1_mt": "கம்பன்",
+  "a2_mt": "கம்பன்"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "bharathiyar",
+  "proposed_target": "பாரதியார்",
+  "challenge": "Modern Classical Poet",
+  "a0": "பாரதியார்",
+  "a1_mt": "பாரதியார்",
+  "a2_mt": "பாரதியார்"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "azhagu",
+  "proposed_target": "அழகு",
+  "challenge": "Retroflex Approximant (zh)",
+  "a0": "அழகு",
+  "a1_mt": "அழகு",
+  "a2_mt": "அழகு"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "tamizh",
+  "proposed_target": "தமிழ்",
+  "challenge": "Language Endonym (zh)",
+  "a0": "தமிழ்",
+  "a1_mt": "தமிழ்",
+  "a2_mt": "தமிழ்"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "kavithai",
+  "proposed_target": "கவிதை",
+  "challenge": "Intervocalic Voicing (th -> த)",
+  "a0": "கவிதை",
+  "a1_mt": "கவிதை",
+  "a2_mt": "கவிதை"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "singam",
+  "proposed_target": "சிங்கம்",
+  "challenge": "Post-nasal Velar Voicing (ng -> ங்க)",
+  "a0": "சிங்கம்",
+  "a1_mt": "சிங்கம்",
+  "a2_mt": "சிங்கம்"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "panju",
+  "proposed_target": "பஞ்சு",
+  "challenge": "Post-nasal Palatal Voicing (nj -> ஞ்ச)",
+  "a0": "பஞ்சு",
+  "a1_mt": "பஞ்சு",
+  "a2_mt": "பஞ்சு"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "kangal",
+  "proposed_target": "கண்கள்",
+  "challenge": "Retroflex Nasal Plural (ngal)",
+  "a0": "கண்கள்",
+  "a1_mt": "கங்கல்",
+  "a2_mt": "கண்கள்"
+ },
+ {
+  "lang_code": "ta-IN",
+  "lang_iso": "tam",
+  "roman": "nandri",
+  "proposed_target": "நன்றி",
+  "challenge": "Alveolar Stop-Nasal (ndri)",
+  "a0": "நன்றி",
+  "a1_mt": "நன்றி",
+  "a2_mt": "நன்றி"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "lalettan",
+  "proposed_target": "ലാലേട്ടൻ",
+  "challenge": "Honorific Geminate Contraction",
+  "a0": "ലാലേട്ടൻ",
+  "a1_mt": "ലാലെട്ടൻ",
+  "a2_mt": "ലലേട്ടൻ"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "mammookka",
+  "proposed_target": "മമ്മൂക്ക",
+  "challenge": "Honorific Retroflex Geminate",
+  "a0": "മമ്മൂക്ക",
+  "a1_mt": "മമ്മൂക്ക",
+  "a2_mt": "മമ്മൂക്ക"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "adipoli",
+  "proposed_target": "അടിപൊളി",
+  "challenge": "Colloquial Approval Slang",
+  "a0": "അടിപൊളി",
+  "a1_mt": "അടിപൊളി",
+  "a2_mt": "അടിപൊളി"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "polichu",
+  "proposed_target": "പൊളിച്ചു",
+  "challenge": "Palatal Geminate Past Verb",
+  "a0": "പൊളിച്ചു",
+  "a1_mt": "പൊളിച്ചു",
+  "a2_mt": "പൊളിച്ചു"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "aanu",
+  "proposed_target": "ആണ്",
+  "challenge": "Spoken Copula (aanu)",
+  "a0": "ആണ്",
+  "a1_mt": "ആണ്",
+  "a2_mt": "ആണ്"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "aano",
+  "proposed_target": "ആണോ",
+  "challenge": "Interrogative Copula",
+  "a0": "ആനോ",
+  "a1_mt": "ആനോ",
+  "a2_mt": "ആനോ"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "undu",
+  "proposed_target": "ഉണ്ട്",
+  "challenge": "Existential Copula",
+  "a0": "ഉണ്ട്",
+  "a1_mt": "ഉണ്ട്",
+  "a2_mt": "ഉണ്ട്"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "undo",
+  "proposed_target": "ഉണ്ടോ",
+  "challenge": "Interrogative Existential",
+  "a0": "യുണ്ടോ",
+  "a1_mt": "ഉണ്ടോ",
+  "a2_mt": "ഉണ്ടോ"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "illa",
+  "proposed_target": "ഇല്ല",
+  "challenge": "Negative Particle",
+  "a0": "ഇല്ല",
+  "a1_mt": "ഇല്ല",
+  "a2_mt": "ഇല്ല"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "engil",
+  "proposed_target": "എങ്കിൽ",
+  "challenge": "Conditional Conjunction",
+  "a0": "എങ്കിൽ",
+  "a1_mt": "എങ്കിൽ",
+  "a2_mt": "എങ്കിൽ"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "ente",
+  "proposed_target": "എന്റെ",
+  "challenge": "Genitive Pronoun (nte)",
+  "a0": "എന്റെ",
+  "a1_mt": "എന്റെ",
+  "a2_mt": "എന്റെ"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "njan",
+  "proposed_target": "ഞാൻ",
+  "challenge": "First Person Pronoun (Palatal Nasal)",
+  "a0": "ഞാൻ",
+  "a1_mt": "ഞാൻ",
+  "a2_mt": "ഞാൻ"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "ippol",
+  "proposed_target": "ഇപ്പോൾ",
+  "challenge": "Temporal Adverb",
+  "a0": "ഇപ്പോൾ",
+  "a1_mt": "ഇപ്പോൾ",
+  "a2_mt": "ഇപ്പോൾ"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "ippo",
+  "proposed_target": "ഇപ്പോ",
+  "challenge": "Colloquial Temporal Adverb",
+  "a0": "ഇപ്പോ",
+  "a1_mt": "ഇപ്പോ",
+  "a2_mt": "ഇപ്പോ"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "appol",
+  "proposed_target": "അപ്പോൾ",
+  "challenge": "Temporal Adverb",
+  "a0": "അപ്പോൾ",
+  "a1_mt": "അപ്പോൾ",
+  "a2_mt": "അപ്പോൾ"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "kollam",
+  "proposed_target": [
+   "കൊള്ളാം",
+   "കൊല്ലം"
+  ],
+  "challenge": "Approval Particle / Toponym / Year",
+  "a0": "കൊല്ലം",
+  "a1_mt": "കൊല്ലം",
+  "a2_mt": "കൊല്ലം"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "cheyyaam",
+  "proposed_target": "ചെയ്യാം",
+  "challenge": "Optative Modal Verb",
+  "a0": "ചെയ്യാം",
+  "a1_mt": "ചെയ്യാം",
+  "a2_mt": "ചെയ്യാം"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "pokaam",
+  "proposed_target": "പോകാം",
+  "challenge": "Optative Modal Verb",
+  "a0": "പോകാം",
+  "a1_mt": "പോകാം",
+  "a2_mt": "പോകാം"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "pokunno",
+  "proposed_target": "പോകുന്നോ",
+  "challenge": "Interrogative Present Verb",
+  "a0": "പോകുന്നോ",
+  "a1_mt": "പോകുന്നോ",
+  "a2_mt": "പോകുന്നോ"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "varaan",
+  "proposed_target": "വരാൻ",
+  "challenge": "Infinitive Verb",
+  "a0": "വരാൻ",
+  "a1_mt": "വരാൻ",
+  "a2_mt": "വരാൻ"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "namaskaram",
+  "proposed_target": "നമസ്കാരം",
+  "challenge": "Formal Greeting",
+  "a0": "നമസ്കാരം",
+  "a1_mt": "നമസ്കാരം",
+  "a2_mt": "നമസ്കാരം"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "sughamaano",
+  "proposed_target": "സുഖമാണോ",
+  "challenge": "Conversational Inquiry",
+  "a0": "സുഖമാണോ",
+  "a1_mt": "സുഖമാണോ",
+  "a2_mt": "സുഖമാണോ"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "visheshangal",
+  "proposed_target": "വിശേഷങ്ങൾ",
+  "challenge": "Conversational Noun",
+  "a0": "വിശേഷങ്ങൾ",
+  "a1_mt": "വിശേഷങ്ങൾ",
+  "a2_mt": "വിശേഷങ്ങൾ"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "manichitrathazhu",
+  "proposed_target": "മണിച്ചിത്രത്താഴ്",
+  "challenge": "Iconic Film / Compound",
+  "a0": "മണിചിത്രത്തഴ്",
+  "a1_mt": "മണിചിത്രത്തഴ്",
+  "a2_mt": "മണിചിത്രത്താഴ്"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "thiruvananthapuram",
+  "proposed_target": "തിരുവനന്തപുരം",
+  "challenge": "Major Capital Toponym",
+  "a0": "തിരുവനന്തപുരം",
+  "a1_mt": "തിരുവനന്തപുരം",
+  "a2_mt": "തിരുവനന്തപുരം"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "kochi",
+  "proposed_target": "കൊച്ചി",
+  "challenge": "Major Toponym",
+  "a0": "കൊച്ചി",
+  "a1_mt": "കൊച്ചി",
+  "a2_mt": "കൊച്ചി"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "kozhikode",
+  "proposed_target": "കോഴിക്കോട്",
+  "challenge": "Major Toponym (zh/d)",
+  "a0": "കോഴിക്കോട്",
+  "a1_mt": "കോഴിക്കോട്",
+  "a2_mt": "കോഴിക്കോട്"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "keralam",
+  "proposed_target": "കേരളം",
+  "challenge": "State Endonym",
+  "a0": "കേരളം",
+  "a1_mt": "കേരളം",
+  "a2_mt": "കേരളം"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "malayalam",
+  "proposed_target": "മലയാളം",
+  "challenge": "Language Endonym",
+  "a0": "മലയാളം",
+  "a1_mt": "മലയാളം",
+  "a2_mt": "മലയാളം"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "chiri",
+  "proposed_target": "ചിരി",
+  "challenge": "Initial Palatal Stop",
+  "a0": "ചിരി",
+  "a1_mt": "ചിരി",
+  "a2_mt": "ചിരി"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "kandu",
+  "proposed_target": "കണ്ടു",
+  "challenge": "Retroflex Post-nasal Stop",
+  "a0": "കണ്ട്",
+  "a1_mt": "കണ്ടു",
+  "a2_mt": "കണ്ടു"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "thangam",
+  "proposed_target": "തങ്കം",
+  "challenge": "Velar Post-nasal Stop",
+  "a0": "തങ്കം",
+  "a1_mt": "തങ്ങം",
+  "a2_mt": "തങ്കം"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "nanni",
+  "proposed_target": "നന്ദി",
+  "challenge": "Alveolar Geminate / Thanks",
+  "a0": "നന്നി",
+  "a1_mt": "നന്നി",
+  "a2_mt": "നന്നി"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "kambani",
+  "proposed_target": "കമ്പനി",
+  "challenge": "Bilabial Post-nasal Stop (Company/Friends)",
+  "a0": "കമ്പനി",
+  "a1_mt": "കമ്പനി",
+  "a2_mt": "കമ്പനി"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "appam",
+  "proposed_target": "അപ്പം",
+  "challenge": "Bilabial Geminate Stop",
+  "a0": "അപ്പം",
+  "a1_mt": "അപ്പം",
+  "a2_mt": "അപ്പം"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "kettu",
+  "proposed_target": "കെട്ട്",
+  "challenge": "Retroflex Geminate Stop",
+  "a0": "കെട്ടു",
+  "a1_mt": "കെട്ടു",
+  "a2_mt": "കെട്ടു"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "super",
+  "proposed_target": "സൂപ്പർ",
+  "challenge": "Loanword",
+  "a0": "സൂപ്പർ",
+  "a1_mt": "സൂപ്പർ",
+  "a2_mt": "സൂപ്പർ"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "acting",
+  "proposed_target": "ആക്ടിംഗ്",
+  "challenge": "Loanword",
+  "a0": "ആക്ടിംഗ്",
+  "a1_mt": "ആക്ടിംഗ്",
+  "a2_mt": "ആക്ടിംഗ്"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "dislike",
+  "proposed_target": "ഡിസ്‌ലൈക്ക്",
+  "challenge": "YouTube Code-Mixed Term",
+  "a0": "ഡിസ്ലൈക്ക്",
+  "a1_mt": "ഡിസ്ലൈക്ക്",
+  "a2_mt": "ഡിസ്ലൈക്ക്"
+ },
+ {
+  "lang_code": "ml-IN",
+  "lang_iso": "mal",
+  "roman": "trailer",
+  "proposed_target": "ട്രെയിലർ",
+  "challenge": "Media Loanword",
+  "a0": "ട്രെയിലർ",
+  "a1_mt": "ട്രെയിലർ",
+  "a2_mt": "ട്രെയിലർ"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "hain",
+  "proposed_target": "हैं",
+  "challenge": "Plural Copula Anusvara",
+  "a0": "हैन",
+  "a1_mt": "हैन",
+  "a2_mt": "हैन"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "hai",
+  "proposed_target": "है",
+  "challenge": "Singular Copula",
+  "a0": "है",
+  "a1_mt": "हाई",
+  "a2_mt": "है"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "mein",
+  "proposed_target": "में",
+  "challenge": "Postposition Vowel Nasalization",
+  "a0": "मेन",
+  "a1_mt": "मेन",
+  "a2_mt": "में"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "nahin",
+  "proposed_target": "नहीं",
+  "challenge": "Negative Particle Coda Nasalization",
+  "a0": "नहीं",
+  "a1_mt": "नाहिन",
+  "a2_mt": "नाहिन"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "kyun",
+  "proposed_target": [
+   "क्यों",
+   "क्यूं"
+  ],
+  "challenge": "Interrogative Vowel Nasalisation (Formal/Informal)",
+  "a0": "क्यून",
+  "a1_mt": "क्यून",
+  "a2_mt": "क्यून"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "karein",
+  "proposed_target": "करें",
+  "challenge": "Optative Verb Nasalization",
+  "a0": "करें",
+  "a1_mt": "करें",
+  "a2_mt": "करें"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "aayein",
+  "proposed_target": "आएं",
+  "challenge": "Polite Imperative Nasalization",
+  "a0": "आयें",
+  "a1_mt": "आयें",
+  "a2_mt": "आयें"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "yahan",
+  "proposed_target": "यहाँ",
+  "challenge": "Candrabindu Locative Adverb",
+  "a0": "यहन",
+  "a1_mt": "यहान",
+  "a2_mt": "यहान"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "vahan",
+  "proposed_target": "वहाँ",
+  "challenge": "Candrabindu Locative Adverb",
+  "a0": "वहन",
+  "a1_mt": "वहन",
+  "a2_mt": "वाहन"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "kahan",
+  "proposed_target": "कहाँ",
+  "challenge": "Candrabindu Interrogative",
+  "a0": "कहन",
+  "a1_mt": "कहान",
+  "a2_mt": "कहान"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "jahan",
+  "proposed_target": "जहाँ",
+  "challenge": "Candrabindu Relative Adverb",
+  "a0": "जहां",
+  "a1_mt": "जहान",
+  "a2_mt": "जहान"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "zindagi",
+  "proposed_target": "ज़िंदगी",
+  "challenge": "Perso-Arabic Nuqta (z)",
+  "a0": "जिंदगी",
+  "a1_mt": "ज़िंदगी",
+  "a2_mt": "ज़िंदगी"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "zarurat",
+  "proposed_target": "ज़रूरत",
+  "challenge": "Perso-Arabic Nuqta (z)",
+  "a0": "ज़रुरत",
+  "a1_mt": "जरूरत",
+  "a2_mt": "जरुरत"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "film",
+  "proposed_target": "फ़िल्म",
+  "challenge": "Perso-Arabic Nuqta (f)",
+  "a0": "फिल्म",
+  "a1_mt": "फिल्म",
+  "a2_mt": "फिल्म"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "safal",
+  "proposed_target": "सफ़ल",
+  "challenge": "Perso-Arabic Nuqta (f)",
+  "a0": "सफल",
+  "a1_mt": "सफल",
+  "a2_mt": "सफल"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "khabar",
+  "proposed_target": "ख़बर",
+  "challenge": "Perso-Arabic Nuqta (kh)",
+  "a0": "खबर",
+  "a1_mt": "खबर",
+  "a2_mt": "खबर"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "khuda",
+  "proposed_target": "ख़ुदा",
+  "challenge": "Perso-Arabic Nuqta (kh)",
+  "a0": "खुड़ा",
+  "a1_mt": "खुदा",
+  "a2_mt": "खुदा"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "qanoon",
+  "proposed_target": "क़ानून",
+  "challenge": "Perso-Arabic Nuqta (q)",
+  "a0": "क़ानून",
+  "a1_mt": "क़ानून",
+  "a2_mt": "क़ानून"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "accha",
+  "proposed_target": "अच्छा",
+  "challenge": "Affricate Geminate Aspirate",
+  "a0": "अच्चा",
+  "a1_mt": "अच्चा",
+  "a2_mt": "अच्छा"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "achha",
+  "proposed_target": "अच्छा",
+  "challenge": "Spelling Variant Aspirate",
+  "a0": "अछा",
+  "a1_mt": "अछा",
+  "a2_mt": "अछा"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "bahut",
+  "proposed_target": "बहुत",
+  "challenge": "High-Frequency Adverb",
+  "a0": "बहुत",
+  "a1_mt": "बहुत",
+  "a2_mt": "बहुत"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "bohot",
+  "proposed_target": [
+   "बहुत",
+   "बोहोत"
+  ],
+  "challenge": "Spoken Lowering Vowel Variant",
+  "a0": "बोहोत",
+  "a1_mt": "बोहोट",
+  "a2_mt": "बोहोट"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "shukriya",
+  "proposed_target": "शुक्रिया",
+  "challenge": "Everyday Courtesy",
+  "a0": "शुक्रिया",
+  "a1_mt": "शुक्रिया",
+  "a2_mt": "शुक्रिया"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "dhanyawad",
+  "proposed_target": "धन्यवाद",
+  "challenge": "Formal Thanks (dh/y)",
+  "a0": "धान्यवाद",
+  "a1_mt": "धन्यावाद",
+  "a2_mt": "धान्यवाद"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "namaste",
+  "proposed_target": "नमस्ते",
+  "challenge": "Universal Greeting",
+  "a0": "नमस्ते",
+  "a1_mt": "नमस्ते",
+  "a2_mt": "नमस्ते"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "namaskar",
+  "proposed_target": "नमस्कार",
+  "challenge": "Formal Greeting",
+  "a0": "नमस्कार",
+  "a1_mt": "नमस्कर",
+  "a2_mt": "नमस्कार"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "aap",
+  "proposed_target": "आप",
+  "challenge": "Honorific Second Person",
+  "a0": "एएपी",
+  "a1_mt": "आप",
+  "a2_mt": "आप"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "kaise",
+  "proposed_target": "कैसे",
+  "challenge": "Interrogative Pronoun",
+  "a0": "कैसे",
+  "a1_mt": "कैसे",
+  "a2_mt": "कैसे"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "dilli",
+  "proposed_target": "दिल्ली",
+  "challenge": "Capital Toponym",
+  "a0": "डिल्ली",
+  "a1_mt": "दिल्ली",
+  "a2_mt": "दिल्ली"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "mumbai",
+  "proposed_target": "मुंबई",
+  "challenge": "Major Toponym Anusvara",
+  "a0": "मुम्बई",
+  "a1_mt": "मुंबई",
+  "a2_mt": "मुम्बई"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "bhai",
+  "proposed_target": "भाई",
+  "challenge": "Aspirated Bilabial Stop (bh)",
+  "a0": "भाई",
+  "a1_mt": "भाई",
+  "a2_mt": "भाई"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "dost",
+  "proposed_target": "दोस्त",
+  "challenge": "Dental S-cluster Noun",
+  "a0": "डोस्ट",
+  "a1_mt": "डॉस्ट",
+  "a2_mt": "डोस्ट"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "pyaar",
+  "proposed_target": "प्यार",
+  "challenge": "Semivowel Cluster Noun",
+  "a0": "प्यार",
+  "a1_mt": "प्यार",
+  "a2_mt": "प्यार"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "chand",
+  "proposed_target": "चाँद",
+  "challenge": "CDIAL *candrá- Etymon (Nasal)",
+  "a0": "चंद",
+  "a1_mt": "चंद",
+  "a2_mt": "चंद"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "dant",
+  "proposed_target": "दांत",
+  "challenge": "CDIAL *dánta- Etymon (Nasal)",
+  "a0": "डांट",
+  "a1_mt": "डांट",
+  "a2_mt": "डांट"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "aankh",
+  "proposed_target": "आंख",
+  "challenge": "CDIAL *akṣí- Etymon (Nasal)",
+  "a0": "आंख",
+  "a1_mt": "आँख",
+  "a2_mt": "आंख"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "gaav",
+  "proposed_target": "गाँव",
+  "challenge": "CDIAL *grā́ma- Etymon (Nasal)",
+  "a0": "गाव",
+  "a1_mt": "गाव",
+  "a2_mt": "गाव"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "paav",
+  "proposed_target": "पाँव",
+  "challenge": "CDIAL *pāda- Etymon (Nasal)",
+  "a0": "पाव",
+  "a1_mt": "पाव",
+  "a2_mt": "पाव"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "raat",
+  "proposed_target": "रात",
+  "challenge": "CDIAL *rā́tri- Etymon",
+  "a0": "रात",
+  "a1_mt": "रात",
+  "a2_mt": "रात"
+ },
+ {
+  "lang_code": "hi-IN",
+  "lang_iso": "hin",
+  "roman": "ghar",
+  "proposed_target": "घर",
+  "challenge": "CDIAL *gṛhá- Etymon",
+  "a0": "घर",
+  "a1_mt": "घर",
+  "a2_mt": "घर"
+ },
+ {
+  "lang_code": "bn-IN",
+  "lang_iso": "ben",
+  "roman": "nomoshkar",
+  "proposed_target": "নমস্কার",
+  "challenge": "Iconic Bengali Vowel-Rounded Greeting",
+  "a0": "নমস্কার",
+  "a1_mt": "নমস্কার",
+  "a2_mt": "নমস্কার"
+ },
+ {
+  "lang_code": "bn-IN",
+  "lang_iso": "ben",
+  "roman": "namaskar",
+  "proposed_target": "নমস্কার",
+  "challenge": "Pan-Indic Spelling Robustness",
+  "a0": "নমস্কার",
+  "a1_mt": "নামাসকর",
+  "a2_mt": "নমস্কার"
+ },
+ {
+  "lang_code": "bn-IN",
+  "lang_iso": "ben",
+  "roman": "shonar",
+  "proposed_target": "সোনার",
+  "challenge": "Inherent Vowel Shift (shonar bangla)",
+  "a0": "শোনার",
+  "a1_mt": "শোনার",
+  "a2_mt": "শোনার"
+ },
+ {
+  "lang_code": "bn-IN",
+  "lang_iso": "ben",
+  "roman": "bhalobashi",
+  "proposed_target": "ভালোবাসি",
+  "challenge": "Affectionate Verb (Native sh / তালব্য শ)",
+  "a0": "ভালবাসী",
+  "a1_mt": "ভালোবাসী",
+  "a2_mt": "ভালোবাসী"
+ },
+ {
+  "lang_code": "bn-IN",
+  "lang_iso": "ben",
+  "roman": "bhalobasi",
+  "proposed_target": "ভালোবাসি",
+  "challenge": "Colloquial Sibilant Variant (s -> sh)",
+  "a0": "ভালবাসী",
+  "a1_mt": "ভালোবাসী",
+  "a2_mt": "ভালোবাসী"
+ },
+ {
+  "lang_code": "bn-IN",
+  "lang_iso": "ben",
+  "roman": "achhen",
+  "proposed_target": "আছেন",
+  "challenge": "Honorific Present Copula",
+  "a0": "আছেন",
+  "a1_mt": "আছেন",
+  "a2_mt": "আছেন"
+ },
+ {
+  "lang_code": "bn-IN",
+  "lang_iso": "ben",
+  "roman": "kemon",
+  "proposed_target": "কেমন",
+  "challenge": "Interrogative (/o/ Vowel)",
+  "a0": "কেমন",
+  "a1_mt": "কেমন",
+  "a2_mt": "কেমন"
+ },
+ {
+  "lang_code": "bn-IN",
+  "lang_iso": "ben",
+  "roman": "kolkata",
+  "proposed_target": "কলকাতা",
+  "challenge": "Major Toponym",
+  "a0": "কলকাতা",
+  "a1_mt": "কলকাটা",
+  "a2_mt": "কলকাতা"
+ },
+ {
+  "lang_code": "bn-IN",
+  "lang_iso": "ben",
+  "roman": "bangla",
+  "proposed_target": "বাংলা",
+  "challenge": "Language Endonym",
+  "a0": "বাংলা",
+  "a1_mt": "বাঙ্গলা",
+  "a2_mt": "বাংলা"
+ },
+ {
+  "lang_code": "bn-IN",
+  "lang_iso": "ben",
+  "roman": "rabindranath",
+  "proposed_target": "রবীন্দ্রনাথ",
+  "challenge": "Iconic Named Entity (Robindronath)",
+  "a0": "রবীন্দ্রনাথ",
+  "a1_mt": "রবীন্দ্রনাথ",
+  "a2_mt": "রবীন্দ্রনাথ"
+ },
+ {
+  "lang_code": "bn-IN",
+  "lang_iso": "ben",
+  "roman": "dhonnobad",
+  "proposed_target": "ধন্যবাদ",
+  "challenge": "Bengali Inherent Vowel /o/ Thanks (Dhonyobaad)",
+  "a0": "ধন্যবাদ",
+  "a1_mt": "ধন্যবাদ",
+  "a2_mt": "ধন্যবাদ"
+ },
+ {
+  "lang_code": "bn-IN",
+  "lang_iso": "ben",
+  "roman": "shobai",
+  "proposed_target": "সবাই",
+  "challenge": "Collective Pronoun",
+  "a0": "শোবাই",
+  "a1_mt": "শোবাই",
+  "a2_mt": "শোবাই"
+ },
+ {
+  "lang_code": "bn-IN",
+  "lang_iso": "ben",
+  "roman": "ekhon",
+  "proposed_target": "এখন",
+  "challenge": "Temporal Adverb",
+  "a0": "এখন",
+  "a1_mt": "এখন",
+  "a2_mt": "এখন"
+ },
+ {
+  "lang_code": "bn-IN",
+  "lang_iso": "ben",
+  "roman": "protidin",
+  "proposed_target": "প্রতিদিন",
+  "challenge": "Compound Temporal Adverb",
+  "a0": "প্রতিদিন",
+  "a1_mt": "প্রতিদিন",
+  "a2_mt": "প্রতিদিন"
+ },
+ {
+  "lang_code": "bn-IN",
+  "lang_iso": "ben",
+  "roman": "shobdo",
+  "proposed_target": "শব্দ",
+  "challenge": "Sibilant Cluster Noun",
+  "a0": "শব্দ",
+  "a1_mt": "শব্দ",
+  "a2_mt": "শব্দ"
+ },
+ {
+  "lang_code": "bn-IN",
+  "lang_iso": "ben",
+  "roman": "onek",
+  "proposed_target": "অনেক",
+  "challenge": "Inherent Vowel Quantifier",
+  "a0": "অনেক",
+  "a1_mt": "অনেক",
+  "a2_mt": "অনেক"
+ },
+ {
+  "lang_code": "bn-IN",
+  "lang_iso": "ben",
+  "roman": "chand",
+  "proposed_target": "চাঁদ",
+  "challenge": "CDIAL Root (Candrabindu Nasalization)",
+  "a0": "চাঁদ",
+  "a1_mt": "চাঁদ",
+  "a2_mt": "চাঁদ"
+ },
+ {
+  "lang_code": "bn-IN",
+  "lang_iso": "ben",
+  "roman": "agun",
+  "proposed_target": "আগুন",
+  "challenge": "CDIAL *agní- Root (a/aa Initial)",
+  "a0": "আগুন",
+  "a1_mt": "আগুন",
+  "a2_mt": "আগুন"
+ },
+ {
+  "lang_code": "bn-IN",
+  "lang_iso": "ben",
+  "roman": "dudh",
+  "proposed_target": "দুধ",
+  "challenge": "CDIAL *dūgdha- Root",
+  "a0": "দুধ",
+  "a1_mt": "দুধ",
+  "a2_mt": "দুধ"
+ },
+ {
+  "lang_code": "bn-IN",
+  "lang_iso": "ben",
+  "roman": "bhalo",
+  "proposed_target": "ভালো",
+  "challenge": "Common Adjective",
+  "a0": "ভালো",
+  "a1_mt": "ভালো",
+  "a2_mt": "ভালো"
+ },
+ {
+  "lang_code": "te-IN",
+  "lang_iso": "tel",
+  "roman": "baahubali",
+  "proposed_target": "బాహుబలి",
+  "challenge": "Aspirated Stop + Iconic Name",
+  "a0": "బాహుబలి",
+  "a1_mt": "బాహుబలి",
+  "a2_mt": "బాహుబలి"
+ },
+ {
+  "lang_code": "te-IN",
+  "lang_iso": "tel",
+  "roman": "bagundi",
+  "proposed_target": "బాగుంది",
+  "challenge": "Conversational Stative Verb",
+  "a0": "బాగుంది",
+  "a1_mt": "బాగుంది",
+  "a2_mt": "బాగుంది"
+ },
+ {
+  "lang_code": "te-IN",
+  "lang_iso": "tel",
+  "roman": "namaskaram",
+  "proposed_target": "నమస్కారం",
+  "challenge": "Formal Greeting",
+  "a0": "నమస్కారం",
+  "a1_mt": "నమస్కారం",
+  "a2_mt": "నమస్కారం"
+ },
+ {
+  "lang_code": "te-IN",
+  "lang_iso": "tel",
+  "roman": "ela",
+  "proposed_target": "ఎలా",
+  "challenge": "Short Dravidian /e/ Interrogative",
+  "a0": "ఎలా",
+  "a1_mt": "ఎలా",
+  "a2_mt": "ఎలా"
+ },
+ {
+  "lang_code": "te-IN",
+  "lang_iso": "tel",
+  "roman": "unnaru",
+  "proposed_target": "ఉన్నారు",
+  "challenge": "Honorific Present Verb",
+  "a0": "ఉన్నారు",
+  "a1_mt": "ఉన్నారు",
+  "a2_mt": "ఉన్నారు"
+ },
+ {
+  "lang_code": "te-IN",
+  "lang_iso": "tel",
+  "roman": "dhanyavaadalu",
+  "proposed_target": "ధన్యవాదాలు",
+  "challenge": "Formal Plural Thanks",
+  "a0": "ధన్యవాదలు",
+  "a1_mt": "ధన్యవాదలు",
+  "a2_mt": "ధన్యవాదలు"
+ },
+ {
+  "lang_code": "te-IN",
+  "lang_iso": "tel",
+  "roman": "hyderabad",
+  "proposed_target": "హైదరాబాద్",
+  "challenge": "Major Capital Toponym",
+  "a0": "హైదరాబాద్",
+  "a1_mt": "హైదరాబాద్",
+  "a2_mt": "హైదరాబాద్"
+ },
+ {
+  "lang_code": "te-IN",
+  "lang_iso": "tel",
+  "roman": "andhra",
+  "proposed_target": "ఆంధ్ర",
+  "challenge": "State Endonym (ndhr Cluster)",
+  "a0": "ఆంధ్ర",
+  "a1_mt": "ఆంధ్రా",
+  "a2_mt": "ఆంధ్ర"
+ },
+ {
+  "lang_code": "te-IN",
+  "lang_iso": "tel",
+  "roman": "telugu",
+  "proposed_target": "తెలుగు",
+  "challenge": "Language Endonym",
+  "a0": "తెలుగు",
+  "a1_mt": "తెలుగు",
+  "a2_mt": "తెలుగు"
+ },
+ {
+  "lang_code": "te-IN",
+  "lang_iso": "tel",
+  "roman": "cheppandi",
+  "proposed_target": "చెప్పండి",
+  "challenge": "Polite Imperative Verb",
+  "a0": "చెప్పండి",
+  "a1_mt": "చెప్పండి",
+  "a2_mt": "చెప్పండి"
+ },
+ {
+  "lang_code": "te-IN",
+  "lang_iso": "tel",
+  "roman": "choodandi",
+  "proposed_target": "చూడండి",
+  "challenge": "Polite Imperative Verb",
+  "a0": "చూడండి",
+  "a1_mt": "చూడండి",
+  "a2_mt": "చూడండి"
+ },
+ {
+  "lang_code": "te-IN",
+  "lang_iso": "tel",
+  "roman": "raavali",
+  "proposed_target": "రావాలి",
+  "challenge": "Optative / Modal Verb",
+  "a0": "రావలి",
+  "a1_mt": "రావలి",
+  "a2_mt": "రావళి"
+ },
+ {
+  "lang_code": "te-IN",
+  "lang_iso": "tel",
+  "roman": "manchi",
+  "proposed_target": "మంచి",
+  "challenge": "Dravidian Common Adjective",
+  "a0": "మంచి",
+  "a1_mt": "మంచి",
+  "a2_mt": "మంచి"
+ },
+ {
+  "lang_code": "te-IN",
+  "lang_iso": "tel",
+  "roman": "evaru",
+  "proposed_target": "ఎవరు",
+  "challenge": "Interrogative Pronoun",
+  "a0": "ఎవరు",
+  "a1_mt": "ఎవరు",
+  "a2_mt": "ఎవరు"
+ },
+ {
+  "lang_code": "te-IN",
+  "lang_iso": "tel",
+  "roman": "ippudu",
+  "proposed_target": "ఇప్పుడు",
+  "challenge": "Temporal Adverb",
+  "a0": "ఇప్పుడు",
+  "a1_mt": "ఇప్పుడు",
+  "a2_mt": "ఇప్పుడు"
+ },
+ {
+  "lang_code": "te-IN",
+  "lang_iso": "tel",
+  "roman": "appudu",
+  "proposed_target": "అప్పుడు",
+  "challenge": "Temporal Adverb",
+  "a0": "అప్పుడు",
+  "a1_mt": "అప్పుడు",
+  "a2_mt": "అప్పుడు"
+ },
+ {
+  "lang_code": "te-IN",
+  "lang_iso": "tel",
+  "roman": "prema",
+  "proposed_target": "ప్రేమ",
+  "challenge": "Abstract Noun",
+  "a0": "ప్రేమ",
+  "a1_mt": "ప్రేమ",
+  "a2_mt": "ప్రేమ"
+ },
+ {
+  "lang_code": "te-IN",
+  "lang_iso": "tel",
+  "roman": "cinema",
+  "proposed_target": "సినిమా",
+  "challenge": "Media Loanword",
+  "a0": "సినిమా",
+  "a1_mt": "సినిమా",
+  "a2_mt": "సినిమా"
+ },
+ {
+  "lang_code": "te-IN",
+  "lang_iso": "tel",
+  "roman": "kaavali",
+  "proposed_target": "కావాలి",
+  "challenge": "Modal Verb",
+  "a0": "కావలి",
+  "a1_mt": "కావలి",
+  "a2_mt": "కావలి"
+ },
+ {
+  "lang_code": "te-IN",
+  "lang_iso": "tel",
+  "roman": "avunu",
+  "proposed_target": "అవును",
+  "challenge": "Affirmative Particle",
+  "a0": "అవును",
+  "a1_mt": "అవును",
+  "a2_mt": "అవును"
+ },
+ {
+  "lang_code": "kn-IN",
+  "lang_iso": "kan",
+  "roman": "kantara",
+  "proposed_target": "ಕಾಂತಾರ",
+  "challenge": "Iconic Film / Noun",
+  "a0": "ಕಂತರ",
+  "a1_mt": "ಕಾಂತಾರಾ",
+  "a2_mt": "ಕಾಂತರ"
+ },
+ {
+  "lang_code": "kn-IN",
+  "lang_iso": "kan",
+  "roman": "namaskara",
+  "proposed_target": "ನಮಸ್ಕಾರ",
+  "challenge": "Standard Greeting",
+  "a0": "ನಮಸ್ಕಾರ",
+  "a1_mt": "ನಮಸ್ಕಾರ",
+  "a2_mt": "ನಮಸ್ಕಾರ"
+ },
+ {
+  "lang_code": "kn-IN",
+  "lang_iso": "kan",
+  "roman": "chennagide",
+  "proposed_target": "ಚೆನ್ನಾಗಿದೆ",
+  "challenge": "Conversational Stative Verb",
+  "a0": "ಚೆನ್ನಾಗಿದೆ",
+  "a1_mt": "ಚೆನ್ನಾಗಿದೆ",
+  "a2_mt": "ಚೆನ್ನಾಗಿದೆ"
+ },
+ {
+  "lang_code": "kn-IN",
+  "lang_iso": "kan",
+  "roman": "hegiddira",
+  "proposed_target": "ಹೇಗಿದ್ದೀರಾ",
+  "challenge": "Honorific Inquiry",
+  "a0": "ಹೇಗಿದ್ದಿರ",
+  "a1_mt": "ಹೇಗಿದ್ದೀರ",
+  "a2_mt": "ಹೇಗಿದ್ದೀರ"
+ },
+ {
+  "lang_code": "kn-IN",
+  "lang_iso": "kan",
+  "roman": "dhanyavada",
+  "proposed_target": "ಧನ್ಯವಾದ",
+  "challenge": "Formal Thanks",
+  "a0": "ಧನ್ಯವಾದ",
+  "a1_mt": "ಧನ್ಯವಾದ",
+  "a2_mt": "ಧನ್ಯವಾದ"
+ },
+ {
+  "lang_code": "kn-IN",
+  "lang_iso": "kan",
+  "roman": "bengaluru",
+  "proposed_target": "ಬೆಂಗಳೂರು",
+  "challenge": "Major Capital Toponym",
+  "a0": "ಬೆಂಗಳೂರು",
+  "a1_mt": "ಬೆಂಗಳೂರು",
+  "a2_mt": "ಬೆಂಗಳೂರು"
+ },
+ {
+  "lang_code": "kn-IN",
+  "lang_iso": "kan",
+  "roman": "karnataka",
+  "proposed_target": "ಕರ್ನಾಟಕ",
+  "challenge": "State Endonym",
+  "a0": "ಕರ್ನಾಟಕ",
+  "a1_mt": "ಕರ್ನಾಟಕ",
+  "a2_mt": "ಕರ್ನಾಟಕ"
+ },
+ {
+  "lang_code": "kn-IN",
+  "lang_iso": "kan",
+  "roman": "kannada",
+  "proposed_target": "ಕನ್ನಡ",
+  "challenge": "Language Endonym",
+  "a0": "ಕನ್ನಡ",
+  "a1_mt": "ಕನ್ನಡ",
+  "a2_mt": "ಕನ್ನಡ"
+ },
+ {
+  "lang_code": "kn-IN",
+  "lang_iso": "kan",
+  "roman": "tumba",
+  "proposed_target": [
+   "ತುಂಬಾ",
+   "ಟುಂಬಾ"
+  ],
+  "challenge": "Common Adverb / Much",
+  "a0": "ತುಂಬ",
+  "a1_mt": "ತುಂಬಾ",
+  "a2_mt": "ತುಂಬಾ"
+ },
+ {
+  "lang_code": "kn-IN",
+  "lang_iso": "kan",
+  "roman": "oota",
+  "proposed_target": "ಊಟ",
+  "challenge": "Dravidian Food / Meal Noun",
+  "a0": "ಊಟ",
+  "a1_mt": "ಓಟ",
+  "a2_mt": "ಓಟ"
+ },
+ {
+  "lang_code": "kn-IN",
+  "lang_iso": "kan",
+  "roman": "beku",
+  "proposed_target": "ಬೇಕು",
+  "challenge": "Modal Verb",
+  "a0": "ಬೇಕು",
+  "a1_mt": "ಬೇಕು",
+  "a2_mt": "ಬೇಕು"
+ },
+ {
+  "lang_code": "kn-IN",
+  "lang_iso": "kan",
+  "roman": "beda",
+  "proposed_target": "ಬೇಡ",
+  "challenge": "Negative Modal Verb",
+  "a0": "ಬೆಡಾ",
+  "a1_mt": "ಬೇಡಾ",
+  "a2_mt": "ಬೇಡ"
+ },
+ {
+  "lang_code": "kn-IN",
+  "lang_iso": "kan",
+  "roman": "yaru",
+  "proposed_target": [
+   "ಯಾರು",
+   "ಯರು"
+  ],
+  "challenge": "Interrogative Pronoun",
+  "a0": "ಯಾರು",
+  "a1_mt": "ಯಾರು",
+  "a2_mt": "ಯಾರು"
+ },
+ {
+  "lang_code": "kn-IN",
+  "lang_iso": "kan",
+  "roman": "ivattu",
+  "proposed_target": "ಇವತ್ತು",
+  "challenge": "Temporal Adverb",
+  "a0": "ಇವತ್ತು",
+  "a1_mt": "ಇವತ್ತು",
+  "a2_mt": "ಇವತ್ತು"
+ },
+ {
+  "lang_code": "kn-IN",
+  "lang_iso": "kan",
+  "roman": "preethi",
+  "proposed_target": "ಪ್ರೀತಿ",
+  "challenge": "Abstract Noun",
+  "a0": "ಪ್ರೀತಿ",
+  "a1_mt": "ಪ್ರೀತಿ",
+  "a2_mt": "ಪ್ರೀತಿ"
+ },
+ {
+  "lang_code": "gu-IN",
+  "lang_iso": "guj",
+  "roman": "kemcho",
+  "proposed_target": [
+   "કેમ છો",
+   "કેમછો"
+  ],
+  "challenge": "Iconic Greeting",
+  "a0": "કેમચો",
+  "a1_mt": "કેમચો",
+  "a2_mt": "કેમચો"
+ },
+ {
+  "lang_code": "gu-IN",
+  "lang_iso": "guj",
+  "roman": "chhe",
+  "proposed_target": "છે",
+  "challenge": "Copula Verb",
+  "a0": "છે",
+  "a1_mt": "છે",
+  "a2_mt": "છે"
+ },
+ {
+  "lang_code": "gu-IN",
+  "lang_iso": "guj",
+  "roman": "tamne",
+  "proposed_target": "તમને",
+  "challenge": "Dative Pronoun",
+  "a0": "તમને",
+  "a1_mt": "તમને",
+  "a2_mt": "તમને"
+ },
+ {
+  "lang_code": "gu-IN",
+  "lang_iso": "guj",
+  "roman": "majama",
+  "proposed_target": "મજામાં",
+  "challenge": "Spoken Colloquial Response",
+  "a0": "મજમાં",
+  "a1_mt": "મજામાં",
+  "a2_mt": "મજામાં"
+ },
+ {
+  "lang_code": "gu-IN",
+  "lang_iso": "guj",
+  "roman": "aabhar",
+  "proposed_target": "આભાર",
+  "challenge": "Formal Thanks",
+  "a0": "આભાર",
+  "a1_mt": "આભાર",
+  "a2_mt": "આભાર"
+ },
+ {
+  "lang_code": "gu-IN",
+  "lang_iso": "guj",
+  "roman": "amdavad",
+  "proposed_target": "અમદાવાદ",
+  "challenge": "Authentic Vernacular Endonym",
+  "a0": "અમદાવાદ",
+  "a1_mt": "અમદાવાદ",
+  "a2_mt": "અમદાવાદ"
+ },
+ {
+  "lang_code": "gu-IN",
+  "lang_iso": "guj",
+  "roman": "gujarat",
+  "proposed_target": "ગુજરાત",
+  "challenge": "State Endonym",
+  "a0": "ગુજરાત",
+  "a1_mt": "ગુજરાત",
+  "a2_mt": "ગુજરાત"
+ },
+ {
+  "lang_code": "gu-IN",
+  "lang_iso": "guj",
+  "roman": "gujarati",
+  "proposed_target": "ગુજરાતી",
+  "challenge": "Language Endonym",
+  "a0": "ગુજરાતી",
+  "a1_mt": "ગુજરાતી",
+  "a2_mt": "ગુજરાતી"
+ },
+ {
+  "lang_code": "gu-IN",
+  "lang_iso": "guj",
+  "roman": "saras",
+  "proposed_target": "સરસ",
+  "challenge": "Everyday Adjective",
+  "a0": "સરસ",
+  "a1_mt": "સરસ",
+  "a2_mt": "સરસ"
+ },
+ {
+  "lang_code": "gu-IN",
+  "lang_iso": "guj",
+  "roman": "su",
+  "proposed_target": "શું",
+  "challenge": "Anusvara Interrogative",
+  "a0": "સુ",
+  "a1_mt": "સુ",
+  "a2_mt": "સુ"
+ },
+ {
+  "lang_code": "gu-IN",
+  "lang_iso": "guj",
+  "roman": "ghano",
+  "proposed_target": "ઘણો",
+  "challenge": "Aspirated Quantifier",
+  "a0": "ઘણો",
+  "a1_mt": "ઘણો",
+  "a2_mt": "ઘણો"
+ },
+ {
+  "lang_code": "gu-IN",
+  "lang_iso": "guj",
+  "roman": "dost",
+  "proposed_target": "દોસ્ત",
+  "challenge": "Common Noun",
+  "a0": "ડોસ્ટ",
+  "a1_mt": "ડોસ્ટ",
+  "a2_mt": "ડોસ્ટ"
+ },
+ {
+  "lang_code": "gu-IN",
+  "lang_iso": "guj",
+  "roman": "chand",
+  "proposed_target": "ચાંદ",
+  "challenge": "CDIAL Root",
+  "a0": "ચાંદ",
+  "a1_mt": "ચંદ",
+  "a2_mt": "ચાંદ"
+ },
+ {
+  "lang_code": "gu-IN",
+  "lang_iso": "guj",
+  "roman": "dudh",
+  "proposed_target": "દૂધ",
+  "challenge": "CDIAL Root",
+  "a0": "દુધ",
+  "a1_mt": "દૂધ",
+  "a2_mt": "દૂધ"
+ },
+ {
+  "lang_code": "gu-IN",
+  "lang_iso": "guj",
+  "roman": "gam",
+  "proposed_target": "ગામ",
+  "challenge": "CDIAL *grā́ma- Root",
+  "a0": "ગામ",
+  "a1_mt": "ગામ",
+  "a2_mt": "ગેમ"
+ },
+ {
+  "lang_code": "mr-IN",
+  "lang_iso": "mar",
+  "roman": "namaskar",
+  "proposed_target": "नमस्कार",
+  "challenge": "Formal Greeting",
+  "a0": "नमस्कार",
+  "a1_mt": "नमस्कार",
+  "a2_mt": "नमस्कार"
+ },
+ {
+  "lang_code": "mr-IN",
+  "lang_iso": "mar",
+  "roman": "dola",
+  "proposed_target": "डोळा",
+  "challenge": "Retroflex Lateral Flap (ळ)",
+  "a0": "डोला",
+  "a1_mt": "डोला",
+  "a2_mt": "डोला"
+ },
+ {
+  "lang_code": "mr-IN",
+  "lang_iso": "mar",
+  "roman": "mangalwar",
+  "proposed_target": "मंगळवार",
+  "challenge": "Flap Day Name (ळ)",
+  "a0": "मंगलवार",
+  "a1_mt": "मंगळवार",
+  "a2_mt": "मंगळवार"
+ },
+ {
+  "lang_code": "mr-IN",
+  "lang_iso": "mar",
+  "roman": "ahet",
+  "proposed_target": "आहेत",
+  "challenge": "Plural Honorific Copula",
+  "a0": "अहेत",
+  "a1_mt": "अहेत",
+  "a2_mt": "अहेत"
+ },
+ {
+  "lang_code": "mr-IN",
+  "lang_iso": "mar",
+  "roman": "kase",
+  "proposed_target": "कसे",
+  "challenge": "Interrogative Pronoun",
+  "a0": "कसे",
+  "a1_mt": "कसे",
+  "a2_mt": "कासे"
+ },
+ {
+  "lang_code": "mr-IN",
+  "lang_iso": "mar",
+  "roman": "dhanyawad",
+  "proposed_target": "धन्यवाद",
+  "challenge": "Formal Thanks",
+  "a0": "धान्यवाड",
+  "a1_mt": "धान्यावाद",
+  "a2_mt": "धान्यवाड"
+ },
+ {
+  "lang_code": "mr-IN",
+  "lang_iso": "mar",
+  "roman": "mumbai",
+  "proposed_target": "मुंबई",
+  "challenge": "Capital Toponym",
+  "a0": "मुंबई",
+  "a1_mt": "मुंबई",
+  "a2_mt": "मुंबई"
+ },
+ {
+  "lang_code": "mr-IN",
+  "lang_iso": "mar",
+  "roman": "pune",
+  "proposed_target": "पुणे",
+  "challenge": "Major Toponym",
+  "a0": "पुणे",
+  "a1_mt": "पुणे",
+  "a2_mt": "पुणे"
+ },
+ {
+  "lang_code": "mr-IN",
+  "lang_iso": "mar",
+  "roman": "maharashtra",
+  "proposed_target": "महाराष्ट्र",
+  "challenge": "State Endonym",
+  "a0": "महाराष्ट्र",
+  "a1_mt": "महाराष्ट्र",
+  "a2_mt": "महाराष्ट्र"
+ },
+ {
+  "lang_code": "mr-IN",
+  "lang_iso": "mar",
+  "roman": "marathi",
+  "proposed_target": "मराठी",
+  "challenge": "Language Endonym (Flap ळ)",
+  "a0": "मराठी",
+  "a1_mt": "मराठी",
+  "a2_mt": "मराठी"
+ },
+ {
+  "lang_code": "mr-IN",
+  "lang_iso": "mar",
+  "roman": "chhan",
+  "proposed_target": "छान",
+  "challenge": "Common Approval Adjective",
+  "a0": "छान",
+  "a1_mt": "छान",
+  "a2_mt": "छान"
+ },
+ {
+  "lang_code": "mr-IN",
+  "lang_iso": "mar",
+  "roman": "kay",
+  "proposed_target": "काय",
+  "challenge": "Interrogative Pronoun",
+  "a0": "काय",
+  "a1_mt": "काय",
+  "a2_mt": "काय"
+ },
+ {
+  "lang_code": "mr-IN",
+  "lang_iso": "mar",
+  "roman": "chand",
+  "proposed_target": [
+   "चांद",
+   "चंद्र"
+  ],
+  "challenge": "CDIAL *candrá- Tadbhava Root",
+  "a0": "चांद",
+  "a1_mt": "चांद",
+  "a2_mt": "चांद"
+ },
+ {
+  "lang_code": "mr-IN",
+  "lang_iso": "mar",
+  "roman": "dudh",
+  "proposed_target": "दूध",
+  "challenge": "CDIAL Root",
+  "a0": "दुध",
+  "a1_mt": "दुध",
+  "a2_mt": "दूध"
+ },
+ {
+  "lang_code": "mr-IN",
+  "lang_iso": "mar",
+  "roman": "gav",
+  "proposed_target": "गाव",
+  "challenge": "CDIAL *grā́ma- Root",
+  "a0": "गाव",
+  "a1_mt": "गाव",
+  "a2_mt": "गाव"
+ },
+ {
+  "lang_code": "gu-IN",
+  "lang_iso": "guj",
+  "roman": "ahmedabad",
+  "proposed_target": "અમદાવાદ",
+  "challenge": "Major Gujarati City Variant (Ahmedabad)",
+  "a0": "અમદાવાદ",
+  "a1_mt": "અમદાવાદ",
+  "a2_mt": "અમદાવાદ"
+ }
+]

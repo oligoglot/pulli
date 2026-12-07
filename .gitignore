@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.log
+*.pt
+*.pth
+*.ckpt
+*.onnx
+scratch/
+runs/
+data/lexicon/*.json.gz
+.DS_Store

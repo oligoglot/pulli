@@ -1,0 +1,95 @@
+\begin{thebibliography}{16}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Burrow and Emeneau(1984)]{burrow1984dedr}
+Thomas Burrow and Murray~B. Emeneau.
+\newblock \emph{A {D}ravidian Etymological Dictionary}.
+\newblock Clarendon Press, Oxford, 2nd edition, 1984.
+
+\bibitem[Kakwani et~al.(2020)Kakwani, Kunchukuttan, Golla, Gokul, Bhattacharyya, M.M., and Kumar]{kakwani2020indicnlpsuite}
+Divyanshu Kakwani, Anoop Kunchukuttan, Satish Golla, N.C. Gokul, Avik Bhattacharyya, Khapra M.M., and Pratyush Kumar.
+\newblock {I}ndic{NLPS}uite: Monolingual corpora, evaluation benchmarks and pre-trained multilingual language models for {I}ndian languages.
+\newblock In \emph{Findings of the Association for Computational Linguistics: EMNLP 2020}, pages 4948--4961, Online, 2020. Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/2020.findings-emnlp.445}.
+
+\bibitem[Krishnamurti(2003)]{krishnamurti2003dravidian}
+Bhadriraju Krishnamurti.
+\newblock \emph{The {D}ravidian Languages}.
+\newblock Cambridge University Press, Cambridge, 2003.
+\newblock \doi{10.1017/CBO9780511486876}.
+
+\bibitem[Lakshmanan(2026)]{lakshmanan2026valimeli}
+BalaSundaraRaman Lakshmanan.
+\newblock A parsimonious code: Allophonic voicing and the limits of phonological supervision in {R}omanised {T}amil and {M}alayalam transliteration.
+\newblock \emph{Preprint, available at \url{https://github.com/oligoglot/valimeli/raw/main/docs/parsimonious_code_preprint.pdf}}, 2026.
+
+\bibitem[Lakshmanan and Ravindranath(2020)]{lakshmanan2020theedhum}
+BalaSundaraRaman Lakshmanan and Sanjeeth~Kumar Ravindranath.
+\newblock Theedhum nandrum@dravidian-codemix-fire2020: A sentiment polarity classifier for {Y}ou{T}ube comments with code-switching between {T}amil, {M}alayalam and {E}nglish.
+\newblock In \emph{Working Notes of FIRE 2020 --- Forum for Information Retrieval Evaluation, Hyderabad, India, December 16--20, 2020}, volume 2826 of \emph{CEUR Workshop Proceedings}. CEUR-WS.org, 2020.
+\newblock URL \url{https://ceur-ws.org/Vol-2826/T4-23.pdf}.
+
+\bibitem[Madhani et~al.(2023)Madhani, Parthan, Bedekar, NC, Khapra, Kunchukuttan, Kumar, and Khapra]{madhani2023aksharantar}
+Yash Madhani, Sushane Parthan, Priyanka Bedekar, Gokul NC, Ruchi Khapra, Anoop Kunchukuttan, Pratyush Kumar, and Mitesh~M. Khapra.
+\newblock Aksharantar: Open {I}ndic-language transliteration datasets and models for the next billion users.
+\newblock In \emph{Findings of the Association for Computational Linguistics: EMNLP 2023}, pages 40--57, Singapore, 2023. Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/2023.findings-emnlp.4}.
+
+\bibitem[Niklas(1988)]{niklas1988tamil}
+Ulrike Niklas.
+\newblock Introduction to {T}amil prosody.
+\newblock \emph{Bulletin de l'{\'E}cole fran{\c{c}}aise d'Extr{\^e}me-Orient}, 77:\penalty0 165--227, 1988.
+\newblock \doi{10.3406/befeo.1988.1744}.
+
+\bibitem[Ramaswami~Ayyar(1936)]{ramaswamiyyar1936malayalam}
+L.~V. Ramaswami~Ayyar.
+\newblock \emph{The Evolution of {M}alayalam Morphology}.
+\newblock Rama Varma Research Institute, Trichur, 1936.
+
+\bibitem[Ramprashanth et~al.(2025)Ramprashanth, Kumarasamy, and BalaSundaraRaman]{lakshmanan2025biconsonantal}
+V.~Ramprashanth, R.~Kumarasamy, and L.~BalaSundaraRaman.
+\newblock Pattern of biconsonantal clusters in old {T}amil texts.
+\newblock \emph{International Journal of Dravidian Linguistics}, LIV\penalty0 (1):\penalty0 140--171, January 2025.
+\newblock ISSN 0378-2484.
+
+\bibitem[Roark et~al.(2020)Roark, Wolf-Sonkin, Kirov, Mielke, Johny, Demirsahin, and Hall]{roark2020processing}
+Brian Roark, Lawrence Wolf-Sonkin, Christo Kirov, Sabrina~J. Mielke, Cibu Johny, Isin Demirsahin, and Keith Hall.
+\newblock Processing {S}outh {A}sian languages written in the {L}atin script: the {D}akshina dataset.
+\newblock In \emph{Proceedings of the 12th Language Resources and Evaluation Conference (LREC)}, pages 2413--2423, Marseille, France, 2020. European Language Resources Association.
+
+\bibitem[{Sarvam AI}(2024)]{sarvam2024indic}
+{Sarvam AI}.
+\newblock Sarvam transliteration {API}: Commercial multilingual engine for {I}ndic languages.
+\newblock \url{https://www.sarvam.ai}, 2024.
+\newblock Public REST API (\texttt{api.sarvam.ai/transliterate}), evaluated August 2026.
+
+\bibitem[Tolk{\=a}ppiyar(c. 300 BCE -- 200 CE)]{tolkappiyam}
+Tolk{\=a}ppiyar.
+\newblock \emph{Tolk{\=a}ppiyam: E{\underline{l}}uttatik{\=a}ram (The Earliest Extant Treatise on {T}amil Phonology and Grammar)}.
+\newblock Central Institute of Classical Tamil (CICT), Chennai, c. 300 BCE -- 200 CE.
+
+\bibitem[Turner(1962--1966)]{turner1966cdial}
+Ralph~Lilley Turner.
+\newblock \emph{A Comparative Dictionary of the {I}ndo-{A}ryan Languages}.
+\newblock Oxford University Press, London, 1962--1966.
+
+\bibitem[Vaswani et~al.(2017)Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, and Polosukhin]{vaswani2017attention}
+Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan~N Gomez, {\L}ukasz Kaiser, and Illia Polosukhin.
+\newblock Attention is all you need.
+\newblock In \emph{Advances in Neural Information Processing Systems (NeurIPS 2017)}, volume~30, pages 5998--6008, 2017.
+
+\bibitem[Vemula et~al.(2025)Vemula, Dandapat, Sharma, and Krishnamurthy]{vemula-etal-2025-rethinking}
+Saketh~Reddy Vemula, Sandipan Dandapat, Dipti~Misra Sharma, and Parameswari Krishnamurthy.
+\newblock Rethinking tokenisation for rich morphology: The dominance of {U}nigram over {BPE} and morphological alignment.
+\newblock \emph{arXiv preprint arXiv:2508.08424 [cs.CL]}, 2025.
+
+\bibitem[Zvelebil(1990)]{zvelebil1990dravidian}
+Kamil~V. Zvelebil.
+\newblock \emph{Dravidian Linguistics: An Introduction}.
+\newblock Pondicherry Institute of Linguistics and Culture, Puducherry, 1990.
+
+\end{thebibliography}

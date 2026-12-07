@@ -1,0 +1,31 @@
+\begin{table}[t]
+\caption{Native-Speaker Audited Golden Diagnostic Evaluation across all 8 Indic languages against Commercial Production Cloud API (Sarvam AI public REST API, August 2026). Exact item counts ($k/n$), 95\% Wilson CIs, and lead ($\Delta$) in pp are shown. $^*$Statistically significant under two-tailed exact McNemar test ($p = 0.00052$, $b=15, c=1$). $^\dagger$Local inference compute on device; commercial cloud latency reflects client broadband roundtrip across 8 languages (mean 377.6 ms, 250 queries/language).}
+\label{tab:diagnostic_comparison}
+\centering
+\small
+\resizebox{\linewidth}{!}{%
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Language Script} & \textbf{Samples ($n$)} & \textbf{Cloud API (95\% CI)} & \textbf{\textsc{Pulli} (95\% CI)} & \textbf{Lead ($\Delta$ pp)} \\
+\midrule
+\multicolumn{5}{l}{\textit{Dravidian Scripts}} \\
+\quad Malayalam (\texttt{ml-IN}) & 40 & 50.0\% [35.2, 64.8] (20) & \textbf{85.0\% [70.9, 92.9] (34)} & \textbf{+35.0}$^*$ \\
+\quad Kannada (\texttt{kn-IN})   & 15 & 80.0\% [54.8, 93.0] (12) & 80.0\% [54.8, 93.0] (12) & $+0.0$ \\
+\quad Telugu (\texttt{te-IN})    & 20 & 75.0\% [53.1, 88.8] (15) & \textbf{85.0\% [64.0, 94.8] (17)} & \textbf{+10.0} \\
+\quad Tamil (\texttt{ta-IN})     & 50 & 70.0\% [56.2, 80.9] (35) & 70.0\% [56.2, 80.9] (35) & $+0.0$ \\
+\midrule
+\multicolumn{5}{l}{\textit{Indo-Aryan Scripts}} \\
+\quad Gujarati (\texttt{gu-IN})  & 16 & 50.0\% [28.0, 72.0] (8) & \textbf{75.0\% [50.5, 89.8] (12)} & \textbf{+25.0} \\
+\quad Bengali (\texttt{bn-IN})   & 20 & \textbf{85.0\% [64.0, 94.8] (17)} & 80.0\% [58.4, 91.9] (16) & $-5.0$ \\
+\quad Hindi (\texttt{hi-IN})     & 40 & \textbf{60.0\% [44.6, 73.7] (24)} & 45.0\% [30.7, 60.2] (18) & $-15.0$ \\
+\quad Marathi (\texttt{mr-IN})   & 15 & \textbf{86.7\% [62.1, 96.3] (13)} & 73.3\% [48.0, 89.1] (11) & $-13.3$ \\
+\midrule
+\textbf{Pooled Audited Suite (216)} & 216 & 66.7\% [60.1, 72.6] (144) & \textbf{71.8\% [65.4, 77.3] (155)} & \textbf{+5.1} \\
+\midrule
+\textbf{User Latency (Roundtrip)} & --- & 377.6 ms & \textbf{19.1 ms}$^\dagger$ & \textbf{$\approx 20\times$} \\
+\textbf{Cloud Compute Cost}      & --- & \$0.0015/req & \textbf{\$0.00} & \textbf{Zero Egress} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

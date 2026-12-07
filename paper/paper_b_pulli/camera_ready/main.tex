@@ -1,0 +1,241 @@
+\documentclass{article}
+
+% Camera-ready copy:
+\usepackage[final,sglblindworkshop]{neurips_2026}
+% If preparing an arXiv preprint, uncomment:
+% \usepackage[preprint]{neurips_2026}
+
+\workshoptitle{Global South AI}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{iftex}
+
+\ifPDFTeX
+  \usepackage{newunicodechar}
+  \IfFileExists{tipa.sty}{
+    \usepackage[safe]{tipa}
+    \DeclareRobustCommand{\ipaeng}{\textipa{N}}
+  }{
+    \DeclareRobustCommand{\ipaeng}{{\fontencoding{T1}\fontfamily{cmr}\selectfont\char173}}
+  }
+  \DeclareRobustCommand{\ng}{\ipaeng}
+  % Clean ISO 15919 transliteration and diacritic fallbacks under standard pdfLaTeX
+  \newunicodechar{ṅ}{\ifmmode\text{\.{n}}\else\.{n}\fi}
+  \newunicodechar{ŋ}{\ipaeng}
+  \newunicodechar{ɡ}{g}
+  \newunicodechar{ɖ}{\ifmmode\text{\d{d}}\else\d{d}\fi}
+  \newunicodechar{ː}{:}
+  \newunicodechar{ḻ}{\ifmmode\text{\underline{l}}\else\underline{l}\fi}
+  \newunicodechar{ṭ}{\ifmmode\text{\d{t}}\else\d{t}\fi}
+  \newunicodechar{ṇ}{\ifmmode\text{\d{n}}\else\d{n}\fi}
+  \newunicodechar{ṟ}{\ifmmode\text{\b{r}}\else\b{r}\fi}
+  \newunicodechar{ḍ}{\ifmmode\text{\d{d}}\else\d{d}\fi}
+  \newunicodechar{ḷ}{\ifmmode\text{\d{l}}\else\d{l}\fi}
+  \newunicodechar{ṣ}{\ifmmode\text{\d{s}}\else\d{s}\fi}
+  \newunicodechar{ś}{\ifmmode\text{\'{s}}\else\'{s}\fi}
+  \newunicodechar{ā}{\ifmmode\text{\={a}}\else\={a}\fi}
+  \newunicodechar{ō}{\ifmmode\text{\={o}}\else\={o}\fi}
+  \newunicodechar{ī}{\ifmmode\text{\={i}}\else\={i}\fi}
+  \newunicodechar{ū}{\ifmmode\text{\={u}}\else\={u}\fi}
+  \newunicodechar{ē}{\ifmmode\text{\={e}}\else\={e}\fi}
+  \newunicodechar{š}{\ifmmode\text{\v{s}}\else\v{s}\fi}
+  \newunicodechar{č}{\ifmmode\text{\v{c}}\else\v{c}\fi}
+  \newunicodechar{ž}{\ifmmode\text{\v{z}}\else\v{z}\fi}
+  \newunicodechar{γ}{\ensuremath{\gamma}}
+  \newunicodechar{ɣ}{\ensuremath{\gamma}}
+  \newunicodechar{ɐ}{a}
+  \newunicodechar{̪}{}
+  \newunicodechar{ɾ}{r}
+  \newunicodechar{ɯ}{u}
+  \newunicodechar{ɪ}{i}
+  \newunicodechar{ɑ}{a}
+\else
+  \DeclareRobustCommand{\ipaeng}{ŋ}
+\fi
+
+\title{\textsc{Project Pulli}: Grounding Edge-Scale Pan-Indic Transliteration with Classical Phonotactics and In-the-Wild Golden Diagnostics}
+
+\author{%
+  BalaSundaraRaman Lakshmanan \\
+  Independent Researcher \\
+  \texttt{QuasiLinguist@gmail.com} \\
+  ORCID: \href{https://orcid.org/0000-0001-5818-4330}{0000-0001-5818-4330}
+}
+
+\begin{document}
+\maketitle
+\enlargethispage{\baselineskip}
+
+\begin{abstract}
+While large language models and commercial cloud APIs achieve competitive accuracy on formal dictionary transliteration, their performance degrades severely on organic, conversational typing across the Global South. In-the-wild inputs suffer from lexical translation leakage, fortis geminate collapse, and unconstrained cross-script hallucinations. \textsc{Project Pulli} is an ultra-compact ($\approx 11.3\text{M}$ parameter / projected 11.3 MB INT8) edge-scale transliteration engine spanning 8 Indic languages (Tamil, Malayalam, Telugu, Kannada, Gujarati, Bengali, Hindi, and Marathi) trained on a 3.2M-pair Pan-Indic corpus. Grounding South Dravidian phonology in classical \textit{Tolk\={a}ppiyam} phonotactics and building upon the empirical information-theoretic limits of benchmark text supervision \citep{lakshmanan2026valimeli}, \textsc{Pulli} addresses the gap between clean benchmark corpora and noisy conversational chat across both Dravidian and Indo-Aryan scripts through a hybrid framework: pairing a Tier-1 Core Lexicon Trie with an edge-scale sequence-to-sequence Transformer regularised by language-adaptive objectives (chat augmentation and \textit{pu\d{l}\d{l}i} structural loss for Dravidian scripts; supervised contrastive spelling-invariance loss and nuqta preservation for Indo-Aryan). On a 5,000-sample macro benchmark, \textsc{Pulli-A2} reaches \textbf{57.8\%} versus 53.9\% for a replicated \textsc{IndicXlit} baseline (+3.9 pp, $+195$ net items; exact McNemar $p = 3.5 \times 10^{-14}$), and the language-routed system (\textbf{58.6\%}) is non-inferior to Microsoft Azure at a 1.5 pp margin (58.4\%; paired difference +0.22 pp, 95\% CI $[-1.01, +1.45]$ pp). On an audited 216-sample in-the-wild golden suite verified by native speakers, \textsc{Pulli} achieves \textbf{71.8\% Exact Match} (155/216 items), outperforming commercial cloud API Sarvam AI (66.7\% EM, 144/216 items; +5.1 pp, $p = 0.21$) and open-weight \textsc{IndicXlit} (67.6\%; $p = 0.09$), both directional, while delivering approx.\ \textbf{19 ms per word on device} ($\approx 20\times$ faster than the cloud round trip) with zero infrastructure cost. \textsc{Pulli} establishes a statistically significant lead in Malayalam (+35.0 pp, $+14$ net items; exact McNemar $p = 0.00052$) alongside directional leads in Gujarati (+25.0 pp) and Telugu (+10.0 pp), while the commercial cloud API retains an advantage on Hindi, Marathi, and Bengali ($-5.0$ to $-15.0\text{ pp}$). The gains thus concentrate in, but are not confined to, Dravidian, and the split motivates the proposed language-adaptive routing, demonstrating that typologically grounded inductive biases offer a scalable and equitable blueprint for resource-efficient NLP.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+
+Machine transliteration across Indic scripts is fundamental for search, messaging, voice-input keyboards, and digital accessibility across South Asia and the wider Global South \citep{madhani2023aksharantar, roark2020processing}. Over 600 million users across the Indian subcontinent interact daily with digital platforms by typing native Dravidian and Indo-Aryan languages using the 26-letter Latin alphabet (\textit{e.g.}, Tanglish, Manglish, Hinglish, Banglish).
+
+However, existing commercial cloud services (\textit{e.g.}, Sarvam AI Transliteration API; \citealp{sarvam2024indic}) and large multilingual generative models exhibit critical failure modes when encountering authentic user chat across distinct language families:
+\begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+    \item \textbf{Task Confusion \& Translation Leakage}: Commercial LLM-based APIs frequently confuse phonetic transliteration with semantic translation on everyday English loanwords (\textit{e.g.}, Latin \texttt{acting} $\to$ Tamil \textit{na\d{t}ippu} [``performance''] instead of spoken \textit{\={a}k\d{t}i\.{n}}; \texttt{hospital} $\to$ Hindi \textit{cikits\={a}lay} instead of \textit{h\u{a}spi\d{t}al}).
+    \item \textbf{Lossy Single-Vowel Chat Collapse \& Nasal Omission}: On mobile touchscreens, $>90\%$ of users omit double vowels and diacritics, causing naive models to collapse grammatical markers (\textit{e.g.}, Tamil \texttt{polama} $\to$ broken \textit{polama} instead of modal \textit{p\={o}l\={a}m\={a}}; Hindi \texttt{hain} $\to$ \textit{hai} instead of copula \textit{hai\.{m}}).
+    \item \textbf{Voicing and Nuqta Errors}: Romanised chat writes post-nasal stops as voiced, and models read the Roman \textit{b} as a phoneme (\textit{e.g.}, Malayalam \texttt{kambani} $\to$ \textit{k\={a}\.{m}bani}, with a lengthened vowel and anusv\={a}ra for the \textit{mp} conjunct, instead of \textit{kampani}); Perso-Arabic consonants lose their nuqta (Hindi \texttt{zindagi} $\to$ \textit{jindag\={\i}}).
+    \item \textbf{High Latency \& Cloud Compute Barriers}: Commercial cloud APIs incur round-trip network latencies exceeding $300\text{ ms}$ at non-zero operational costs, rendering them unviable for interactive keystroke-level IME typing on edge devices.
+\end{enumerate}
+
+To bridge this gap across both linguistic families, this paper introduces \textbf{Project Pulli} (\textit{pu\d{l}\d{l}i} [\textit{vir\={a}ma}; Mal.\ \textit{candrakkala}, Tel.\ \textit{pollu}]). The primary contributions are fourfold:
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+    \item \textbf{Cross-Family Phonotactic Grounding}: For South Dravidian single-stop orthographies, classical \textit{Tolk\={a}ppiyam} phonotactics are formalised---positional allophonic voicing of voiceless stops (\textit{vallinam}) and fortis gemination via \textit{pu\d{l}\d{l}i} structural loss \citep{tolkappiyam, niklas1988tamil, lakshmanan2025biconsonantal}; for Indo-Aryan scripts, Perso-Arabic nuqta preservation, vowel nasalisation augmentation, and latent spelling invariance are enforced.
+    \item \textbf{Hybrid Edge-Scale Pipeline}: A Tier-1 Core Lexicon Trie for certified high-frequency anchors is paired with an 11.3M-parameter Transformer encoder-decoder trained on a 3.2M-pair Pan-Indic corpus and routed via language-adaptive objectives.
+    \item \textbf{Two-Suite Benchmark Methodology}: \textsc{Pulli-Eval-5K}, a 5,000-sample macro benchmark spanning 8 Indic scripts, is established alongside an audited 216-sample in-the-wild golden diagnostic suite verified by native speakers.
+    \item \textbf{Competitive Edge Demonstration}: On the audited 216-sample suite, \textsc{Pulli} achieves \textbf{71.8\% Exact Match} (155/216 items), outperforming commercial cloud API Sarvam AI (66.7\% EM, 144/216 items; +5.1 pp directional, $p = 0.21$) while executing in approx.\ \textbf{19 ms per word} on device with zero compute cost, establishing a verified lead in Malayalam (+35.0 pp, $+14$ net items; exact McNemar $p = 0.00052$) alongside directional gains in Gujarati (+25.0 pp) and Telugu (+10.0 pp).
+\end{itemize}
+
+An extended discussion of related work is given in Appendix~\ref{app:related}.
+
+\section{System Architecture \& Hybrid Pipeline}
+\label{sec:system}
+
+\subsection{Hybrid Edge Pipeline \& Language-Adaptive Routing}
+\label{sec:system_details}
+\textsc{Pulli} employs a two-tier hybrid inference pipeline designed for low-latency smartphone keyboards:
+(1)~\textbf{Tier-1 Core Lexicon Trie}: Intercepts high-frequency conversational words (\textit{e.g.}, greetings, modal pronouns, interrogatives) via an exact memory-mapped trie, returning certified canonical outputs via fast prefix lookup.
+(2)~\textbf{Tier-2 Neural Sequence-to-Sequence Transformer}: Open-domain vocabulary, inflected nouns, and conversational phrases fall back to \textsc{Pulli}'s sequence-to-sequence Transformer encoder-decoder ($\approx 11.3\text{M}$ parameters; \citealp{vaswani2017attention}), regularised via phonological multi-task loss ($\mathcal{L}_{\text{phono}}$) and target-grounded chat augmentation \citep{lakshmanan2026valimeli}.
+To maximise accuracy across distinct linguistic typologies, \textsc{Pulli}'s dispatcher dynamically routes requests by language family:
+\textbf{Dravidian Family (\texttt{ta}, \texttt{ml}, \texttt{te}, \texttt{kn})} routes to \textsc{Pulli-A3}, trained with target-grounded lossy chat augmentation and \textit{pu\d{l}\d{l}i} structural loss ($\mathcal{L}_{\text{pu\d{l}\d{l}i}}$);
+\textbf{Indo-Aryan Family (\texttt{hi}, \texttt{mr}, \texttt{gu}, \texttt{bn})} routes to \textsc{Pulli-A2}, trained with supervised contrastive spelling-invariance loss ($\mathcal{L}_{\text{inv}}$), Perso-Arabic nuqta preservation, and vowel nasalisation augmentation.
+
+\input{table_main_results.tex}
+
+\section{Evaluation Framework}
+\label{sec:benchmarks}
+
+To ensure both large-scale statistical generalisability and fine-grained linguistic accountability, evaluation uses two suites (with the core lexicon trie deactivated during all benchmark and holdout evaluations to isolate pure neural generalisation; 0\% trie hits across all reported tests):
+\textbf{Macro benchmark (5,000 stratified samples)}: The \textsc{Pulli-Eval-5K} benchmark comprises 5,000 samples (625 per language across 8 scripts) categorised into Core Vocabulary (1,600 samples), Phonological Stress (1,600 samples), Multi-Word Contextual Phrases (1,000 samples), and Named Entities (800 samples).
+\textbf{Audited diagnostic suite (216 samples)}: To evaluate failure modes unrepresented in clean benchmark corpora, this study constructs an audited 216-sample in-the-wild golden suite spanning 8 Indic scripts (per-language counts in Table~\ref{tab:diagnostic_comparison}) probing five core stress typologies: (1)~South Dravidian stop allophony; (2)~lossy single-vowel chat collapse \& nasal omission; (3)~spoken inflectional contraction; (4)~loanword translation leakage; and (5)~Perso-Arabic nuqta preservation. Annotations were gathered via a collaborative spreadsheet distributed to native-speaker community researchers and linguists, instructing contributors to provide corrections matching phonetic Roman text regardless of formal dictionary canon (details in Appendix~\ref{app:provenance}).
+
+\section{Experimental Results}
+\label{sec:results}
+
+\subsection{Macro Benchmark Performance}
+
+As detailed in Table~\ref{tab:main_results}, \textsc{Pulli-A2} surpasses the \textsc{IndicXlit-A0} baseline across all 8 Indic languages, achieving an overall macro accuracy of \textbf{57.8\%} (+3.9 pp, $+195$ net items of 5,000; exact McNemar $p = 3.5 \times 10^{-14}$; cells in Appendix~\ref{app:contingency}). Furthermore, family-adaptive champion routing (Section~\ref{sec:system}) achieves an overall macro accuracy of \textbf{58.6\%} (+4.7 pp, $+235$ net items of 5,000 over baseline), establishing formal non-inferiority to commercial hyperscaler Microsoft Azure at a 1.5 pp margin (58.4\%; paired difference +0.22 pp, 95\% CI $[-1.01, +1.45]$ pp; exact McNemar $p = 0.75$, $b=501$, $c=490$). This family-level routing policy operates with a single degree of freedom (Dravidian $\rightarrow$ A3, Indo-Aryan $\rightarrow$ A2) motivated by linguistic typology; it deliberately forgoes 5 correct items on Hindi (where unrouted A3 scored 327 vs A2's 322). The progression separates three effects:
+(1)~\textbf{A0 vs.\ A1}: Naive source-side multi-task phonological loss (\textsc{Pulli-A1}, 53.1\%) yields no advantage over baseline (\textsc{IndicXlit-A0}, 53.9\%). In the Roman$\to$native direction the phonotactic context this auxiliary head supervises is already present in the source string the encoder reads, so the loss adds no information the model lacks; \citet{lakshmanan2026valimeli} likewise find no gain from phonological supervision with Transformer models.
+(2)~\textbf{A2 vs.\ A3 Typological Trade-Off}: Coupling phonotactic priors with input-side chat augmentation (\textsc{Pulli-A2}, 57.8\%) produces broad gains across all scripts. Imposing target-grounded \textit{pu\d{l}\d{l}i} structural loss (\textsc{Pulli-A3}) yields substantial empirical gains across South Dravidian scripts (Malayalam: \textbf{62.6\%}, $+3.4\text{ pp}$ over A2, $+8.2\text{ pp}$ over baseline; Tamil: \textbf{59.7\%}, $+2.1\text{ pp}$; Kannada: \textbf{65.3\%}, $+1.0\text{ pp}$), but produces expected regressions on Indo-Aryan scripts lacking single-stop allophonic constraints (Bengali: $-4.5\text{ pp}$; Gujarati: $-4.3\text{ pp}$; Marathi: $-1.6\text{ pp}$). This confirms that phonological inductive biases are language-family bounded, validating family-specific champion routing.
+
+\subsection{Comparative Evaluation against Commercial Cloud APIs}
+\input{table_diagnostic_comparison.tex}
+
+Table~\ref{tab:diagnostic_comparison} compares performance against commercial production APIs (Microsoft Azure Translator and Sarvam AI, August 2026; $n = 216$). Azure achieves 81.0\% (175/216) exact match via web-scale vocabulary coverage on formal words ($p = 0.0045$, $b=13$, $c=33$ vs \textsc{Pulli}'s 71.8\%), while \textsc{Pulli} achieves exact parity on Tamil (70.0\%) and close proximity in Malayalam (85.0\% vs 87.5\%). Against domestic cloud API Sarvam AI, \textsc{Pulli} achieves a +5.1 pp overall lead (71.8\% vs 66.7\%, $+11$ net items; directional, exact McNemar $p = 0.21$, $b=37$, $c=26$). Among the Dravidian languages, \textsc{Pulli} achieves a significant lead in Malayalam (\textbf{85.0\%} vs 50.0\%, \textbf{+35.0 pp}, $+14$ net items; exact McNemar $p = 0.00052$, $b=15, c=1$) and a directional lead in Telugu ($+10.0\text{ pp}$), with parity in Tamil (70.0\%) and Kannada (80.0\%). Within Indo-Aryan the picture splits: \textsc{Pulli} leads Gujarati ($+25.0\text{ pp}$, directional) while Sarvam leads Hindi ($-15.0\text{ pp}$), Marathi ($-13.3\text{ pp}$), and Bengali ($-5.0\text{ pp}$). On a 50-item per-language draw from the official \textsc{Aksharantar} test split \citep{madhani2023aksharantar}, \textsc{Pulli-A3} achieves \textbf{74.0\%} EM in Tamil vs 40.0\% (CER 4.16 vs 17.33; $b = 18, c = 1$, exact $p = 7.6 \times 10^{-5}$) and \textbf{90.0\%} vs 24.0\% in Malayalam (CER 1.91 vs 49.52; $b = 33, c = 0$, exact $p = 2.3 \times 10^{-10}$), outperforming Sarvam AI (pooled 82.0\% vs 32.0\%, $+50.0\text{ pp}$, $b = 51, c = 1, p = 2.4 \times 10^{-14}$) and the open-weight \textsc{IndicXlit-A0} baseline (82.0\% vs 70.0\%, $b = 15, c = 3$, $p = 0.0075$). Qualitative error studies are documented in Appendix~\ref{app:case_studies} (Table~\ref{tab:case_studies}).
+
+\enlargethispage{\baselineskip}
+\section{Conclusion}
+\label{sec:conclusion}
+
+\textsc{Project Pulli} demonstrates that grounding edge-scale Transformers in classical phonotactics establishes formal non-inferiority to commercial cloud hyperscaler Microsoft Azure at scale (58.6\% vs 58.4\% on 5,000 samples at a 1.5 pp margin; $p = 0.75$) and achieves a directional lead over Sarvam AI on the audited suite (71.8\% vs 66.7\%, $p = 0.21$), significant in Malayalam (+35.0 pp, $p = 0.00052$), within an 11.3M parameter budget at approx.\ 19 ms per word on-device latency with zero cloud egress cost.
+
+\clearpage
+\section*{Acknowledgments and Disclosure of Funding}
+The author extends sincere gratitude to the Program Chairs, Area Chairs, and anonymous reviewers of the Global South AI @ NeurIPS 2026 Workshop for their constructive evaluations and insightful feedback, which significantly strengthened the linguistic precision and empirical controls of this manuscript. The author also warmly thanks the eight native-speaker community researchers, annotators, and linguists who voluntarily audited and verified the 216-sample in-the-wild golden diagnostic suite across the Dravidian and Indo-Aryan language communities.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\vspace{1.5em}
+\appendix
+
+\section{Hardware Latency Benchmarks \& Test Protocols}
+\label{app:latency}
+
+To isolate compute efficiency from network transmission, inference latency was benchmarked across edge hardware and cloud environments:
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+    \item \textbf{On-Device Edge Compute (\textsc{Pulli})}: Evaluated locally on Apple Silicon (Apple M4 Max, 64\,GB unified memory) using the native PyTorch Metal Performance Shaders (MPS) execution runtime in single-batch evaluation ($N=1$). Mean inference latency is \textbf{19.1 ms} per word ($\sigma = 6.9\text{ ms}$, median 18.0 ms, $p_{95} = 31.3\text{ ms}$; 1,080 single-word calls, batch size 1, eager PyTorch without compilation) at an unquantised model footprint of \textbf{45.2 MB} (projected to \textbf{11.3 MB} under post-training INT8 quantisation), well within interactive keystroke budgets.
+    \item \textbf{Commercial Production Cloud API}: Evaluated by querying the public HTTPS REST endpoint (\texttt{https://api.sarvam.ai/transliterate}) from broadband network connections in South Asia and North America. Mean round-trip latency ranged from \textbf{358.6} to \textbf{404.2 ms} across the eight languages (\textbf{377.6 ms} overall; 250 requests per language; Table~\ref{tab:diagnostic_comparison}) and \textbf{333.5 ms} (100 requests) on the bilingual Aksharantar holdout suite. Network transit accounts for $>95\%$ of end-to-end user wait time, precluding real-time interactive character streaming without recurring operational egress costs (\$0.0015 per API call).
+\end{itemize}
+
+\section{Corpus Provenance, Lexicon Grounding \& Annotation Guidelines}
+\label{app:provenance}
+
+\subsection{Training Corpora \& Multi-Corpus Pan-Indic Grounding}
+\textsc{Pulli}'s 3.2M-pair Pan-Indic training corpus was constructed through multi-corpus grounding across 8 languages, explicitly distinguishing formal dictionary sources from colloquial conversational corpora:
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+    \item \textbf{Pan-Indic Core Corpora}: All 8 Indic languages (Tamil, Malayalam, Kannada, Telugu, Gujarati, Bengali, Hindi, and Marathi) draw upon verified lexical pairs from the \textsc{Dakshina} dataset \citep{roark2020processing}, \textsc{Aksharantar} \citep{madhani2023aksharantar}, AI4Bharat \textsc{IndicCorp} regional press text \citep{kakwani2020indicnlpsuite}, and Wikimedia dumps.
+    \item \textbf{Conversational Social Media Grounding}: For South Dravidian conversational chat, uncurated social comments were derived from the FIRE 2020 DravidianCodeMix corpus \citep{lakshmanan2020theedhum} covering Tamil and Malayalam YouTube conversational threads. For the remaining six languages, conversational chat patterns were extracted from Wikimedia talk pages, subtitle dialogues, and colloquial messaging corpora.
+    \item \textbf{Dravidian \& Indo-Aryan Etymological Paradigms}: To prevent out-of-vocabulary collapse on rich agglutinative and inflected forms, systematic verbal and cognate paradigms were grounded in the \textit{Dravidian Etymological Dictionary} \citep[DEDR;][]{burrow1984dedr} for Dravidian languages (Tamil, Malayalam, Kannada, Telugu) and Turner's \textit{Comparative Dictionary of the Indo-Aryan Languages} \citep[CDIAL;][]{turner1966cdial} for Indo-Aryan languages (Hindi, Bengali, Gujarati, Marathi).
+    \item \textbf{Tier-1 Pragmatic Conversational Anchors}: The Tier-1 Core Lexicon Trie intercepts closed-class functional categories---greetings, discourse markers, deictic particles, interrogatives, and modal auxiliaries. Even under zero-cost caching, character-level generative sequence models are sensitive to small input perturbations on vowel-omitted conversational tokens, whereas trie lookup returns the certified form exactly with $100\%$ canonical reproducibility for core interactive keystrokes.
+\end{itemize}
+
+\subsection{Evaluation Benchmarks \& Diagnostic Annotation Protocol}
+While \textsc{Pulli-Eval-5K} was programmatically stratified from verified conversational dialogue and subtitle corpora (gated against master Indic lexicons), the 216-sample golden diagnostic suite was curated to capture adversarial conversational edge cases:
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+    \item \textbf{Golden Suite Annotator Recruitment \& Adjudication}: Annotations were gathered from 8 native-speaker community researchers and linguists across Tamil, Malayalam, Kannada, Telugu, Gujarati, Bengali, Hindi, and Marathi communities via unpaid voluntary participation. Annotators were provided with uncurated Romanised chat queries in a shared collaborative sheet with the verbatim instruction: \textit{``Please add a correction to the Indic text if the default transliteration is wrong. It need not be a dictionary word, but it should match the phonetic Roman text. If someone else has added a correction and you want to add one more, please add it in a new column.''} When annotators documented valid phonetic or dialectal variants (\textit{e.g.}, Malayalam \texttt{kollam} $\to$ \textit{kolla\.{m}} / \textit{ko\d{l}\d{l}\={a}\.{m}}; Hindi \texttt{kyun} $\to$ \textit{ky\={o}\.{m}} / \textit{ky\={u}\.{m}}), both variants were retained in the gold reference set (adjudication by union of accepted variants). A prediction is scored as correct if it matches any approved native target. Malayalam references mix two spellings of the word-final half-\textit{u}, the modern \textit{candrakkala} and the pre-reform \textit{u} vowel sign, and Roman \texttt{-chu} is ambiguous between past tense and conjunctive participle; exact match scores either mismatch as an error, which costs each system at most 2.6 pp in Malayalam on the 5,000-item benchmark (\textsc{Pulli-A3}: 1.8 pp). The reference set is left unchanged.
+    \item \textbf{Train/Test Contamination \& Trie Deactivation Audit}: A full scan of all 52.1M training lines (26.6M unique pairs) reveals minimal pair-level overlap on \textsc{Pulli-Eval-5K} (2.1\%, 103/4,993). On the 216-item audited suite, partitioning performance by seen ($n=110$) versus unseen ($n=106$) training pairs demonstrates that \textsc{Pulli-A3} does not degrade on unseen items (70.0\% seen vs 73.6\% unseen; $+3.6\text{ pp}$), while Microsoft Azure drops by $-7.2\text{ pp}$ (84.5\% to 77.4\%) and Sarvam drops by $-3.1\text{ pp}$ (68.2\% to 65.1\%, identical to \textsc{IndicXlit}'s $-3.1\text{ pp}$ drop from 69.1\% to 66.0\%). \textsc{Pulli}'s lead over Sarvam expands from $+1.8\text{ pp}$ on seen pairs ($b=16, c=14$) to $+8.5\text{ pp}$ on genuinely unseen pairs ($b=21, c=12, p=0.16$). Crucially, on the 100-item public \textsc{Aksharantar} holdout split, pair-level contamination is strictly 0.0\% (0/50 Tamil, 0/50 Malayalam), where \textsc{Pulli-A3} achieves 82.0\% vs 32.0\% for Sarvam ($+50.0\text{ pp}$, $b=51, c=1, p=2.4 \times 10^{-14}$) and 70.0\% for \textsc{IndicXlit-A0} ($b=15, c=3, p=0.0075$). Furthermore, to prevent memorisation artifacts and isolate genuine neural generalisation, the Tier-1 Core Lexicon Trie was 100\% deactivated during all macro (5,000-sample), golden diagnostic (216-sample), and \textsc{Aksharantar} holdout (100-sample) evaluations (0\% trie hits across all reported benchmarks); all reported benchmark scores reflect unassisted sequence-to-sequence Transformer inference.
+    \item \textbf{Licensing \& Data Availability}: Both benchmarks, alongside evaluation scripts and caching harnesses, will be released under the Creative Commons Attribution 4.0 International (\textsc{CC BY 4.0}) licence upon publication.
+\end{itemize}
+
+\section{Statistical Hypothesis Testing \& $2\times 2$ Contingency Matrices}
+\label{app:contingency}
+
+Table~\ref{tab:main_results} evaluates the macro performance of \textsc{Pulli-A2} against replicated \textsc{IndicXlit-A0} across all 5,000 benchmark samples. For paired McNemar testing, the complete $2\times 2$ contingency cells $(a, b, c, d)$---where $a$ is both models correct, $b$ is correct only under A2, $c$ is correct only under A0, and $d$ is neither correct---are documented below:
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+    \item \textbf{Kannada (\texttt{kn-IN})}: $a=344, b=58, c=24^*, d=199$ (exact $p = 2.2 \times 10^{-4}$)
+    \item \textbf{Malayalam (\texttt{ml-IN})}: $a=310, b=60, c=30^*, d=225$ (exact $p = 0.0021$)
+    \item \textbf{Bengali (\texttt{bn-IN})}: $a=275, b=58, c=29^*, d=263$ (exact $p = 0.0025$)
+    \item \textbf{Gujarati (\texttt{gu-IN})}: $a=277, b=55, c=30^\dagger, d=263$ (exact $p = 0.0088$)
+    \item \textbf{Tamil (\texttt{ta-IN})}: $a=306, b=54, c=30^\dagger, d=235$ (exact $p = 0.0116$)
+    \item \textbf{Hindi (\texttt{hi-IN})}: $a=262, b=60, c=37^\dagger, d=266$ (exact $p = 0.025$)
+    \item \textbf{Telugu (\texttt{te-IN})}: $a=374, b=43, c=28, d=180$ (exact $p = 0.096$)
+    \item \textbf{Marathi (\texttt{mr-IN})}: $a=311, b=42, c=27, d=245$ (exact $p = 0.091$)
+    \item \textbf{Pooled Benchmark ($N=5,000$)}: $a=2459, b=430, c=235^*, d=1876$ (exact $p = 3.5 \times 10^{-14}$)
+\end{itemize}
+$^*$Statistically significant under family-wise Bonferroni correction ($\alpha = 0.00625$). $^\dagger$Significant at nominal level ($\alpha = 0.05$).
+
+\section{Extended Related Work}
+\label{app:related}
+
+\textbf{Indic Language Technologies}: The \textsc{Aksharantar} benchmark and multilingual \textsc{IndicXlit} baseline \citep{madhani2023aksharantar} established large-scale transliteration baselines across 21 Indic languages.
+
+\textbf{In-the-Wild Romanisation Corpora}: Research on code-mixed Dravidian social media text established that noisy Romanised user text exhibits severe phonetic distortion requiring specialised feature handling \citep{lakshmanan2020theedhum}. Inductive biases and tokenisation strategies across morphologically rich Indic languages were investigated by \citet{vemula-etal-2025-rethinking}. The limits of phonological supervision on benchmark text and its contrast with spoken speech acoustics were studied by \citet{lakshmanan2026valimeli}.
+
+\section{Typological Scope of Classical Phonotactic Priors across Dravidian Languages}
+\label{app:dravidian_typology}
+
+We delineate the precise linguistic and typological boundaries of classical phonotactic priors across the four evaluated Dravidian languages:
+\begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+    \item \textbf{Tamil and Malayalam (Stop-Voicing Allophony)}: The \textit{Tolk\={a}ppiyam} (\textit{E\d{l}uttatik\={a}ram}; c.\ 300 BCE--200 CE; \citealp{tolkappiyam}) codifies Old Tamil phonology, establishing a single series of voiceless plosives (\textit{vallinam}: $k, c, \text{\d{t}}, t, p, \text{\b{r}}$) operating under strict positional allophony (voiceless word-initially and when geminated, but voiced post-nasally and lenited intervocalically; \citealp{niklas1988tamil, lakshmanan2025biconsonantal}). Because Malayalam historically diverged from Western Middle Tamil between the 9th and 13th centuries CE \citep{ramaswamiyyar1936malayalam, krishnamurti2003dravidian}, its native vocabulary, together with early nativised loans (\textit{tadbhava}), inherits this complementary voicing distribution. While Malayalam came to be written in the Grantha-derived \textit{\={A}rya-e\d{l}utt\u{u}} script, whose voiced and aspirated letters serve Sanskrit borrowings (\textit{tatsama}), words within the native phonological system, including nativised loans, keep the single-stop allophonic distribution: English \textit{company} is written \textit{kampani} and pronounced [kambani], the voiceless grapheme \textit{pa} voiced after the nasal.
+    \item \textbf{Kannada and Telugu (Contrastive Voicing vs.\ Vir\={a}ma Regularisation)}: Kannada (South Dravidian) and Telugu (South-Central Dravidian) possess independent epigraphic and literary grammatical traditions (\textit{Kavir\={a}jam\={a}rga}, Ke\'{s}ir\={a}ja's \textit{\'{S}abdama\d{n}idarpa\d{n}a}, and \textit{\={A}ndhra \'{S}abda Cint\={a}ma\d{n}i}; \citealp{krishnamurti2003dravidian, zvelebil1990dravidian}). Both languages feature phonemically contrastive voiced stops with dedicated graphemes (e.g.\ Kannada \textit{ka} vs \textit{ga}; Telugu \textit{ka} vs \textit{ga}). We do \textbf{not} claim that \textit{Tolk\={a}ppiyam} stop-voicing rules govern Kannada or Telugu inventories. Rather, what unifies the Dravidian champion routing (\textsc{Pulli-A3}) across all four scripts is \textbf{vir\={a}ma (\textit{pu\d{l}\d{l}i} [\textit{candrakkala} / \textit{pollu}]) structural regularisation ($\mathcal{L}_{\text{pu\d{l}\d{l}i}}$)}, which penalises broken ligatures and supervises fortis geminates (\textit{dvitva}) against spurious vowel insertions in conversational mobile typing, alongside target-grounded vowel length reconstruction.
+\end{enumerate}
+
+\section{Why Source-Side Phonological Supervision Does Not Help}
+\label{app:information_theory}
+
+\textsc{Pulli} transliterates from Roman to native script, so stop voicing is carried by the input: voiced and voiceless spellings of a native single stop map to the same output grapheme (e.g.\ \texttt{thambi} and \texttt{thampi} both to \textit{tampi}). An auxiliary head that predicts phonotactic context from the source string therefore supervises information the encoder already reads, which is consistent with \textsc{Pulli-A1} (53.1\%) not improving on the unregularised baseline (\textsc{IndicXlit-A0}, 53.9\%); \citet{lakshmanan2026valimeli} likewise find no gain from phonological supervision with Transformer models. What does differ between benchmark and conversational text is the input distribution: benchmark romanisations follow elicited spelling conventions, whereas conversational typing is more often phonetic (\textit{e.g.}\ \texttt{thangam}, \texttt{kambani}). Input-side chat augmentation (\textsc{Pulli-A2}, 57.8\%; $p = 3.5 \times 10^{-14}$) and target-grounded \textit{pu\d{l}\d{l}i} structural loss (\textsc{Pulli-A3}, 57.4\%; $p = 1.2 \times 10^{-11}$) address that mismatch, and that is where the significant gains appear.
+
+\section*{Use of AI-Assisted Technologies}
+During the preparation and execution of this research, the author utilised AI-assisted systems for specialised research workflows: Anthropic Claude was utilised during initial system design ideation and as an automated peer reviewer providing critical structural critique on working drafts; Google Antigravity / Gemini was utilised as an agentic pair-programming assistant for implementing data processing scripts, orchestrating PyTorch benchmark runs, compiling diagnostic scorecards, and formatting \LaTeX\ typography and bibliography assets. The author conceived the research architecture, directed the experimental methodology, verified all empirical benchmark data, authored the manuscript, and takes full scientific and legal responsibility for the integrity and conclusions of this publication.
+
+\vspace{1.5em}
+\section{Qualitative Mechanical Error Case Studies}
+\label{app:case_studies}
+
+Table~\ref{tab:case_studies} provides qualitative side-by-side error case studies demonstrating typical mechanical failure classes encountered in conversational user text.
+
+\input{table_case_studies.tex}
+
+% The NeurIPS checklist is explicitly not required for GlobalSouthAI @ NeurIPS 2026:
+% \newpage
+% \input{checklist.tex}
+
+\end{document}

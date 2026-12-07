@@ -1,0 +1,29 @@
+{
+ "checkpoint": "models/multilingual_multitask_a3_best.pt",
+ "items": "216-item audited suite inputs",
+ "reps": 5,
+ "batch_size": 1,
+ "decode": "greedy",
+ "trie": "not loaded",
+ "machine": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+ "processor": "arm",
+ "torch": "2.13.0",
+ "results": {
+  "mps": {
+   "n_calls": 1080,
+   "mean_ms": 19.087,
+   "sd_ms": 6.87,
+   "median_ms": 18.044,
+   "p95_ms": 31.286,
+   "params_M": 11.297
+  },
+  "cpu": {
+   "n_calls": 1080,
+   "mean_ms": 18.74,
+   "sd_ms": 6.115,
+   "median_ms": 18.303,
+   "p95_ms": 30.049,
+   "params_M": 11.297
+  }
+ }
+}

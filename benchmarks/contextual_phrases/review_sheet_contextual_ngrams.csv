@@ -1,0 +1,107 @@
+ID,Language,Lang Code,Roman Phrase,Target Native Script,Semantic Sense,Probe Word,Validation Status
+ctx_0001,Tamil,ta-IN,padam paathen,படம் பார்த்தேன்,Movie sense (padam -> படம்),padam,Verified
+ctx_0002,Tamil,ta-IN,padam padichen,பாடம் படித்தேன்,Lesson sense (padam -> பாடம்),padam,Verified
+ctx_0003,Tamil,ta-IN,enakku kooda theriyum,எனக்கு கூட தெரியும்,Particle 'also' (kooda -> கூட),kooda,Verified
+ctx_0004,Tamil,ta-IN,kooda senthu vaanga,கூட சேர்ந்து வாங்க,Adverbial 'together' (kooda -> கூட),kooda,Verified
+ctx_0005,Tamil,ta-IN,vaali niraiya thanni,வாளி நிறைய தண்ணி,Bucket noun (vaali -> வாளி),vaali,Verified
+ctx_0006,Tamil,ta-IN,vaali mannar aatchi,வாலி மன்னர் ஆட்சி,Proper Name/Epic character (vaali -> வாலி),vaali,Verified
+ctx_0007,Tamil,ta-IN,kal eduthu eri,கல் எடுத்து எறி,Stone noun (kal -> கல்),kal,Verified
+ctx_0008,Tamil,ta-IN,kaal vali edukudhu,கால் வலி எடுக்குது,Leg noun (kaal -> கால்),kaal,Verified
+ctx_0009,Tamil,ta-IN,manasu sari illa,மனசு சரி இல்ல,Alright/Okay sense (sari -> சரி),sari,Verified
+ctx_0010,Tamil,ta-IN,saree katti irukanga,புடவை கட்டி இருக்காங்க / சேலை கட்டி இருக்காங்க,Garment loanword,sari,Verified
+ctx_0011,Tamil,ta-IN,eppadi irukkeenga,எப்படி இருக்கீங்க,Polite inquiry 'How are you?',,Verified
+ctx_0012,Tamil,ta-IN,nalla irukken,நல்லா இருக்கேன்,Response 'I am fine',,Verified
+ctx_0013,Tamil,ta-IN,kadaikku polama,கடைக்கு போலாமா,Interrogative motion clause,,Verified
+ctx_0014,Tamil,ta-IN,veettukku pogalaam,வீட்டுக்கு போகலாம்,Cohortative modal 'Let's go home',,Verified
+ctx_0015,Tamil,ta-IN,idhu enakku puriyala,இது எனக்கு புரியல,Negative comprehension clause,,Verified
+ctx_0016,Tamil,ta-IN,romba nandri nanba,ரொம்ப நன்றி நண்பா,Gratitude expression,,Verified
+ctx_0017,Tamil,ta-IN,seekiram vaanga,சீக்கிரம் வாங்க,Polite imperative 'Come quickly',,Verified
+ctx_0018,Tamil,ta-IN,inniku enna samayal,இன்னைக்கு என்ன சமையல்,Colloquial daily question,,Verified
+ctx_0019,Tamil,ta-IN,naalaikku paarkkalaam,நாளைக்கு பார்க்கலாம்,Temporal future farewell,,Verified
+ctx_0020,Tamil,ta-IN,kaapi kudicheengala,காபி குடிச்சீங்களா,Hospitality question,,Verified
+ctx_0021,Tamil,ta-IN,marakka mudiyadhu,மறக்க முடியாது,Negative modal expression,,Verified
+ctx_0022,Tamil,ta-IN,solla vandhadha sollu,சொல்ல வந்தத சொல்லு,Conversational imperative,,Verified
+ctx_0023,Tamil,ta-IN,oru nimisham irunga,ஒரு நிமிஷம் இருங்க,Polite request 'Wait a minute',,Verified
+ctx_0024,Tamil,ta-IN,engae poringa,எங்கே போறீங்க,Direct question 'Where are you going?',,Verified
+ctx_0025,Tamil,ta-IN,konjam thallunga,கொஞ்சம் தள்ளுங்க,Polite motion request,,Verified
+ctx_0026,Malayalam,ml-IN,cinema kollam,സിനിമ കൊള്ളാം,Approval sense (kollam -> കൊള്ളാം),kollam,Verified
+ctx_0027,Malayalam,ml-IN,kollam town,കൊല്ലം ടൗൺ,Toponym/Place sense (kollam -> കൊല്ലം),kollam,Verified
+ctx_0028,Malayalam,ml-IN,kollam jilla collector,കൊല്ലം ജില്ലാ കളക്ടർ,Administrative district sense,kollam,Verified
+ctx_0029,Malayalam,ml-IN,kollam varsham,കൊല്ലവർഷം,Malayalam calendar era sense,kollam,Verified
+ctx_0030,Malayalam,ml-IN,pari paatu,പാരി പാട്ട്,Proper/Melodic compound,pari,Verified
+ctx_0031,Malayalam,ml-IN,kaalam maarunnu,കാലം മാറുന്നു,Time/Era noun (kaalam -> കാലം),kaalam,Verified
+ctx_0032,Malayalam,ml-IN,kalam udanju,കലം ഉടഞ്ഞു,Clay pot noun (kalam -> കലം),kalam,Verified
+ctx_0033,Malayalam,ml-IN,namaskaram sughamaano,നമസ്കാരം സുഖമാണോ,Universal greeting 'Are you well?',,Verified
+ctx_0034,Malayalam,ml-IN,njan ippol thanne varam,ഞാൻ ഇപ്പോൾ തന്നെ വരാം,Temporal immediate arrival,,Verified
+ctx_0035,Malayalam,ml-IN,enthaanu visheshangal,എന്താണ് വിശേഷങ്ങൾ,Colloquial news inquiry,,Verified
+ctx_0036,Malayalam,ml-IN,chaya kudicho,ചായ കുടിച്ചോ,Daily tea inquiry,,Verified
+ctx_0037,Malayalam,ml-IN,naale kaanam,നാളെ കാണാം,Farewell 'See you tomorrow',,Verified
+ctx_0038,Malayalam,ml-IN,valare nannayi,വളരെ നന്നായി,Praise 'Very well done',,Verified
+ctx_0039,Malayalam,ml-IN,ivide irikku,ഇവിടെ ഇരിക്കൂ,Polite imperative 'Sit here',,Verified
+ctx_0040,Malayalam,ml-IN,pettannu thirichu vaa,പെട്ടെന്ന് തിരിച്ചു വാ,Imperative 'Come back fast',,Verified
+ctx_0041,Malayalam,ml-IN,manassilaayo suhruthe,മനസ്സിലായോ സുഹൃത്തേ,Comprehension vocative inquiry,,Verified
+ctx_0042,Malayalam,ml-IN,otta thavana koodi,ഒറ്റ തവണ കൂടി,Adverbial 'One more time',,Verified
+ctx_0043,Malayalam,ml-IN,oottupura sandarshanam,ഊട്ടുപുര സന്ദർശനം,Cultural nominal compound,,Verified
+ctx_0044,Malayalam,ml-IN,mazha peyyunnu,മഴ പെയ്യുന്നു,Weather descriptive sentence,,Verified
+ctx_0045,Telugu,te-IN,andaram kalisi veldam,అందరం కలిసి వెళ్దాం,Together adverbial (kalisi -> కలిసి),kalisi,Verified
+ctx_0046,Telugu,te-IN,nenu aayana ni kalisi,నేను ఆయన ని కలిసి,Met verb participle (kalisi -> కలిసి),kalisi,Verified
+ctx_0047,Telugu,te-IN,manchi neellu thaagu,మంచి నీళ్లు తాగు,Drinking water (neellu -> నీళ్లు),neellu,Verified
+ctx_0048,Telugu,te-IN,kallu terichi choodu,కళ్లు తెరిచి చూడు,Eyes noun (kallu -> కళ్లు),kallu,Verified
+ctx_0049,Telugu,te-IN,namaskaram meeku ela undi,నమస్కారం మీకు ఎలా ఉంది,Polite health inquiry,,Verified
+ctx_0050,Telugu,te-IN,chala baagundi,చాలా బాగుంది,Appreciation 'Very good',,Verified
+ctx_0051,Telugu,te-IN,repu podduna kaludhaama,రేపు పొద్దున కలుద్దామా,Planning interrogative,,Verified
+ctx_0052,Telugu,te-IN,tiffin chesaara,టిఫిన్ చేశారా,Daily meal inquiry,,Verified
+ctx_0053,Telugu,te-IN,nenu ippude vachanu,నేను ఇప్పుడే వచ్చాను,Immediate past arrival,,Verified
+ctx_0054,Telugu,te-IN,malli kaluddam,మళ్ళీ కలుద్దాం,Farewell 'Let us meet again',,Verified
+ctx_0055,Telugu,te-IN,inka emiti sangathulu,ఇంకా ఏమిటి సంగతులు,Colloquial news inquiry,,Verified
+ctx_0056,Telugu,te-IN,dhanyavaadamulu andhariki,ధన్యవాదములు అందరికీ,Formal collective gratitude,,Verified
+ctx_0057,Telugu,te-IN,ekkadiki velthunnaaru,ఎక్కడికి వెళ్తున్నారు,Polite destination inquiry,,Verified
+ctx_0058,Telugu,te-IN,twaraga randi,త్వరగా రండి,Polite imperative 'Come fast',,Verified
+ctx_0059,Kannada,kn-IN,tumba channagide,ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,Adverbial 'Very nice' (tumba -> ತುಂಬಾ),tumba,Verified
+ctx_0060,Kannada,kn-IN,yaru bandaru,ಯಾರು ಬಂದರು,Interrogative 'Who came?' (yaru -> ಯಾರು),yaru,Verified
+ctx_0061,Kannada,kn-IN,manege hogi,ಮನೆಗೆ ಹೋಗಿ,Dative motion 'Go home',manege,Verified
+ctx_0062,Kannada,kn-IN,oota aayitha,ಊಟ ಆಯ್ತಾ,Colloquial meal inquiry,oota,Verified
+ctx_0063,Kannada,kn-IN,namaskara hegiddeera,ನಮಸ್ಕಾರ ಹೇಗಿದ್ದೀರಾ,Polite inquiry 'How are you?',,Verified
+ctx_0064,Kannada,kn-IN,naanu chennagiddene,ನಾನು ಚೆನ್ನಾಗಿದ್ದೇನೆ,Response 'I am fine',,Verified
+ctx_0065,Kannada,kn-IN,matte sigona,ಮತ್ತೆ ಸಿಗೋಣ,Farewell 'Let us meet again',,Verified
+ctx_0066,Kannada,kn-IN,dayavittu kootkoli,ದಯವಿಟ್ಟು ಕೂತ್ಕೊಳ್ಳಿ,Polite request 'Please sit',,Verified
+ctx_0067,Kannada,kn-IN,bengalurige swagatha,ಬೆಂಗಳೂರಿಗೆ ಸ್ವಾಗತ,Welcome greeting,,Verified
+ctx_0068,Kannada,kn-IN,tumba dhanyavadagalu,ತುಂಬಾ ಧನ್ಯವಾದಗಳು,Deep gratitude expression,,Verified
+ctx_0069,Kannada,kn-IN,yaavaga barteera,ಯಾವಾಗ ಬರ್ತೀರಾ,Time arrival inquiry,,Verified
+ctx_0070,Kannada,kn-IN,swalpa bega banni,ಸ್ವಲ್ಪ ಬೇಗ ಬನ್ನಿ,Polite urgency request,,Verified
+ctx_0071,Hindi,hi-IN,mujhe sona hai,मुझे सोना है,Sleep verb sense (sona -> सोना),sona,Verified
+ctx_0072,Hindi,hi-IN,sona chandi ke daam,सोना चांदी के दाम,Gold noun sense (sona -> सोना),sona,Verified
+ctx_0073,Hindi,hi-IN,aaj kal ki baat,आज कल की बात,Temporal 'nowadays' (kal -> कल),kal,Verified
+ctx_0074,Hindi,hi-IN,kal aana,कल आना,Future 'tomorrow' (kal -> कल),kal,Verified
+ctx_0075,Hindi,hi-IN,paani peena hai,पानी पीना है,Drink verb (peena -> पीना),peena,Verified
+ctx_0076,Hindi,hi-IN,pila rang,पीला रंग,Yellow adjective (pila -> पीला),pila,Verified
+ctx_0077,Hindi,hi-IN,namaste aap kaise hain,नमस्ते आप कैसे हैं,Polite Hindi greeting inquiry,,Verified
+ctx_0078,Hindi,hi-IN,main theek hoon,मैं ठीक हूँ / मैं ठीक हूं,Response 'I am fine',,Verified
+ctx_0079,Hindi,hi-IN,bahut accha laga,बहुत अच्छा लगा,Emotional appreciation,,Verified
+ctx_0080,Hindi,hi-IN,phir milenge,फिर मिलेंगे,Farewell 'We will meet again',,Verified
+ctx_0081,Hindi,hi-IN,kya chal raha hai,क्या चल रहा है,Casual 'What is going on?',,Verified
+ctx_0082,Hindi,hi-IN,khana kha liya kya,खाना खा लिया क्या,Everyday meal inquiry,,Verified
+ctx_0083,Hindi,hi-IN,chalo chalte hain,चलो चलते हैं,Cohortative 'Let us go',,Verified
+ctx_0084,Hindi,hi-IN,aapka shubh naam,आपका शुभ नाम,Polite name inquiry,,Verified
+ctx_0085,Hindi,hi-IN,jaldi aao,जल्दी आओ,Imperative 'Come quickly',,Verified
+ctx_0086,Hindi,hi-IN,mujhe samajh nahi aaya,मुझे समझ नहीं आया,Negative comprehension,,Verified
+ctx_0087,Bengali,bn-IN,nomoshkar kemon achhen,নমস্কার কেমন আছেন,Polite Bengali greeting inquiry,,Verified
+ctx_0088,Bengali,bn-IN,aami bhalo aachhi,আমি ভালো আছি,Response 'I am well',,Verified
+ctx_0089,Bengali,bn-IN,khub sundor hoyechhe,খুব সুন্দর হয়েছে,Praise 'It turned out very beautiful',,Verified
+ctx_0090,Bengali,bn-IN,aabar dekha hobe,আবার দেখা হবে,Farewell 'See you again',,Verified
+ctx_0091,Bengali,bn-IN,ki khobor bolo,কী খবর বলো,Casual inquiry 'Tell me the news',,Verified
+ctx_0092,Bengali,bn-IN,cha khaben naki,চা খাবেন নাকি,Tea hospitality question,,Verified
+ctx_0093,Bengali,bn-IN,bhalobashar shohor kolkata,ভালোবাসার শহর কলকাতা,Cultural descriptive nominal phrase,,Verified
+ctx_0094,Bengali,bn-IN,tumi kothay jaaccho,তুমি কোথায় যাচ্ছ,Destination inquiry,,Verified
+ctx_0095,Gujarati,gu-IN,kem chho majama,કેમ છો મજામાં,Classic Gujarati greeting 'How are you? Fine',,Verified
+ctx_0096,Gujarati,gu-IN,aaje shu banavyu chhe,આજે શું બનાવ્યું છે,Daily culinary inquiry,,Verified
+ctx_0097,Gujarati,gu-IN,fari malishu,ફરી મળીશું,Farewell 'We will meet again',,Verified
+ctx_0098,Gujarati,gu-IN,khub aabhaar tamaro,ખૂબ આભાર તમારો,Deep gratitude expression,,Verified
+ctx_0099,Gujarati,gu-IN,mane khabar nathi,મને ખબર નથી,Negative knowledge 'I do not know',,Verified
+ctx_0100,Gujarati,gu-IN,tame kyare aavsho,તમે ક્યારે આવશો,Temporal arrival inquiry,,Verified
+ctx_0101,Marathi,mr-IN,namaskar kase aahat,नमस्कार कसे आहात,Polite Marathi greeting inquiry,,Verified
+ctx_0102,Marathi,mr-IN,mi mazaat aahe,मी मजेत आहे,Response 'I am fine',,Verified
+ctx_0103,Marathi,mr-IN,punha bhetu,पुन्हा भेटू,Farewell 'Let us meet again',,Verified
+ctx_0104,Marathi,mr-IN,khup khup dhanyavad,खूप खूप धन्यवाद,Warm gratitude expression,,Verified
+ctx_0105,Marathi,mr-IN,mala mahit nahi,मला माहित नाही / मला माहिती नाही,Negative knowledge 'I do not know',,Verified
+ctx_0106,Marathi,mr-IN,aaj cha divas chaan aahe,आजचा दिवस छान आहे,Positive day descriptive sentence,,Verified

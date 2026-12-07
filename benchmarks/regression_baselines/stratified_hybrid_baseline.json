@@ -1,0 +1,5024 @@
+{
+  "timestamp": "2026-09-27 20:26:46",
+  "suite_name": "stratified",
+  "mode": "hybrid",
+  "total_items": 716,
+  "accuracy": 60.614525139664806,
+  "items": {
+    "golden_216_1": {
+      "roman": "thalaivaa",
+      "lang_code": "ta-IN",
+      "target": "தலைவா",
+      "prediction": "தலைவா",
+      "is_match": true
+    },
+    "golden_216_2": {
+      "roman": "neraya",
+      "lang_code": "ta-IN",
+      "target": "நிறைய",
+      "prediction": "நிறைய",
+      "is_match": true
+    },
+    "golden_216_3": {
+      "roman": "podunga",
+      "lang_code": "ta-IN",
+      "target": "போடுங்க",
+      "prediction": "போடுங்கள்",
+      "is_match": false
+    },
+    "golden_216_4": {
+      "roman": "solren",
+      "lang_code": "ta-IN",
+      "target": "சொல்றேன்",
+      "prediction": "சொல்ரென்",
+      "is_match": false
+    },
+    "golden_216_5": {
+      "roman": "engada",
+      "lang_code": "ta-IN",
+      "target": "எங்கடா",
+      "prediction": "எங்கடா",
+      "is_match": true
+    },
+    "golden_216_6": {
+      "roman": "sollitu",
+      "lang_code": "ta-IN",
+      "target": "சொல்லிட்டு",
+      "prediction": "சொல்லிட்டு",
+      "is_match": true
+    },
+    "golden_216_7": {
+      "roman": "gommala",
+      "lang_code": "ta-IN",
+      "target": "கொம்மால",
+      "prediction": "கொம்மாலா",
+      "is_match": false
+    },
+    "golden_216_8": {
+      "roman": "theriyala",
+      "lang_code": "ta-IN",
+      "target": "தெரியல",
+      "prediction": "தெரியல",
+      "is_match": true
+    },
+    "golden_216_9": {
+      "roman": "kadaisila",
+      "lang_code": "ta-IN",
+      "target": "கடைசில",
+      "prediction": "கடைசில",
+      "is_match": true
+    },
+    "golden_216_10": {
+      "roman": "saapda",
+      "lang_code": "ta-IN",
+      "target": "சாப்பிட",
+      "prediction": "சாப்ட",
+      "is_match": false
+    },
+    "golden_216_11": {
+      "roman": "vidamaten",
+      "lang_code": "ta-IN",
+      "target": "விடமாட்டேன்",
+      "prediction": "விடமாட்டேன்",
+      "is_match": true
+    },
+    "golden_216_12": {
+      "roman": "theedhum",
+      "lang_code": "ta-IN",
+      "target": "தீதும்",
+      "prediction": "தீதும்",
+      "is_match": true
+    },
+    "golden_216_13": {
+      "roman": "nandrum",
+      "lang_code": "ta-IN",
+      "target": "நன்றும்",
+      "prediction": "நன்றும்",
+      "is_match": true
+    },
+    "golden_216_14": {
+      "roman": "pirarthara",
+      "lang_code": "ta-IN",
+      "target": "பிறர்தர",
+      "prediction": "பிறர்தர",
+      "is_match": true
+    },
+    "golden_216_15": {
+      "roman": "vaathiyaar",
+      "lang_code": "ta-IN",
+      "target": "வாத்தியார்",
+      "prediction": "வாத்தியார்",
+      "is_match": true
+    },
+    "golden_216_16": {
+      "roman": "vettukku",
+      "lang_code": "ta-IN",
+      "target": "வெட்டுக்கு",
+      "prediction": "வெட்டுக்கு",
+      "is_match": true
+    },
+    "golden_216_17": {
+      "roman": "veettukku",
+      "lang_code": "ta-IN",
+      "target": "வீட்டுக்கு",
+      "prediction": "வீட்டுக்கு",
+      "is_match": true
+    },
+    "golden_216_18": {
+      "roman": "automation",
+      "lang_code": "ta-IN",
+      "target": "ஆட்டோமேஷன்",
+      "prediction": "ஆட்டோமேஷன்",
+      "is_match": true
+    },
+    "golden_216_19": {
+      "roman": "camera",
+      "lang_code": "ta-IN",
+      "target": "கேமரா",
+      "prediction": "கேமரா",
+      "is_match": true
+    },
+    "golden_216_20": {
+      "roman": "acting",
+      "lang_code": "ta-IN",
+      "target": "ஆக்டிங்",
+      "prediction": "ஆக்டிங்",
+      "is_match": true
+    },
+    "golden_216_21": {
+      "roman": "interview",
+      "lang_code": "ta-IN",
+      "target": "இன்டர்வியூ",
+      "prediction": "இன்டர்வியூ",
+      "is_match": true
+    },
+    "golden_216_22": {
+      "roman": "director",
+      "lang_code": "ta-IN",
+      "target": "டைரக்டர்",
+      "prediction": "டைரக்டர்",
+      "is_match": true
+    },
+    "golden_216_23": {
+      "roman": "super",
+      "lang_code": "ta-IN",
+      "target": "சூப்பர்",
+      "prediction": "சூப்பர்",
+      "is_match": true
+    },
+    "golden_216_24": {
+      "roman": "semma",
+      "lang_code": "ta-IN",
+      "target": "செம்ம",
+      "prediction": "செம்ம",
+      "is_match": true
+    },
+    "golden_216_25": {
+      "roman": "romba",
+      "lang_code": "ta-IN",
+      "target": "ரொம்ப",
+      "prediction": "ரொம்ப",
+      "is_match": true
+    },
+    "golden_216_26": {
+      "roman": "verithanam",
+      "lang_code": "ta-IN",
+      "target": "வெறித்தனம்",
+      "prediction": "வெறித்தனம்",
+      "is_match": true
+    },
+    "golden_216_27": {
+      "roman": "sambavam",
+      "lang_code": "ta-IN",
+      "target": "சம்பவம்",
+      "prediction": "சம்பவம்",
+      "is_match": true
+    },
+    "golden_216_28": {
+      "roman": "marana",
+      "lang_code": "ta-IN",
+      "target": "மரண",
+      "prediction": "மரண",
+      "is_match": true
+    },
+    "golden_216_29": {
+      "roman": "thalaivar",
+      "lang_code": "ta-IN",
+      "target": "தலைவர்",
+      "prediction": "தலைவர்",
+      "is_match": true
+    },
+    "golden_216_30": {
+      "roman": "irukku",
+      "lang_code": "ta-IN",
+      "target": "இருக்கு",
+      "prediction": "இருக்கு",
+      "is_match": true
+    },
+    "golden_216_31": {
+      "roman": "irukken",
+      "lang_code": "ta-IN",
+      "target": "இருக்கேன்",
+      "prediction": "இருக்கேன்",
+      "is_match": true
+    },
+    "golden_216_32": {
+      "roman": "irukanga",
+      "lang_code": "ta-IN",
+      "target": "இருக்காங்க",
+      "prediction": "ங்க",
+      "is_match": false
+    },
+    "golden_216_33": {
+      "roman": "panunga",
+      "lang_code": "ta-IN",
+      "target": "பண்ணுங்க",
+      "prediction": "வுங்க",
+      "is_match": false
+    },
+    "golden_216_34": {
+      "roman": "pesunga",
+      "lang_code": "ta-IN",
+      "target": "பேசுங்க",
+      "prediction": "பேசுங்க",
+      "is_match": true
+    },
+    "golden_216_35": {
+      "roman": "paathu",
+      "lang_code": "ta-IN",
+      "target": "பார்த்து",
+      "prediction": "பார்த்து",
+      "is_match": true
+    },
+    "golden_216_36": {
+      "roman": "vanthu",
+      "lang_code": "ta-IN",
+      "target": "வந்து",
+      "prediction": "வந்து",
+      "is_match": true
+    },
+    "golden_216_37": {
+      "roman": "vandhu",
+      "lang_code": "ta-IN",
+      "target": "வந்து",
+      "prediction": "வந்து",
+      "is_match": true
+    },
+    "golden_216_38": {
+      "roman": "chennai",
+      "lang_code": "ta-IN",
+      "target": "சென்னை",
+      "prediction": "சென்னை",
+      "is_match": true
+    },
+    "golden_216_39": {
+      "roman": "madurai",
+      "lang_code": "ta-IN",
+      "target": "மதுரை",
+      "prediction": "மதுரை",
+      "is_match": true
+    },
+    "golden_216_40": {
+      "roman": "coimbatore",
+      "lang_code": "ta-IN",
+      "target": "கோயம்புத்தூர்",
+      "prediction": "காய்ம்பேட்டர்",
+      "is_match": false
+    },
+    "golden_216_41": {
+      "roman": "thiruvalluvar",
+      "lang_code": "ta-IN",
+      "target": "திருவள்ளுவர்",
+      "prediction": "திருவள்ளுவர்",
+      "is_match": true
+    },
+    "golden_216_42": {
+      "roman": "kamban",
+      "lang_code": "ta-IN",
+      "target": "கம்பன்",
+      "prediction": "கம்பன்",
+      "is_match": true
+    },
+    "golden_216_43": {
+      "roman": "bharathiyar",
+      "lang_code": "ta-IN",
+      "target": "பாரதியார்",
+      "prediction": "பாரதியார்",
+      "is_match": true
+    },
+    "golden_216_44": {
+      "roman": "azhagu",
+      "lang_code": "ta-IN",
+      "target": "அழகு",
+      "prediction": "அழகு",
+      "is_match": true
+    },
+    "golden_216_45": {
+      "roman": "tamizh",
+      "lang_code": "ta-IN",
+      "target": "தமிழ்",
+      "prediction": "தமிழ்",
+      "is_match": true
+    },
+    "golden_216_46": {
+      "roman": "kavithai",
+      "lang_code": "ta-IN",
+      "target": "கவிதை",
+      "prediction": "கவிதை",
+      "is_match": true
+    },
+    "golden_216_47": {
+      "roman": "singam",
+      "lang_code": "ta-IN",
+      "target": "சிங்கம்",
+      "prediction": "சிங்கம்",
+      "is_match": true
+    },
+    "golden_216_48": {
+      "roman": "panju",
+      "lang_code": "ta-IN",
+      "target": "பஞ்சு",
+      "prediction": "பஞ்சு",
+      "is_match": true
+    },
+    "golden_216_49": {
+      "roman": "kangal",
+      "lang_code": "ta-IN",
+      "target": "கண்கள்",
+      "prediction": "கணன்கள்",
+      "is_match": false
+    },
+    "golden_216_50": {
+      "roman": "nandri",
+      "lang_code": "ta-IN",
+      "target": "நன்றி",
+      "prediction": "நன்றி",
+      "is_match": true
+    },
+    "golden_216_51": {
+      "roman": "lalettan",
+      "lang_code": "ml-IN",
+      "target": "ലാലേട്ടൻ",
+      "prediction": "ലാലേട്ടൻ",
+      "is_match": true
+    },
+    "golden_216_52": {
+      "roman": "mammookka",
+      "lang_code": "ml-IN",
+      "target": "മമ്മൂക്ക",
+      "prediction": "മമ്മൂക്ക",
+      "is_match": true
+    },
+    "golden_216_53": {
+      "roman": "adipoli",
+      "lang_code": "ml-IN",
+      "target": "അടിപൊളി",
+      "prediction": "അടിപൊളി",
+      "is_match": true
+    },
+    "golden_216_54": {
+      "roman": "polichu",
+      "lang_code": "ml-IN",
+      "target": "പൊളിച്ചു",
+      "prediction": "പൊളിച്ചു",
+      "is_match": true
+    },
+    "golden_216_55": {
+      "roman": "aanu",
+      "lang_code": "ml-IN",
+      "target": "ആണ്",
+      "prediction": "ആണ്",
+      "is_match": true
+    },
+    "golden_216_56": {
+      "roman": "aano",
+      "lang_code": "ml-IN",
+      "target": "ആണോ",
+      "prediction": "ആണോ",
+      "is_match": true
+    },
+    "golden_216_57": {
+      "roman": "undu",
+      "lang_code": "ml-IN",
+      "target": "ഉണ്ട്",
+      "prediction": "ഉണ്ടു",
+      "is_match": false
+    },
+    "golden_216_58": {
+      "roman": "undo",
+      "lang_code": "ml-IN",
+      "target": "ഉണ്ടോ",
+      "prediction": "ഉണ്ടോ",
+      "is_match": true
+    },
+    "golden_216_59": {
+      "roman": "illa",
+      "lang_code": "ml-IN",
+      "target": "ഇല്ല",
+      "prediction": "ഇല്ല",
+      "is_match": true
+    },
+    "golden_216_60": {
+      "roman": "engil",
+      "lang_code": "ml-IN",
+      "target": "എങ്കിൽ",
+      "prediction": "എങ്കിൽ",
+      "is_match": true
+    },
+    "golden_216_61": {
+      "roman": "ente",
+      "lang_code": "ml-IN",
+      "target": "എന്റെ",
+      "prediction": "എന്റെ",
+      "is_match": true
+    },
+    "golden_216_62": {
+      "roman": "njan",
+      "lang_code": "ml-IN",
+      "target": "ഞാൻ",
+      "prediction": "ഞാൻ",
+      "is_match": true
+    },
+    "golden_216_63": {
+      "roman": "ippol",
+      "lang_code": "ml-IN",
+      "target": "ഇപ്പോൾ",
+      "prediction": "ഇപ്പോൽ",
+      "is_match": false
+    },
+    "golden_216_64": {
+      "roman": "ippo",
+      "lang_code": "ml-IN",
+      "target": "ഇപ്പോ",
+      "prediction": "ഇപ്പോ",
+      "is_match": true
+    },
+    "golden_216_65": {
+      "roman": "appol",
+      "lang_code": "ml-IN",
+      "target": "അപ്പോൾ",
+      "prediction": "അപ്പോൾ",
+      "is_match": true
+    },
+    "golden_216_66": {
+      "roman": "kollam",
+      "lang_code": "ml-IN",
+      "target": "['കൊള്ളാം', 'കൊല്ലം']",
+      "prediction": "കൊല്ലം",
+      "is_match": false
+    },
+    "golden_216_67": {
+      "roman": "cheyyaam",
+      "lang_code": "ml-IN",
+      "target": "ചെയ്യാം",
+      "prediction": "ചെയ്യാം",
+      "is_match": true
+    },
+    "golden_216_68": {
+      "roman": "pokaam",
+      "lang_code": "ml-IN",
+      "target": "പോകാം",
+      "prediction": "പോകാം",
+      "is_match": true
+    },
+    "golden_216_69": {
+      "roman": "pokunno",
+      "lang_code": "ml-IN",
+      "target": "പോകുന്നോ",
+      "prediction": "പോകുന്നോ",
+      "is_match": true
+    },
+    "golden_216_70": {
+      "roman": "varaan",
+      "lang_code": "ml-IN",
+      "target": "വരാൻ",
+      "prediction": "വരാൻ",
+      "is_match": true
+    },
+    "golden_216_71": {
+      "roman": "namaskaram",
+      "lang_code": "ml-IN",
+      "target": "നമസ്കാരം",
+      "prediction": "നമസ്കാരം",
+      "is_match": true
+    },
+    "golden_216_72": {
+      "roman": "sughamaano",
+      "lang_code": "ml-IN",
+      "target": "സുഖമാണോ",
+      "prediction": "സുഖമാണോ",
+      "is_match": true
+    },
+    "golden_216_73": {
+      "roman": "visheshangal",
+      "lang_code": "ml-IN",
+      "target": "വിശേഷങ്ങൾ",
+      "prediction": "വിശേഷങ്ങൾ",
+      "is_match": true
+    },
+    "golden_216_74": {
+      "roman": "manichitrathazhu",
+      "lang_code": "ml-IN",
+      "target": "മണിച്ചിത്രത്താഴ്",
+      "prediction": "മണിച്ചിത്രത്താഴ്",
+      "is_match": true
+    },
+    "golden_216_75": {
+      "roman": "thiruvananthapuram",
+      "lang_code": "ml-IN",
+      "target": "തിരുവനന്തപുരം",
+      "prediction": "തിരുവനന്തപുരം",
+      "is_match": true
+    },
+    "golden_216_76": {
+      "roman": "kochi",
+      "lang_code": "ml-IN",
+      "target": "കൊച്ചി",
+      "prediction": "കൊച്ചി",
+      "is_match": true
+    },
+    "golden_216_77": {
+      "roman": "kozhikode",
+      "lang_code": "ml-IN",
+      "target": "കോഴിക്കോട്",
+      "prediction": "കോഴിക്കോട്",
+      "is_match": true
+    },
+    "golden_216_78": {
+      "roman": "keralam",
+      "lang_code": "ml-IN",
+      "target": "കേരളം",
+      "prediction": "കേരളം",
+      "is_match": true
+    },
+    "golden_216_79": {
+      "roman": "malayalam",
+      "lang_code": "ml-IN",
+      "target": "മലയാളം",
+      "prediction": "മലയാളം",
+      "is_match": true
+    },
+    "golden_216_80": {
+      "roman": "chiri",
+      "lang_code": "ml-IN",
+      "target": "ചിരി",
+      "prediction": "ചിരി",
+      "is_match": true
+    },
+    "golden_216_81": {
+      "roman": "kandu",
+      "lang_code": "ml-IN",
+      "target": "കണ്ടു",
+      "prediction": "കണ്ടു",
+      "is_match": true
+    },
+    "golden_216_82": {
+      "roman": "thangam",
+      "lang_code": "ml-IN",
+      "target": "തങ്കം",
+      "prediction": "തങ്കം",
+      "is_match": true
+    },
+    "golden_216_83": {
+      "roman": "nanni",
+      "lang_code": "ml-IN",
+      "target": "നന്ദി",
+      "prediction": "നന്ദി",
+      "is_match": true
+    },
+    "golden_216_84": {
+      "roman": "kambani",
+      "lang_code": "ml-IN",
+      "target": "കമ്പനി",
+      "prediction": "കമ്പനി",
+      "is_match": true
+    },
+    "golden_216_85": {
+      "roman": "appam",
+      "lang_code": "ml-IN",
+      "target": "അപ്പം",
+      "prediction": "അപ്പം",
+      "is_match": true
+    },
+    "golden_216_86": {
+      "roman": "kettu",
+      "lang_code": "ml-IN",
+      "target": "കെട്ട്",
+      "prediction": "കെട്ടു",
+      "is_match": false
+    },
+    "golden_216_87": {
+      "roman": "super",
+      "lang_code": "ml-IN",
+      "target": "സൂപ്പർ",
+      "prediction": "സൂപ്പർ",
+      "is_match": true
+    },
+    "golden_216_88": {
+      "roman": "acting",
+      "lang_code": "ml-IN",
+      "target": "ആക്ടിംഗ്",
+      "prediction": "ആക്ടിംഗ്",
+      "is_match": true
+    },
+    "golden_216_89": {
+      "roman": "dislike",
+      "lang_code": "ml-IN",
+      "target": "ഡിസ്‌ലൈക്ക്",
+      "prediction": "ഡിസ്ലൈക്ക്",
+      "is_match": false
+    },
+    "golden_216_90": {
+      "roman": "trailer",
+      "lang_code": "ml-IN",
+      "target": "ട്രെയിലർ",
+      "prediction": "ട്രെയിലർ",
+      "is_match": true
+    },
+    "golden_216_91": {
+      "roman": "hain",
+      "lang_code": "hi-IN",
+      "target": "हैं",
+      "prediction": "हैं",
+      "is_match": true
+    },
+    "golden_216_92": {
+      "roman": "hai",
+      "lang_code": "hi-IN",
+      "target": "है",
+      "prediction": "है",
+      "is_match": true
+    },
+    "golden_216_93": {
+      "roman": "mein",
+      "lang_code": "hi-IN",
+      "target": "में",
+      "prediction": "में",
+      "is_match": true
+    },
+    "golden_216_94": {
+      "roman": "nahin",
+      "lang_code": "hi-IN",
+      "target": "नहीं",
+      "prediction": "नहीं",
+      "is_match": true
+    },
+    "golden_216_95": {
+      "roman": "kyun",
+      "lang_code": "hi-IN",
+      "target": "['क्यों', 'क्यूं']",
+      "prediction": "क्यों",
+      "is_match": false
+    },
+    "golden_216_96": {
+      "roman": "karein",
+      "lang_code": "hi-IN",
+      "target": "करें",
+      "prediction": "करें",
+      "is_match": true
+    },
+    "golden_216_97": {
+      "roman": "aayein",
+      "lang_code": "hi-IN",
+      "target": "आएं",
+      "prediction": "आयें",
+      "is_match": false
+    },
+    "golden_216_98": {
+      "roman": "yahan",
+      "lang_code": "hi-IN",
+      "target": "यहाँ",
+      "prediction": "यहाँ",
+      "is_match": true
+    },
+    "golden_216_99": {
+      "roman": "vahan",
+      "lang_code": "hi-IN",
+      "target": "वहाँ",
+      "prediction": "वहाँ",
+      "is_match": true
+    },
+    "golden_216_100": {
+      "roman": "kahan",
+      "lang_code": "hi-IN",
+      "target": "कहाँ",
+      "prediction": "कहाँ",
+      "is_match": true
+    },
+    "golden_216_101": {
+      "roman": "jahan",
+      "lang_code": "hi-IN",
+      "target": "जहाँ",
+      "prediction": "जहाँ",
+      "is_match": true
+    },
+    "golden_216_102": {
+      "roman": "zindagi",
+      "lang_code": "hi-IN",
+      "target": "ज़िंदगी",
+      "prediction": "ज़िंदगी",
+      "is_match": true
+    },
+    "golden_216_103": {
+      "roman": "zarurat",
+      "lang_code": "hi-IN",
+      "target": "ज़रूरत",
+      "prediction": "ज़रूरत",
+      "is_match": true
+    },
+    "golden_216_104": {
+      "roman": "film",
+      "lang_code": "hi-IN",
+      "target": "फ़िल्म",
+      "prediction": "फिल्म",
+      "is_match": false
+    },
+    "golden_216_105": {
+      "roman": "safal",
+      "lang_code": "hi-IN",
+      "target": "सफ़ल",
+      "prediction": "सफल",
+      "is_match": false
+    },
+    "golden_216_106": {
+      "roman": "khabar",
+      "lang_code": "hi-IN",
+      "target": "ख़बर",
+      "prediction": "खबर",
+      "is_match": false
+    },
+    "golden_216_107": {
+      "roman": "khuda",
+      "lang_code": "hi-IN",
+      "target": "ख़ुदा",
+      "prediction": "खुण्डा",
+      "is_match": false
+    },
+    "golden_216_108": {
+      "roman": "qanoon",
+      "lang_code": "hi-IN",
+      "target": "क़ानून",
+      "prediction": "क़ानून",
+      "is_match": true
+    },
+    "golden_216_109": {
+      "roman": "accha",
+      "lang_code": "hi-IN",
+      "target": "अच्छा",
+      "prediction": "अच्छा",
+      "is_match": true
+    },
+    "golden_216_110": {
+      "roman": "achha",
+      "lang_code": "hi-IN",
+      "target": "अच्छा",
+      "prediction": "अच्छा",
+      "is_match": true
+    },
+    "golden_216_111": {
+      "roman": "bahut",
+      "lang_code": "hi-IN",
+      "target": "बहुत",
+      "prediction": "बहुत",
+      "is_match": true
+    },
+    "golden_216_112": {
+      "roman": "bohot",
+      "lang_code": "hi-IN",
+      "target": "['बहुत', 'बोहोत']",
+      "prediction": "बहुत",
+      "is_match": false
+    },
+    "golden_216_113": {
+      "roman": "shukriya",
+      "lang_code": "hi-IN",
+      "target": "शुक्रिया",
+      "prediction": "शुक्रिया",
+      "is_match": true
+    },
+    "golden_216_114": {
+      "roman": "dhanyawad",
+      "lang_code": "hi-IN",
+      "target": "धन्यवाद",
+      "prediction": "धन्यवाद",
+      "is_match": true
+    },
+    "golden_216_115": {
+      "roman": "namaste",
+      "lang_code": "hi-IN",
+      "target": "नमस्ते",
+      "prediction": "नमस्ते",
+      "is_match": true
+    },
+    "golden_216_116": {
+      "roman": "namaskar",
+      "lang_code": "hi-IN",
+      "target": "नमस्कार",
+      "prediction": "नमस्कार",
+      "is_match": true
+    },
+    "golden_216_117": {
+      "roman": "aap",
+      "lang_code": "hi-IN",
+      "target": "आप",
+      "prediction": "आप",
+      "is_match": true
+    },
+    "golden_216_118": {
+      "roman": "kaise",
+      "lang_code": "hi-IN",
+      "target": "कैसे",
+      "prediction": "कैसे",
+      "is_match": true
+    },
+    "golden_216_119": {
+      "roman": "dilli",
+      "lang_code": "hi-IN",
+      "target": "दिल्ली",
+      "prediction": "दिल्ली",
+      "is_match": true
+    },
+    "golden_216_120": {
+      "roman": "mumbai",
+      "lang_code": "hi-IN",
+      "target": "मुंबई",
+      "prediction": "मुम्बई",
+      "is_match": false
+    },
+    "golden_216_121": {
+      "roman": "bhai",
+      "lang_code": "hi-IN",
+      "target": "भाई",
+      "prediction": "भाई",
+      "is_match": true
+    },
+    "golden_216_122": {
+      "roman": "dost",
+      "lang_code": "hi-IN",
+      "target": "दोस्त",
+      "prediction": "दोस्त",
+      "is_match": true
+    },
+    "golden_216_123": {
+      "roman": "pyaar",
+      "lang_code": "hi-IN",
+      "target": "प्यार",
+      "prediction": "प्यार",
+      "is_match": true
+    },
+    "golden_216_124": {
+      "roman": "chand",
+      "lang_code": "hi-IN",
+      "target": "चाँद",
+      "prediction": "छांद",
+      "is_match": false
+    },
+    "golden_216_125": {
+      "roman": "dant",
+      "lang_code": "hi-IN",
+      "target": "दांत",
+      "prediction": "डांट",
+      "is_match": false
+    },
+    "golden_216_126": {
+      "roman": "aankh",
+      "lang_code": "hi-IN",
+      "target": "आंख",
+      "prediction": "आंख",
+      "is_match": true
+    },
+    "golden_216_127": {
+      "roman": "gaav",
+      "lang_code": "hi-IN",
+      "target": "गाँव",
+      "prediction": "गाव",
+      "is_match": false
+    },
+    "golden_216_128": {
+      "roman": "paav",
+      "lang_code": "hi-IN",
+      "target": "पाँव",
+      "prediction": "पाव",
+      "is_match": false
+    },
+    "golden_216_129": {
+      "roman": "raat",
+      "lang_code": "hi-IN",
+      "target": "रात",
+      "prediction": "रात",
+      "is_match": true
+    },
+    "golden_216_130": {
+      "roman": "ghar",
+      "lang_code": "hi-IN",
+      "target": "घर",
+      "prediction": "घर",
+      "is_match": true
+    },
+    "golden_216_131": {
+      "roman": "nomoshkar",
+      "lang_code": "bn-IN",
+      "target": "নমস্কার",
+      "prediction": "নমস্কার",
+      "is_match": true
+    },
+    "golden_216_132": {
+      "roman": "namaskar",
+      "lang_code": "bn-IN",
+      "target": "নমস্কার",
+      "prediction": "নমস্কার",
+      "is_match": true
+    },
+    "golden_216_133": {
+      "roman": "shonar",
+      "lang_code": "bn-IN",
+      "target": "সোনার",
+      "prediction": "সোনার",
+      "is_match": true
+    },
+    "golden_216_134": {
+      "roman": "bhalobashi",
+      "lang_code": "bn-IN",
+      "target": "ভালোবাসি",
+      "prediction": "ভালোবাসী",
+      "is_match": false
+    },
+    "golden_216_135": {
+      "roman": "bhalobasi",
+      "lang_code": "bn-IN",
+      "target": "ভালোবাসি",
+      "prediction": "ভালোবাসী",
+      "is_match": false
+    },
+    "golden_216_136": {
+      "roman": "achhen",
+      "lang_code": "bn-IN",
+      "target": "আছেন",
+      "prediction": "আছেন",
+      "is_match": true
+    },
+    "golden_216_137": {
+      "roman": "kemon",
+      "lang_code": "bn-IN",
+      "target": "কেমন",
+      "prediction": "কেমন",
+      "is_match": true
+    },
+    "golden_216_138": {
+      "roman": "kolkata",
+      "lang_code": "bn-IN",
+      "target": "কলকাতা",
+      "prediction": "কলকাতা",
+      "is_match": true
+    },
+    "golden_216_139": {
+      "roman": "bangla",
+      "lang_code": "bn-IN",
+      "target": "বাংলা",
+      "prediction": "বাংলা",
+      "is_match": true
+    },
+    "golden_216_140": {
+      "roman": "rabindranath",
+      "lang_code": "bn-IN",
+      "target": "রবীন্দ্রনাথ",
+      "prediction": "রবীন্দ্রনাথ",
+      "is_match": true
+    },
+    "golden_216_141": {
+      "roman": "dhonnobad",
+      "lang_code": "bn-IN",
+      "target": "ধন্যবাদ",
+      "prediction": "ধন্যবাদ",
+      "is_match": true
+    },
+    "golden_216_142": {
+      "roman": "shobai",
+      "lang_code": "bn-IN",
+      "target": "সবাই",
+      "prediction": "শোবাই",
+      "is_match": false
+    },
+    "golden_216_143": {
+      "roman": "ekhon",
+      "lang_code": "bn-IN",
+      "target": "এখন",
+      "prediction": "এখন",
+      "is_match": true
+    },
+    "golden_216_144": {
+      "roman": "protidin",
+      "lang_code": "bn-IN",
+      "target": "প্রতিদিন",
+      "prediction": "প্রতিদিন",
+      "is_match": true
+    },
+    "golden_216_145": {
+      "roman": "shobdo",
+      "lang_code": "bn-IN",
+      "target": "শব্দ",
+      "prediction": "শব্দ",
+      "is_match": true
+    },
+    "golden_216_146": {
+      "roman": "onek",
+      "lang_code": "bn-IN",
+      "target": "অনেক",
+      "prediction": "অনেক",
+      "is_match": true
+    },
+    "golden_216_147": {
+      "roman": "chand",
+      "lang_code": "bn-IN",
+      "target": "চাঁদ",
+      "prediction": "ছাঁদ্",
+      "is_match": false
+    },
+    "golden_216_148": {
+      "roman": "agun",
+      "lang_code": "bn-IN",
+      "target": "আগুন",
+      "prediction": "আগুন্",
+      "is_match": false
+    },
+    "golden_216_149": {
+      "roman": "dudh",
+      "lang_code": "bn-IN",
+      "target": "দুধ",
+      "prediction": "দুধ্",
+      "is_match": false
+    },
+    "golden_216_150": {
+      "roman": "bhalo",
+      "lang_code": "bn-IN",
+      "target": "ভালো",
+      "prediction": "ভালো",
+      "is_match": true
+    },
+    "golden_216_151": {
+      "roman": "baahubali",
+      "lang_code": "te-IN",
+      "target": "బాహుబలి",
+      "prediction": "బాహుబలి",
+      "is_match": true
+    },
+    "golden_216_152": {
+      "roman": "bagundi",
+      "lang_code": "te-IN",
+      "target": "బాగుంది",
+      "prediction": "బాగుంది",
+      "is_match": true
+    },
+    "golden_216_153": {
+      "roman": "namaskaram",
+      "lang_code": "te-IN",
+      "target": "నమస్కారం",
+      "prediction": "నమస్కారం",
+      "is_match": true
+    },
+    "golden_216_154": {
+      "roman": "ela",
+      "lang_code": "te-IN",
+      "target": "ఎలా",
+      "prediction": "ఎలా",
+      "is_match": true
+    },
+    "golden_216_155": {
+      "roman": "unnaru",
+      "lang_code": "te-IN",
+      "target": "ఉన్నారు",
+      "prediction": "ఉన్నారు",
+      "is_match": true
+    },
+    "golden_216_156": {
+      "roman": "dhanyavaadalu",
+      "lang_code": "te-IN",
+      "target": "ధన్యవాదాలు",
+      "prediction": "ధన్యవాదాలు",
+      "is_match": true
+    },
+    "golden_216_157": {
+      "roman": "hyderabad",
+      "lang_code": "te-IN",
+      "target": "హైదరాబాద్",
+      "prediction": "హైదరాబాద్",
+      "is_match": true
+    },
+    "golden_216_158": {
+      "roman": "andhra",
+      "lang_code": "te-IN",
+      "target": "ఆంధ్ర",
+      "prediction": "ఆంధ్ర",
+      "is_match": true
+    },
+    "golden_216_159": {
+      "roman": "telugu",
+      "lang_code": "te-IN",
+      "target": "తెలుగు",
+      "prediction": "తెలుŋగు",
+      "is_match": false
+    },
+    "golden_216_160": {
+      "roman": "cheppandi",
+      "lang_code": "te-IN",
+      "target": "చెప్పండి",
+      "prediction": "చెప్పండి",
+      "is_match": true
+    },
+    "golden_216_161": {
+      "roman": "choodandi",
+      "lang_code": "te-IN",
+      "target": "చూడండి",
+      "prediction": "చూడండి",
+      "is_match": true
+    },
+    "golden_216_162": {
+      "roman": "raavali",
+      "lang_code": "te-IN",
+      "target": "రావాలి",
+      "prediction": "రావాలి",
+      "is_match": true
+    },
+    "golden_216_163": {
+      "roman": "manchi",
+      "lang_code": "te-IN",
+      "target": "మంచి",
+      "prediction": "మంచి",
+      "is_match": true
+    },
+    "golden_216_164": {
+      "roman": "evaru",
+      "lang_code": "te-IN",
+      "target": "ఎవరు",
+      "prediction": "ఎవరు",
+      "is_match": true
+    },
+    "golden_216_165": {
+      "roman": "ippudu",
+      "lang_code": "te-IN",
+      "target": "ఇప్పుడు",
+      "prediction": "ఇప్పుడు",
+      "is_match": true
+    },
+    "golden_216_166": {
+      "roman": "appudu",
+      "lang_code": "te-IN",
+      "target": "అప్పుడు",
+      "prediction": "అప్పుడు",
+      "is_match": true
+    },
+    "golden_216_167": {
+      "roman": "prema",
+      "lang_code": "te-IN",
+      "target": "ప్రేమ",
+      "prediction": "ప్రేమ",
+      "is_match": true
+    },
+    "golden_216_168": {
+      "roman": "cinema",
+      "lang_code": "te-IN",
+      "target": "సినిమా",
+      "prediction": "సినిమా",
+      "is_match": true
+    },
+    "golden_216_169": {
+      "roman": "kaavali",
+      "lang_code": "te-IN",
+      "target": "కావాలి",
+      "prediction": "కావలి",
+      "is_match": false
+    },
+    "golden_216_170": {
+      "roman": "avunu",
+      "lang_code": "te-IN",
+      "target": "అవును",
+      "prediction": "అవును",
+      "is_match": true
+    },
+    "golden_216_171": {
+      "roman": "kantara",
+      "lang_code": "kn-IN",
+      "target": "ಕಾಂತಾರ",
+      "prediction": "ಕಾಂತಾರ",
+      "is_match": true
+    },
+    "golden_216_172": {
+      "roman": "namaskara",
+      "lang_code": "kn-IN",
+      "target": "ನಮಸ್ಕಾರ",
+      "prediction": "ನಮಸ್ಕಾರ",
+      "is_match": true
+    },
+    "golden_216_173": {
+      "roman": "chennagide",
+      "lang_code": "kn-IN",
+      "target": "ಚೆನ್ನಾಗಿದೆ",
+      "prediction": "ಚೆನ್ನಾಗಿದೆ",
+      "is_match": true
+    },
+    "golden_216_174": {
+      "roman": "hegiddira",
+      "lang_code": "kn-IN",
+      "target": "ಹೇಗಿದ್ದೀರಾ",
+      "prediction": "ಹೇಗಿದ್ದೀರ",
+      "is_match": false
+    },
+    "golden_216_175": {
+      "roman": "dhanyavada",
+      "lang_code": "kn-IN",
+      "target": "ಧನ್ಯವಾದ",
+      "prediction": "ಧನ್ಯವಾದ",
+      "is_match": true
+    },
+    "golden_216_176": {
+      "roman": "bengaluru",
+      "lang_code": "kn-IN",
+      "target": "ಬೆಂಗಳೂರು",
+      "prediction": "ಬೆಂಗಳೂರು",
+      "is_match": true
+    },
+    "golden_216_177": {
+      "roman": "karnataka",
+      "lang_code": "kn-IN",
+      "target": "ಕರ್ನಾಟಕ",
+      "prediction": "ಕರ್ನಾಟಕ",
+      "is_match": true
+    },
+    "golden_216_178": {
+      "roman": "kannada",
+      "lang_code": "kn-IN",
+      "target": "ಕನ್ನಡ",
+      "prediction": "ಕನ್ನಡ",
+      "is_match": true
+    },
+    "golden_216_179": {
+      "roman": "tumba",
+      "lang_code": "kn-IN",
+      "target": "['ತುಂಬಾ', 'ಟುಂಬಾ']",
+      "prediction": "ತುಂಬ",
+      "is_match": false
+    },
+    "golden_216_180": {
+      "roman": "oota",
+      "lang_code": "kn-IN",
+      "target": "ಊಟ",
+      "prediction": "ಊತ",
+      "is_match": false
+    },
+    "golden_216_181": {
+      "roman": "beku",
+      "lang_code": "kn-IN",
+      "target": "ಬೇಕು",
+      "prediction": "ಬೇಕು",
+      "is_match": true
+    },
+    "golden_216_182": {
+      "roman": "beda",
+      "lang_code": "kn-IN",
+      "target": "ಬೇಡ",
+      "prediction": "ಬೇಡ",
+      "is_match": true
+    },
+    "golden_216_183": {
+      "roman": "yaru",
+      "lang_code": "kn-IN",
+      "target": "['ಯಾರು', 'ಯರು']",
+      "prediction": "ಯಾರು",
+      "is_match": false
+    },
+    "golden_216_184": {
+      "roman": "ivattu",
+      "lang_code": "kn-IN",
+      "target": "ಇವತ್ತು",
+      "prediction": "ಇವತ್ತು",
+      "is_match": true
+    },
+    "golden_216_185": {
+      "roman": "preethi",
+      "lang_code": "kn-IN",
+      "target": "ಪ್ರೀತಿ",
+      "prediction": "ಪ್ರೀತಿ",
+      "is_match": true
+    },
+    "golden_216_186": {
+      "roman": "kemcho",
+      "lang_code": "gu-IN",
+      "target": "['કેમ છો', 'કેમછો']",
+      "prediction": "કેમ છો",
+      "is_match": false
+    },
+    "golden_216_187": {
+      "roman": "chhe",
+      "lang_code": "gu-IN",
+      "target": "છે",
+      "prediction": "છે",
+      "is_match": true
+    },
+    "golden_216_188": {
+      "roman": "tamne",
+      "lang_code": "gu-IN",
+      "target": "તમને",
+      "prediction": "તમણે",
+      "is_match": false
+    },
+    "golden_216_189": {
+      "roman": "majama",
+      "lang_code": "gu-IN",
+      "target": "મજામાં",
+      "prediction": "મજામાં",
+      "is_match": true
+    },
+    "golden_216_190": {
+      "roman": "aabhar",
+      "lang_code": "gu-IN",
+      "target": "આભાર",
+      "prediction": "આભાર",
+      "is_match": true
+    },
+    "golden_216_191": {
+      "roman": "amdavad",
+      "lang_code": "gu-IN",
+      "target": "અમદાવાદ",
+      "prediction": "અમદાવાદ",
+      "is_match": true
+    },
+    "golden_216_192": {
+      "roman": "gujarat",
+      "lang_code": "gu-IN",
+      "target": "ગુજરાત",
+      "prediction": "ગુજરાત",
+      "is_match": true
+    },
+    "golden_216_193": {
+      "roman": "gujarati",
+      "lang_code": "gu-IN",
+      "target": "ગુજરાતી",
+      "prediction": "ગુજરાતી",
+      "is_match": true
+    },
+    "golden_216_194": {
+      "roman": "saras",
+      "lang_code": "gu-IN",
+      "target": "સરસ",
+      "prediction": "સરસ્",
+      "is_match": false
+    },
+    "golden_216_195": {
+      "roman": "su",
+      "lang_code": "gu-IN",
+      "target": "શું",
+      "prediction": "સુ",
+      "is_match": false
+    },
+    "golden_216_196": {
+      "roman": "ghano",
+      "lang_code": "gu-IN",
+      "target": "ઘણો",
+      "prediction": "ઘણો",
+      "is_match": true
+    },
+    "golden_216_197": {
+      "roman": "dost",
+      "lang_code": "gu-IN",
+      "target": "દોસ્ત",
+      "prediction": "ડોસ્ટ",
+      "is_match": false
+    },
+    "golden_216_198": {
+      "roman": "chand",
+      "lang_code": "gu-IN",
+      "target": "ચાંદ",
+      "prediction": "છાઁદ્ɔ",
+      "is_match": false
+    },
+    "golden_216_199": {
+      "roman": "dudh",
+      "lang_code": "gu-IN",
+      "target": "દૂધ",
+      "prediction": "દૂધ્",
+      "is_match": false
+    },
+    "golden_216_200": {
+      "roman": "gam",
+      "lang_code": "gu-IN",
+      "target": "ગામ",
+      "prediction": "ગમ્",
+      "is_match": false
+    },
+    "golden_216_201": {
+      "roman": "namaskar",
+      "lang_code": "mr-IN",
+      "target": "नमस्कार",
+      "prediction": "नमस्कार",
+      "is_match": true
+    },
+    "golden_216_202": {
+      "roman": "dola",
+      "lang_code": "mr-IN",
+      "target": "डोळा",
+      "prediction": "डोला",
+      "is_match": false
+    },
+    "golden_216_203": {
+      "roman": "mangalwar",
+      "lang_code": "mr-IN",
+      "target": "मंगळवार",
+      "prediction": "मंगळवार",
+      "is_match": true
+    },
+    "golden_216_204": {
+      "roman": "ahet",
+      "lang_code": "mr-IN",
+      "target": "आहेत",
+      "prediction": "अहेत",
+      "is_match": false
+    },
+    "golden_216_205": {
+      "roman": "kase",
+      "lang_code": "mr-IN",
+      "target": "कसे",
+      "prediction": "कसे",
+      "is_match": true
+    },
+    "golden_216_206": {
+      "roman": "dhanyawad",
+      "lang_code": "mr-IN",
+      "target": "धन्यवाद",
+      "prediction": "धान्यवाड",
+      "is_match": false
+    },
+    "golden_216_207": {
+      "roman": "mumbai",
+      "lang_code": "mr-IN",
+      "target": "मुंबई",
+      "prediction": "मुंबई",
+      "is_match": true
+    },
+    "golden_216_208": {
+      "roman": "pune",
+      "lang_code": "mr-IN",
+      "target": "पुणे",
+      "prediction": "पूने",
+      "is_match": false
+    },
+    "golden_216_209": {
+      "roman": "maharashtra",
+      "lang_code": "mr-IN",
+      "target": "महाराष्ट्र",
+      "prediction": "महाराष्ट्र",
+      "is_match": true
+    },
+    "golden_216_210": {
+      "roman": "marathi",
+      "lang_code": "mr-IN",
+      "target": "मराठी",
+      "prediction": "मराठी",
+      "is_match": true
+    },
+    "golden_216_211": {
+      "roman": "chhan",
+      "lang_code": "mr-IN",
+      "target": "छान",
+      "prediction": "छान",
+      "is_match": true
+    },
+    "golden_216_212": {
+      "roman": "kay",
+      "lang_code": "mr-IN",
+      "target": "काय",
+      "prediction": "काय",
+      "is_match": true
+    },
+    "golden_216_213": {
+      "roman": "chand",
+      "lang_code": "mr-IN",
+      "target": "['चांद', 'चंद्र']",
+      "prediction": "चांद",
+      "is_match": false
+    },
+    "golden_216_214": {
+      "roman": "dudh",
+      "lang_code": "mr-IN",
+      "target": "दूध",
+      "prediction": "दुध",
+      "is_match": false
+    },
+    "golden_216_215": {
+      "roman": "gav",
+      "lang_code": "mr-IN",
+      "target": "गाव",
+      "prediction": "गव",
+      "is_match": false
+    },
+    "golden_216_216": {
+      "roman": "ahmedabad",
+      "lang_code": "gu-IN",
+      "target": "અમદાવાદ",
+      "prediction": "અહમદાબાદ",
+      "is_match": false
+    },
+    "tam_0001": {
+      "roman": "thalaivaa",
+      "lang_code": "ta-IN",
+      "target": "தலைவா",
+      "prediction": "தலைவா",
+      "is_match": true
+    },
+    "tam_0011": {
+      "roman": "theedhum",
+      "lang_code": "ta-IN",
+      "target": "தீதும்",
+      "prediction": "தீதும்",
+      "is_match": true
+    },
+    "tam_0021": {
+      "roman": "super",
+      "lang_code": "ta-IN",
+      "target": "சூப்பர்",
+      "prediction": "சூப்பர்",
+      "is_match": true
+    },
+    "tam_0031": {
+      "roman": "panunga",
+      "lang_code": "ta-IN",
+      "target": "பண்ணுங்க",
+      "prediction": "வுங்க",
+      "is_match": false
+    },
+    "tam_0041": {
+      "roman": "azhagu",
+      "lang_code": "ta-IN",
+      "target": "அழகு",
+      "prediction": "அழகு",
+      "is_match": true
+    },
+    "tam_0051": {
+      "roman": "padangalaip",
+      "lang_code": "ta-IN",
+      "target": "படங்களைப்",
+      "prediction": "படங்களைப்",
+      "is_match": true
+    },
+    "tam_0061": {
+      "roman": "saasanangal",
+      "lang_code": "ta-IN",
+      "target": "சாசனங்கள்",
+      "prediction": "சாசனங்கள்",
+      "is_match": true
+    },
+    "tam_0071": {
+      "roman": "food",
+      "lang_code": "ta-IN",
+      "target": "புட்",
+      "prediction": "பூட்",
+      "is_match": false
+    },
+    "tam_0081": {
+      "roman": "vlaadimir",
+      "lang_code": "ta-IN",
+      "target": "விளாடிமிர்",
+      "prediction": "விளாடிமிர்",
+      "is_match": true
+    },
+    "tam_0091": {
+      "roman": "rooka",
+      "lang_code": "ta-IN",
+      "target": "சர்வ",
+      "prediction": "ரூக்க",
+      "is_match": false
+    },
+    "tam_0101": {
+      "roman": "kuzhukkal",
+      "lang_code": "ta-IN",
+      "target": "குழுக்கள்",
+      "prediction": "குழுக்கள்",
+      "is_match": true
+    },
+    "tam_0111": {
+      "roman": "azhakil",
+      "lang_code": "ta-IN",
+      "target": "அழகில்",
+      "prediction": "அழகில்",
+      "is_match": true
+    },
+    "tam_0121": {
+      "roman": "pirajvaran",
+      "lang_code": "ta-IN",
+      "target": "பிரஜ்வரன்",
+      "prediction": "பிரஜ்வரன்",
+      "is_match": true
+    },
+    "tam_0131": {
+      "roman": "nettri",
+      "lang_code": "ta-IN",
+      "target": "நெற்றி",
+      "prediction": "நெற்றி",
+      "is_match": true
+    },
+    "tam_0141": {
+      "roman": "encinitas",
+      "lang_code": "ta-IN",
+      "target": "என்சினிடாஸ்",
+      "prediction": "என்சினிடாஸ்",
+      "is_match": true
+    },
+    "tam_0151": {
+      "roman": "chengai",
+      "lang_code": "ta-IN",
+      "target": "செங்கை",
+      "prediction": "செங்கை",
+      "is_match": true
+    },
+    "tam_0161": {
+      "roman": "medina",
+      "lang_code": "ta-IN",
+      "target": "மெதினா",
+      "prediction": "மெடினா",
+      "is_match": false
+    },
+    "tam_0171": {
+      "roman": "kalvikkaka",
+      "lang_code": "ta-IN",
+      "target": "கல்விக்காக",
+      "prediction": "கல்விக்காக",
+      "is_match": true
+    },
+    "tam_0181": {
+      "roman": "lakshmi",
+      "lang_code": "ta-IN",
+      "target": "இலட்சுமி",
+      "prediction": "லக்ஷ்மி",
+      "is_match": false
+    },
+    "tam_0191": {
+      "roman": "orangal",
+      "lang_code": "ta-IN",
+      "target": "ஓரங்கள்",
+      "prediction": "ஒரங்கள்",
+      "is_match": false
+    },
+    "tam_0201": {
+      "roman": "kadaisila",
+      "lang_code": "ta-IN",
+      "target": "கடைசில",
+      "prediction": "கடைசில",
+      "is_match": true
+    },
+    "tam_0211": {
+      "roman": "kophii",
+      "lang_code": "ta-IN",
+      "target": "கோபி",
+      "prediction": "கோபி",
+      "is_match": true
+    },
+    "tam_0221": {
+      "roman": "chaudhary",
+      "lang_code": "ta-IN",
+      "target": "சௌதரி",
+      "prediction": "சவுதரி",
+      "is_match": false
+    },
+    "tam_0231": {
+      "roman": "kidaikkakkudiya",
+      "lang_code": "ta-IN",
+      "target": "கிடைக்கக்கூடிய",
+      "prediction": "கிடைக்கக்கூடிய",
+      "is_match": true
+    },
+    "tam_0241": {
+      "roman": "siirutai",
+      "lang_code": "ta-IN",
+      "target": "சீருடை",
+      "prediction": "சீருட்டை",
+      "is_match": false
+    },
+    "tam_0251": {
+      "roman": "noolagaththai",
+      "lang_code": "ta-IN",
+      "target": "நூலகத்தை",
+      "prediction": "நூலகத்தை",
+      "is_match": true
+    },
+    "tam_0261": {
+      "roman": "suvaasikka",
+      "lang_code": "ta-IN",
+      "target": "சுவாசிக்க",
+      "prediction": "சுவாசிக்க",
+      "is_match": true
+    },
+    "tam_0271": {
+      "roman": "thondriyullathu",
+      "lang_code": "ta-IN",
+      "target": "தோன்றியுள்ளது",
+      "prediction": "தோன்றியுள்ளது",
+      "is_match": true
+    },
+    "tam_0281": {
+      "roman": "carlsbad",
+      "lang_code": "ta-IN",
+      "target": "கார்ல்பத்",
+      "prediction": "கார்ல்ஸ்பாத்",
+      "is_match": false
+    },
+    "tam_0291": {
+      "roman": "mananthaal",
+      "lang_code": "ta-IN",
+      "target": "மணந்தால்",
+      "prediction": "மணந்தால்",
+      "is_match": true
+    },
+    "tam_0301": {
+      "roman": "evaiyellaam",
+      "lang_code": "ta-IN",
+      "target": "இவையெல்லாம்",
+      "prediction": "எவையெல்லாம்",
+      "is_match": false
+    },
+    "tam_0311": {
+      "roman": "kudaathaa",
+      "lang_code": "ta-IN",
+      "target": "கூடாதா",
+      "prediction": "குடாதா",
+      "is_match": false
+    },
+    "tam_0321": {
+      "roman": "munthi",
+      "lang_code": "ta-IN",
+      "target": "முந்தி",
+      "prediction": "முந்தி",
+      "is_match": true
+    },
+    "tam_0331": {
+      "roman": "francisco",
+      "lang_code": "ta-IN",
+      "target": "ஃப்ரான்ஸிஸ்கோ",
+      "prediction": "பிரான்சிஸ்கோ",
+      "is_match": false
+    },
+    "tam_0341": {
+      "roman": "kulaththinaraik",
+      "lang_code": "ta-IN",
+      "target": "குலத்தினரைக்",
+      "prediction": "குலத்தினரைக்",
+      "is_match": true
+    },
+    "tam_0351": {
+      "roman": "kuuraamal",
+      "lang_code": "ta-IN",
+      "target": "கூறாமல்",
+      "prediction": "கூறாமல்",
+      "is_match": true
+    },
+    "tam_0361": {
+      "roman": "inthiyaavirkul",
+      "lang_code": "ta-IN",
+      "target": "இந்தியாவிற்குள்",
+      "prediction": "இந்தியாவிற்குள்",
+      "is_match": true
+    },
+    "tam_0371": {
+      "roman": "ambalavanar",
+      "lang_code": "ta-IN",
+      "target": "அம்பலவாணர்",
+      "prediction": "அம்பலவாணர்",
+      "is_match": true
+    },
+    "tam_0381": {
+      "roman": "siel",
+      "lang_code": "ta-IN",
+      "target": "சியல்",
+      "prediction": "சியல்",
+      "is_match": true
+    },
+    "tam_0391": {
+      "roman": "thambathiyinar",
+      "lang_code": "ta-IN",
+      "target": "தம்பதியினர்",
+      "prediction": "தம்பதியினர்",
+      "is_match": true
+    },
+    "tam_0401": {
+      "roman": "atheethamaana",
+      "lang_code": "ta-IN",
+      "target": "அதீதமான",
+      "prediction": "அதீதமான",
+      "is_match": true
+    },
+    "tam_0411": {
+      "roman": "tholaipesigalil",
+      "lang_code": "ta-IN",
+      "target": "தொலைபேசிகளில்",
+      "prediction": "தொலைபேசிகளில்",
+      "is_match": true
+    },
+    "tam_0421": {
+      "roman": "kariveppilai",
+      "lang_code": "ta-IN",
+      "target": "கறிவேப்பிலை",
+      "prediction": "கறிவேப்பிலை",
+      "is_match": true
+    },
+    "tam_0431": {
+      "roman": "uruvaakak",
+      "lang_code": "ta-IN",
+      "target": "உருவாகக்",
+      "prediction": "உருவாக்கக்",
+      "is_match": false
+    },
+    "tam_0441": {
+      "roman": "laagarthaaga",
+      "lang_code": "ta-IN",
+      "target": "லாகர்தாகா",
+      "prediction": "லாகர்தாக",
+      "is_match": false
+    },
+    "tam_0451": {
+      "roman": "porulaagavum",
+      "lang_code": "ta-IN",
+      "target": "பொருளாகவும்",
+      "prediction": "பொருளாகவும்",
+      "is_match": true
+    },
+    "tam_0461": {
+      "roman": "kanniyakumari",
+      "lang_code": "ta-IN",
+      "target": "கன்னியாகுமரி",
+      "prediction": "கன்னியாகுமாரி",
+      "is_match": false
+    },
+    "tam_0471": {
+      "roman": "kharagpur",
+      "lang_code": "ta-IN",
+      "target": "கரக்பூர்",
+      "prediction": "கரக்பூர்",
+      "is_match": true
+    },
+    "tam_0481": {
+      "roman": "aruppukkoattai",
+      "lang_code": "ta-IN",
+      "target": "அருப்புக்கோட்டை",
+      "prediction": "அறுப்புக்கோட்டை",
+      "is_match": false
+    },
+    "tam_0491": {
+      "roman": "thamizhakaththu",
+      "lang_code": "ta-IN",
+      "target": "தமிழகத்து",
+      "prediction": "தமிழகத்து",
+      "is_match": true
+    },
+    "tam_0501": {
+      "roman": "kaapi kudicheengala",
+      "lang_code": "ta-IN",
+      "target": "காபி குடிச்சீங்களா",
+      "prediction": "காபி குடிச்சீங்களா",
+      "is_match": true
+    },
+    "tam_0511": {
+      "roman": "eppadi irukkeenga nanba",
+      "lang_code": "ta-IN",
+      "target": "எப்படி இருக்கீங்க நண்பா",
+      "prediction": "எப்படி இருக்கீங்க நண்பா",
+      "is_match": true
+    },
+    "tam_0521": {
+      "roman": "marakka mudiyadhu",
+      "lang_code": "ta-IN",
+      "target": "மறக்க முடியாது",
+      "prediction": "மறக்க முடியாது",
+      "is_match": true
+    },
+    "tam_0531": {
+      "roman": "magilchchiyaana noolakaththirku",
+      "lang_code": "ta-IN",
+      "target": "மகிழ்ச்சியான நூலகத்திற்கு",
+      "prediction": "மகிழ்ச்சியான நூலகத்திற்கு",
+      "is_match": true
+    },
+    "tam_0541": {
+      "roman": "food kulangkalai",
+      "lang_code": "ta-IN",
+      "target": "புட் குளங்களை",
+      "prediction": "பூட் குளங்களை",
+      "is_match": false
+    },
+    "tam_0551": {
+      "roman": "aththiyaayam viil",
+      "lang_code": "ta-IN",
+      "target": "அத்தியாயம் வீல்",
+      "prediction": "அத்தியாயம் விண்இல்",
+      "is_match": false
+    },
+    "tam_0561": {
+      "roman": "idippu seiyappattu",
+      "lang_code": "ta-IN",
+      "target": "இடிப்பு செய்யப்பட்டு",
+      "prediction": "இடிப்பு செய்யப்பட்டு",
+      "is_match": true
+    },
+    "tam_0571": {
+      "roman": "roaka oodip",
+      "lang_code": "ta-IN",
+      "target": "சர்வ ஓடிப்",
+      "prediction": "ரோக்க ஓடிப்",
+      "is_match": false
+    },
+    "tam_0581": {
+      "roman": "yikkuraiyaippokkum suttirukiraargal",
+      "lang_code": "ta-IN",
+      "target": "இக்குறையைப்போக்கும் சுட்டிருக்கிறார்கள்",
+      "prediction": "யிக்கூரையைப்போக்கும் சுட்டிருகிறார்கள்",
+      "is_match": false
+    },
+    "tam_0591": {
+      "roman": "irumurai laagarthaaga",
+      "lang_code": "ta-IN",
+      "target": "இருமுறை லாகர்தாகா",
+      "prediction": "இருமுறை லாகர்தாக",
+      "is_match": false
+    },
+    "tam_0601": {
+      "roman": "aandilirunththu tebulukku",
+      "lang_code": "ta-IN",
+      "target": "ஆண்டிலிருந்து டேபுளுக்கு",
+      "prediction": "ஆண்டிலிருந்து டெபுலுக்கு",
+      "is_match": false
+    },
+    "tam_0611": {
+      "roman": "kora kanniyakumari",
+      "lang_code": "ta-IN",
+      "target": "கோர கன்னியாகுமரி",
+      "prediction": "கோரா கன்னியாகுமாரி",
+      "is_match": false
+    },
+    "tam_0621": {
+      "roman": "bhattacharya kooppaikkaana",
+      "lang_code": "ta-IN",
+      "target": "பட்டாசார்யா கோப்பைக்கான",
+      "prediction": "பட்டாச்சார்யா கோப்பைக்கான",
+      "is_match": false
+    },
+    "mal_0006": {
+      "roman": "undu",
+      "lang_code": "ml-IN",
+      "target": "ഉണ്ട്",
+      "prediction": "ഉണ്ടു",
+      "is_match": false
+    },
+    "mal_0016": {
+      "roman": "cheyyaam",
+      "lang_code": "ml-IN",
+      "target": "ചെയ്യാം",
+      "prediction": "ചെയ്യാം",
+      "is_match": true
+    },
+    "mal_0026": {
+      "roman": "malayalam",
+      "lang_code": "ml-IN",
+      "target": "മലയാളം",
+      "prediction": "മലയാളം",
+      "is_match": true
+    },
+    "mal_0036": {
+      "roman": "trailer",
+      "lang_code": "ml-IN",
+      "target": "ട്രെയിലർ",
+      "prediction": "ട്രെയിലർ",
+      "is_match": true
+    },
+    "mal_0046": {
+      "roman": "payaniyar",
+      "lang_code": "ml-IN",
+      "target": "പയനിയർ",
+      "prediction": "പയണിയാർ",
+      "is_match": false
+    },
+    "mal_0056": {
+      "roman": "nagercoil",
+      "lang_code": "ml-IN",
+      "target": "നാഗര്കോവില്",
+      "prediction": "നാഗർകോയിൽ",
+      "is_match": false
+    },
+    "mal_0066": {
+      "roman": "olail",
+      "lang_code": "ml-IN",
+      "target": "ഓലയിൽ",
+      "prediction": "ഓലിൽ",
+      "is_match": false
+    },
+    "mal_0076": {
+      "roman": "sthreykku",
+      "lang_code": "ml-IN",
+      "target": "സ്ത്രീയ്ക്ക്",
+      "prediction": "സ്ത്രേയ്ക്ക്",
+      "is_match": false
+    },
+    "mal_0086": {
+      "roman": "gauvind",
+      "lang_code": "ml-IN",
+      "target": "ഗോവിന്ദ്",
+      "prediction": "ഗൌവിന്ദ്",
+      "is_match": false
+    },
+    "mal_0096": {
+      "roman": "jamaiqa",
+      "lang_code": "ml-IN",
+      "target": "ജമൈക്ക",
+      "prediction": "ജമൈക",
+      "is_match": false
+    },
+    "mal_0106": {
+      "roman": "misaile",
+      "lang_code": "ml-IN",
+      "target": "മിസ്സൈൽ",
+      "prediction": "മിസൈലെ",
+      "is_match": false
+    },
+    "mal_0116": {
+      "roman": "quinn",
+      "lang_code": "ml-IN",
+      "target": "ക്വിൻ",
+      "prediction": "ക്വിൻ",
+      "is_match": true
+    },
+    "mal_0126": {
+      "roman": "rai",
+      "lang_code": "ml-IN",
+      "target": "റായി",
+      "prediction": "റൈ",
+      "is_match": false
+    },
+    "mal_0136": {
+      "roman": "chollaan",
+      "lang_code": "ml-IN",
+      "target": "ചൊല്ലാൻ",
+      "prediction": "ചൊല്ലാൻ",
+      "is_match": true
+    },
+    "mal_0146": {
+      "roman": "vilakal",
+      "lang_code": "ml-IN",
+      "target": "വിലകൾ",
+      "prediction": "വിലകൾ",
+      "is_match": true
+    },
+    "mal_0156": {
+      "roman": "boardaanu",
+      "lang_code": "ml-IN",
+      "target": "ബോർഡാണ്",
+      "prediction": "ബോർഡാണ്",
+      "is_match": true
+    },
+    "mal_0166": {
+      "roman": "nashtangal",
+      "lang_code": "ml-IN",
+      "target": "നഷ്ടങ്ങൾ",
+      "prediction": "നഷ്ടങ്ങൾ",
+      "is_match": true
+    },
+    "mal_0176": {
+      "roman": "dewas",
+      "lang_code": "ml-IN",
+      "target": "ദേവാസ്",
+      "prediction": "ദേവാസ്",
+      "is_match": true
+    },
+    "mal_0186": {
+      "roman": "aarther",
+      "lang_code": "ml-IN",
+      "target": "ആർതർ",
+      "prediction": "ആർത്തർ",
+      "is_match": false
+    },
+    "mal_0196": {
+      "roman": "labhyamaakunnuvennatu",
+      "lang_code": "ml-IN",
+      "target": "ലഭ്യമാകുന്നുവെന്നത്",
+      "prediction": "ലഭ്യമാകുന്നുവെന്നത്",
+      "is_match": true
+    },
+    "mal_0206": {
+      "roman": "nanauu",
+      "lang_code": "ml-IN",
+      "target": "നാനോ",
+      "prediction": "നനോ",
+      "is_match": false
+    },
+    "mal_0216": {
+      "roman": "wylie",
+      "lang_code": "ml-IN",
+      "target": "വൈലീ",
+      "prediction": "വൈലി",
+      "is_match": false
+    },
+    "mal_0226": {
+      "roman": "eyude",
+      "lang_code": "ml-IN",
+      "target": "ഇയുടെ",
+      "prediction": "എയുടെ",
+      "is_match": false
+    },
+    "mal_0236": {
+      "roman": "samaapanam",
+      "lang_code": "ml-IN",
+      "target": "സമാപനം",
+      "prediction": "സമാപനം",
+      "is_match": true
+    },
+    "mal_0246": {
+      "roman": "pravaasi",
+      "lang_code": "ml-IN",
+      "target": "പ്രവാസി",
+      "prediction": "പ്രവാസി",
+      "is_match": true
+    },
+    "mal_0256": {
+      "roman": "labhich",
+      "lang_code": "ml-IN",
+      "target": "ലഭിച്ച്",
+      "prediction": "ലഭിച്ച്",
+      "is_match": true
+    },
+    "mal_0266": {
+      "roman": "pradhan",
+      "lang_code": "ml-IN",
+      "target": "പ്രധാന്",
+      "prediction": "പ്രധാൻ",
+      "is_match": false
+    },
+    "mal_0276": {
+      "roman": "aashanmar",
+      "lang_code": "ml-IN",
+      "target": "ആശാന്മാർ",
+      "prediction": "ആശാന്മാർ",
+      "is_match": true
+    },
+    "mal_0286": {
+      "roman": "romeoville",
+      "lang_code": "ml-IN",
+      "target": "റോമിയോവില്",
+      "prediction": "റോമിയോവില്ലെ",
+      "is_match": false
+    },
+    "mal_0296": {
+      "roman": "kollatinu",
+      "lang_code": "ml-IN",
+      "target": "കൊല്ലത്തിനു",
+      "prediction": "കൊള്ളറ്റിന്",
+      "is_match": false
+    },
+    "mal_0306": {
+      "roman": "shavariya",
+      "lang_code": "ml-IN",
+      "target": "ഷാവറിയ",
+      "prediction": "ശവരിയ",
+      "is_match": false
+    },
+    "mal_0316": {
+      "roman": "aqaaunt",
+      "lang_code": "ml-IN",
+      "target": "അക്കൗണ്ട്",
+      "prediction": "അക്കാന്റ്",
+      "is_match": false
+    },
+    "mal_0326": {
+      "roman": "mayyanaadu",
+      "lang_code": "ml-IN",
+      "target": "മയ്യനാട്",
+      "prediction": "മയ്യനാട്",
+      "is_match": true
+    },
+    "mal_0336": {
+      "roman": "samsarikkave",
+      "lang_code": "ml-IN",
+      "target": "സംസാരിക്കവെ",
+      "prediction": "സംസാരിക്കവേ",
+      "is_match": false
+    },
+    "mal_0346": {
+      "roman": "dishathirikkaanulla",
+      "lang_code": "ml-IN",
+      "target": "ദിശതിരിക്കാനുള്ള",
+      "prediction": "ദിശതിരിക്കാനുള്ള",
+      "is_match": true
+    },
+    "mal_0356": {
+      "roman": "bentonville",
+      "lang_code": "ml-IN",
+      "target": "ബെന്റണ്വില്",
+      "prediction": "ബെന്റൺവില്ലെ",
+      "is_match": false
+    },
+    "mal_0366": {
+      "roman": "ithharakkare",
+      "lang_code": "ml-IN",
+      "target": "ഇത്തരക്കാരെ",
+      "prediction": "ഇത്തരക്കാരെ",
+      "is_match": true
+    },
+    "mal_0376": {
+      "roman": "thayyaaraakunnilla",
+      "lang_code": "ml-IN",
+      "target": "തയ്യാറാകുന്നില്ല",
+      "prediction": "തയ്യാറാകുന്നില്ല",
+      "is_match": true
+    },
+    "mal_0386": {
+      "roman": "nadiyaayirunnuvennu",
+      "lang_code": "ml-IN",
+      "target": "നടിയായിരുന്നുവെന്നു",
+      "prediction": "നടിയായിരുന്നുവെന്ന്",
+      "is_match": false
+    },
+    "mal_0396": {
+      "roman": "soochippiykkukayaanu",
+      "lang_code": "ml-IN",
+      "target": "സൂചിപ്പിയ്ക്കുകയാണ്",
+      "prediction": "സൂചിപ്പിയ്ക്കുകയാണ്",
+      "is_match": true
+    },
+    "mal_0406": {
+      "roman": "mathanaamathinu",
+      "lang_code": "ml-IN",
+      "target": "മതനാമത്തിനു",
+      "prediction": "മതനാമത്തിന്",
+      "is_match": false
+    },
+    "mal_0416": {
+      "roman": "arrestuntaakum",
+      "lang_code": "ml-IN",
+      "target": "അറസ്റ്റുണ്ടാകും",
+      "prediction": "അറസ്റ്റുണ്ടാകും",
+      "is_match": true
+    },
+    "mal_0426": {
+      "roman": "kootavukayaayirunnu",
+      "lang_code": "ml-IN",
+      "target": "കൂട്ടാവുകയായിരുന്നു",
+      "prediction": "കൂട്ടാവുകയായിരുന്നു",
+      "is_match": true
+    },
+    "mal_0436": {
+      "roman": "kurichukondu",
+      "lang_code": "ml-IN",
+      "target": "കുറിച്ചുകൊണ്ട്",
+      "prediction": "കുറിച്ചുകൊണ്ട്",
+      "is_match": true
+    },
+    "mal_0446": {
+      "roman": "jeevacharitra",
+      "lang_code": "ml-IN",
+      "target": "ജീവചരിത്ര",
+      "prediction": "ജീവചരിത്ര",
+      "is_match": true
+    },
+    "mal_0456": {
+      "roman": "shornur",
+      "lang_code": "ml-IN",
+      "target": "ഷൊർണ്ണൂർ",
+      "prediction": "ഷൊർണൂർ",
+      "is_match": false
+    },
+    "mal_0466": {
+      "roman": "maariyirikkukayaan",
+      "lang_code": "ml-IN",
+      "target": "മാറിയിരിക്കുകയാണ്",
+      "prediction": "മാറിയിരിക്കുകയാണ്",
+      "is_match": true
+    },
+    "mal_0476": {
+      "roman": "chitrathinayi",
+      "lang_code": "ml-IN",
+      "target": "ചിത്രത്തിനായി",
+      "prediction": "ചിത്രത്തിനായി",
+      "is_match": true
+    },
+    "mal_0486": {
+      "roman": "rekhappeduthuvaan",
+      "lang_code": "ml-IN",
+      "target": "രേഖപ്പെടുത്തുവാൻ",
+      "prediction": "രേഖപ്പെടുത്തുവാൻ",
+      "is_match": true
+    },
+    "mal_0496": {
+      "roman": "shraddhikkendath",
+      "lang_code": "ml-IN",
+      "target": "ശ്രദ്ധിക്കേണ്ടത്",
+      "prediction": "ശ്രദ്ധിക്കേണ്ടത്",
+      "is_match": true
+    },
+    "mal_0506": {
+      "roman": "kollam jilla collector",
+      "lang_code": "ml-IN",
+      "target": "കൊല്ലം ജില്ലാ കളക്ടർ",
+      "prediction": "കൊല്ലം ജില്ല കളക്ടർ",
+      "is_match": false
+    },
+    "mal_0516": {
+      "roman": "kollam town",
+      "lang_code": "ml-IN",
+      "target": "കൊല്ലം ടൗൺ",
+      "prediction": "കൊല്ലം ടൌൺ",
+      "is_match": false
+    },
+    "mal_0526": {
+      "roman": "pralayakalath pankaali",
+      "lang_code": "ml-IN",
+      "target": "പ്രളയകാലത്ത് പങ്കാളി",
+      "prediction": "പ്രളയകാലത്ത് പങ്കാളി",
+      "is_match": true
+    },
+    "mal_0536": {
+      "roman": "ozhivaakiya aanutto",
+      "lang_code": "ml-IN",
+      "target": "ഒഴിവാക്കിയ ആണുട്ടൊ",
+      "prediction": "ഒഴിവാക്കിയ ആണുട്ടോ",
+      "is_match": false
+    },
+    "mal_0546": {
+      "roman": "pazhayathu space",
+      "lang_code": "ml-IN",
+      "target": "പഴയത് സ്പേസ്",
+      "prediction": "പഴയത് സ്പേസ്",
+      "is_match": true
+    },
+    "mal_0556": {
+      "roman": "samkhyakalude bharanakaalathanu",
+      "lang_code": "ml-IN",
+      "target": "സംഖ്യകളുടെ ഭരണകാലത്താണ്",
+      "prediction": "സംഖ്യകളുടെ ഭരണകാലത്താണ്",
+      "is_match": true
+    },
+    "mal_0566": {
+      "roman": "staeedium cram",
+      "lang_code": "ml-IN",
+      "target": "സ്റ്റേഡിയം ക്രീം",
+      "prediction": "സ്റ്റീഡിയം ക്രാം",
+      "is_match": false
+    },
+    "mal_0576": {
+      "roman": "nadathaanum jeevacharitra",
+      "lang_code": "ml-IN",
+      "target": "നടത്താനും ജീവചരിത്ര",
+      "prediction": "നടത്താനും ജീവചരിത്ര",
+      "is_match": true
+    },
+    "mal_0586": {
+      "roman": "liizzy kuttikkatty",
+      "lang_code": "ml-IN",
+      "target": "ലിസി കുറ്റിക്കാട്ടി",
+      "prediction": "ലിസി കുട്ടിക്കട്ടി",
+      "is_match": false
+    },
+    "mal_0596": {
+      "roman": "arayennayirunnu eeyide",
+      "lang_code": "ml-IN",
+      "target": "ആരായെന്നായിരുന്നു ഈയിടെ",
+      "prediction": "അറയെന്നായിരുന്നു ഈയിടെ",
+      "is_match": false
+    },
+    "mal_0606": {
+      "roman": "haute pokumaayirunnuvennu",
+      "lang_code": "ml-IN",
+      "target": "ഹൌട്ട് പോകുമായിരുന്നുവെന്ന്",
+      "prediction": "ഹൌട്ടെ പോകുമായിരുന്നുവെന്ന്",
+      "is_match": false
+    },
+    "mal_0616": {
+      "roman": "chenneyilulla nagaur",
+      "lang_code": "ml-IN",
+      "target": "ചെന്നൈയിലുള്ള നാഗോർ",
+      "prediction": "ചെന്നെയിലുള്ള നഗൌർ",
+      "is_match": false
+    },
+    "tel_0001": {
+      "roman": "bagundi",
+      "lang_code": "te-IN",
+      "target": "బాగుంది",
+      "prediction": "బాగుంది",
+      "is_match": true
+    },
+    "tel_0011": {
+      "roman": "appudu",
+      "lang_code": "te-IN",
+      "target": "అప్పుడు",
+      "prediction": "అప్పుడు",
+      "is_match": true
+    },
+    "tel_0021": {
+      "roman": "yeekrindi",
+      "lang_code": "te-IN",
+      "target": "యీక్రింది",
+      "prediction": "యీక్రింది",
+      "is_match": true
+    },
+    "tel_0031": {
+      "roman": "aggarwal",
+      "lang_code": "te-IN",
+      "target": "అగ్గర్వల్",
+      "prediction": "అగ్గర్వాల్",
+      "is_match": false
+    },
+    "tel_0041": {
+      "roman": "composites",
+      "lang_code": "te-IN",
+      "target": "కాంపోజిట్స్",
+      "prediction": "కంపోజిట్స్",
+      "is_match": false
+    },
+    "tel_0051": {
+      "roman": "ahamad",
+      "lang_code": "te-IN",
+      "target": "అహ్మద్",
+      "prediction": "అహమద్",
+      "is_match": false
+    },
+    "tel_0061": {
+      "roman": "bharati",
+      "lang_code": "te-IN",
+      "target": "భారతి",
+      "prediction": "భారతి",
+      "is_match": true
+    },
+    "tel_0071": {
+      "roman": "vainam",
+      "lang_code": "te-IN",
+      "target": "వైనం",
+      "prediction": "వైనం",
+      "is_match": true
+    },
+    "tel_0081": {
+      "roman": "bhaashalloe",
+      "lang_code": "te-IN",
+      "target": "భాషల్లో",
+      "prediction": "భాషల్లో",
+      "is_match": true
+    },
+    "tel_0091": {
+      "roman": "maggalu",
+      "lang_code": "te-IN",
+      "target": "మగ్గాలు",
+      "prediction": "మగ్గలు",
+      "is_match": false
+    },
+    "tel_0101": {
+      "roman": "hrudayamto",
+      "lang_code": "te-IN",
+      "target": "హృదయంతో",
+      "prediction": "హృదయంతో",
+      "is_match": true
+    },
+    "tel_0111": {
+      "roman": "sainyaniki",
+      "lang_code": "te-IN",
+      "target": "సైన్యానికి",
+      "prediction": "సైన్యానికి",
+      "is_match": true
+    },
+    "tel_0121": {
+      "roman": "pudukkottai",
+      "lang_code": "te-IN",
+      "target": "పుదుక్కోటై",
+      "prediction": "పుదుక్కొట్టై",
+      "is_match": false
+    },
+    "tel_0131": {
+      "roman": "aalmajani",
+      "lang_code": "te-IN",
+      "target": "ఆమ్లజని",
+      "prediction": "ఆల్మజని",
+      "is_match": false
+    },
+    "tel_0141": {
+      "roman": "vumdamdi",
+      "lang_code": "te-IN",
+      "target": "ఉండండి",
+      "prediction": "వుండండి",
+      "is_match": false
+    },
+    "tel_0151": {
+      "roman": "rajesh",
+      "lang_code": "te-IN",
+      "target": "రాజేష్",
+      "prediction": "రాజేష్",
+      "is_match": true
+    },
+    "tel_0161": {
+      "roman": "costuume",
+      "lang_code": "te-IN",
+      "target": "కాస్ట్యూమ్",
+      "prediction": "కాస్ట్యూమ్",
+      "is_match": true
+    },
+    "tel_0171": {
+      "roman": "droupadini",
+      "lang_code": "te-IN",
+      "target": "ద్రౌపదిని",
+      "prediction": "ద్రౌపదిని",
+      "is_match": true
+    },
+    "tel_0181": {
+      "roman": "safari",
+      "lang_code": "te-IN",
+      "target": "సఫారి",
+      "prediction": "సఫారీ",
+      "is_match": false
+    },
+    "tel_0191": {
+      "roman": "rakthanni",
+      "lang_code": "te-IN",
+      "target": "రక్తాన్ని",
+      "prediction": "రక్తాన్ని",
+      "is_match": true
+    },
+    "tel_0201": {
+      "roman": "baahubali",
+      "lang_code": "te-IN",
+      "target": "బాహుబలి",
+      "prediction": "బాహుబలి",
+      "is_match": true
+    },
+    "tel_0211": {
+      "roman": "pudika",
+      "lang_code": "te-IN",
+      "target": "పూడిక",
+      "prediction": "పుడిక",
+      "is_match": false
+    },
+    "tel_0221": {
+      "roman": "narala",
+      "lang_code": "te-IN",
+      "target": "నరల",
+      "prediction": "నరాల",
+      "is_match": false
+    },
+    "tel_0231": {
+      "roman": "eeyoo",
+      "lang_code": "te-IN",
+      "target": "ఈయూ",
+      "prediction": "ఈయో",
+      "is_match": false
+    },
+    "tel_0241": {
+      "roman": "caracara",
+      "lang_code": "te-IN",
+      "target": "చరాచర",
+      "prediction": "కారకారా",
+      "is_match": false
+    },
+    "tel_0251": {
+      "roman": "goodala",
+      "lang_code": "te-IN",
+      "target": "గోడల",
+      "prediction": "గూడల",
+      "is_match": false
+    },
+    "tel_0261": {
+      "roman": "peraalanoo",
+      "lang_code": "te-IN",
+      "target": "పేరాలనూ",
+      "prediction": "పేరాలనో",
+      "is_match": false
+    },
+    "tel_0271": {
+      "roman": "garald",
+      "lang_code": "te-IN",
+      "target": "గెరాల్డ్",
+      "prediction": "గారాల్డ్",
+      "is_match": false
+    },
+    "tel_0281": {
+      "roman": "prakatanalanu",
+      "lang_code": "te-IN",
+      "target": "ప్రకటనలను",
+      "prediction": "ప్రకటనలను",
+      "is_match": true
+    },
+    "tel_0291": {
+      "roman": "namoonaalo",
+      "lang_code": "te-IN",
+      "target": "నమూనాలో",
+      "prediction": "నమూనాలో",
+      "is_match": true
+    },
+    "tel_0301": {
+      "roman": "neeraroopanalu",
+      "lang_code": "te-IN",
+      "target": "నేరారోపణలు",
+      "prediction": "నేరరూపణలు",
+      "is_match": false
+    },
+    "tel_0311": {
+      "roman": "church",
+      "lang_code": "te-IN",
+      "target": "చర్చ్",
+      "prediction": "చర్చ్",
+      "is_match": true
+    },
+    "tel_0321": {
+      "roman": "maantrika",
+      "lang_code": "te-IN",
+      "target": "మాంత్రిక",
+      "prediction": "మాంత్రిక",
+      "is_match": true
+    },
+    "tel_0331": {
+      "roman": "bhaagaalaina",
+      "lang_code": "te-IN",
+      "target": "భాగాలైన",
+      "prediction": "భాగాలైన",
+      "is_match": true
+    },
+    "tel_0341": {
+      "roman": "alexandria",
+      "lang_code": "te-IN",
+      "target": "అలెగ్జాండ్రియా",
+      "prediction": "అలెక్సాండ్రియా",
+      "is_match": false
+    },
+    "tel_0351": {
+      "roman": "sandarshinchukovadaaniki",
+      "lang_code": "te-IN",
+      "target": "సందర్శించుకోవడానికి",
+      "prediction": "సందర్శించుకోవడానికి",
+      "is_match": true
+    },
+    "tel_0361": {
+      "roman": "kalagalasina",
+      "lang_code": "te-IN",
+      "target": "కలగలసిన",
+      "prediction": "కలగలసిన",
+      "is_match": true
+    },
+    "tel_0371": {
+      "roman": "rajendra",
+      "lang_code": "te-IN",
+      "target": "రాజేంద్ర",
+      "prediction": "రాజేంద్ర",
+      "is_match": true
+    },
+    "tel_0381": {
+      "roman": "hassan",
+      "lang_code": "te-IN",
+      "target": "హసన్",
+      "prediction": "హస్సన్",
+      "is_match": false
+    },
+    "tel_0391": {
+      "roman": "cheeyu",
+      "lang_code": "te-IN",
+      "target": "చేయు",
+      "prediction": "చేయు",
+      "is_match": true
+    },
+    "tel_0401": {
+      "roman": "palakadaaniki",
+      "lang_code": "te-IN",
+      "target": "పలకడానికి",
+      "prediction": "పలకడానికి",
+      "is_match": true
+    },
+    "tel_0411": {
+      "roman": "tolagistundani",
+      "lang_code": "te-IN",
+      "target": "తొలగిస్తుందని",
+      "prediction": "తొలగిస్తుందని",
+      "is_match": true
+    },
+    "tel_0421": {
+      "roman": "saadhinchukunna",
+      "lang_code": "te-IN",
+      "target": "సాధించుకున్న",
+      "prediction": "సాధించుకున్న",
+      "is_match": true
+    },
+    "tel_0431": {
+      "roman": "pramaanhaalloe",
+      "lang_code": "te-IN",
+      "target": "ప్రమాణాల్లో",
+      "prediction": "ప్రమాణాల్లో",
+      "is_match": true
+    },
+    "tel_0441": {
+      "roman": "perugudalato",
+      "lang_code": "te-IN",
+      "target": "పెరుగుదలతో",
+      "prediction": "పెరుగుదలతో",
+      "is_match": true
+    },
+    "tel_0451": {
+      "roman": "aasrayinchaaru",
+      "lang_code": "te-IN",
+      "target": "ఆశ్రయించారు",
+      "prediction": "ఆశ్రయించారు",
+      "is_match": true
+    },
+    "tel_0461": {
+      "roman": "sekarinchalekapotunnaaru",
+      "lang_code": "te-IN",
+      "target": "సేకరించలేకపోతున్నారు",
+      "prediction": "సేకరించలేకపోతున్నారు",
+      "is_match": true
+    },
+    "tel_0471": {
+      "roman": "taralistundagaa",
+      "lang_code": "te-IN",
+      "target": "తరలిస్తుండగా",
+      "prediction": "తరలిస్తుండగా",
+      "is_match": true
+    },
+    "tel_0481": {
+      "roman": "istunnaamani",
+      "lang_code": "te-IN",
+      "target": "ఇస్తున్నామని",
+      "prediction": "ఇస్తున్నామని",
+      "is_match": true
+    },
+    "tel_0491": {
+      "roman": "konasaagistunnatlu",
+      "lang_code": "te-IN",
+      "target": "కొనసాగిస్తున్నట్లు",
+      "prediction": "కొనసాగిస్తున్నట్లు",
+      "is_match": true
+    },
+    "tel_0501": {
+      "roman": "chala baagundi",
+      "lang_code": "te-IN",
+      "target": "చాలా బాగుంది",
+      "prediction": "చాలా బాగుంది",
+      "is_match": true
+    },
+    "tel_0511": {
+      "roman": "nenu ippude vachanu",
+      "lang_code": "te-IN",
+      "target": "నేను ఇప్పుడే వచ్చాను",
+      "prediction": "నేను ఇప్పుడే వచ్చాను",
+      "is_match": true
+    },
+    "tel_0521": {
+      "roman": "chittaurgarh yaajamanyaanni",
+      "lang_code": "te-IN",
+      "target": "చిత్తౌడ్గఢ్ యాజమాన్యాన్ని",
+      "prediction": "చిత్తౌర్గర్ యాజమాన్యాన్ని",
+      "is_match": false
+    },
+    "tel_0531": {
+      "roman": "aggarwal sangli",
+      "lang_code": "te-IN",
+      "target": "అగ్గర్వల్ సంగ్లీ",
+      "prediction": "అగ్గర్వాల్ సాంగ్లీ",
+      "is_match": false
+    },
+    "tel_0541": {
+      "roman": "composites kotturu",
+      "lang_code": "te-IN",
+      "target": "కాంపోజిట్స్ కొత్తూరు",
+      "prediction": "కంపోజిట్స్ కొత్తూరు",
+      "is_match": false
+    },
+    "tel_0551": {
+      "roman": "daadulapai giles",
+      "lang_code": "te-IN",
+      "target": "దాడులపై గిల్స్",
+      "prediction": "దాడులపై గైల్స్",
+      "is_match": false
+    },
+    "tel_0561": {
+      "roman": "swaralu praemikulugaa",
+      "lang_code": "te-IN",
+      "target": "స్వరాలు ప్రేమికులుగా",
+      "prediction": "స్వరాలు ప్రేమికులుగా",
+      "is_match": true
+    },
+    "tel_0571": {
+      "roman": "klikk caselundav",
+      "lang_code": "te-IN",
+      "target": "క్లిక్ కేసులుండవ్",
+      "prediction": "క్లిక్ కేస్లుండవ్",
+      "is_match": false
+    },
+    "tel_0581": {
+      "roman": "bhaashalloe kottivesindi",
+      "lang_code": "te-IN",
+      "target": "భాషల్లో కొట్టివేసింది",
+      "prediction": "భాషల్లో కొట్టివేసింది",
+      "is_match": true
+    },
+    "tel_0591": {
+      "roman": "sankshoebhaanni maggalu",
+      "lang_code": "te-IN",
+      "target": "సంక్షోభాన్ని మగ్గాలు",
+      "prediction": "సంక్షోభాన్ని మగ్గలు",
+      "is_match": false
+    },
+    "tel_0601": {
+      "roman": "theesukookundaa noomu",
+      "lang_code": "te-IN",
+      "target": "తీసుకోకుండా నోము",
+      "prediction": "తీసుకోకుండా నూము",
+      "is_match": false
+    },
+    "tel_0611": {
+      "roman": "alviro dalton",
+      "lang_code": "te-IN",
+      "target": "అల్విరో దాల్టన్",
+      "prediction": "ఆల్విరో డాల్టన్",
+      "is_match": false
+    },
+    "tel_0621": {
+      "roman": "jyotsna silvassa",
+      "lang_code": "te-IN",
+      "target": "జ్యోత్స్న సిల్వాస్సా",
+      "prediction": "జ్యోత్స్న సిల్వస్సా",
+      "is_match": false
+    },
+    "kan_0006": {
+      "roman": "bengaluru",
+      "lang_code": "kn-IN",
+      "target": "ಬೆಂಗಳೂರು",
+      "prediction": "ಬೆಂಗಳೂರು",
+      "is_match": true
+    },
+    "kan_0016": {
+      "roman": "holapannu",
+      "lang_code": "kn-IN",
+      "target": "ಹೊಳಪನ್ನು",
+      "prediction": "ಹೊಳಪನ್ನು",
+      "is_match": true
+    },
+    "kan_0026": {
+      "roman": "kolkataa",
+      "lang_code": "kn-IN",
+      "target": "ಕೋಲ್ಕತಾ",
+      "prediction": "ಕೊಲ್ಕತಾ",
+      "is_match": false
+    },
+    "kan_0036": {
+      "roman": "aloy",
+      "lang_code": "kn-IN",
+      "target": "ಅಲಾಯ್",
+      "prediction": "ಅಲಾಯ್",
+      "is_match": true
+    },
+    "kan_0046": {
+      "roman": "james",
+      "lang_code": "kn-IN",
+      "target": "ಜೇಮ್ಸ್",
+      "prediction": "ಜೇಮ್ಸ್",
+      "is_match": true
+    },
+    "kan_0056": {
+      "roman": "davenport",
+      "lang_code": "kn-IN",
+      "target": "ಡೆವೆನ್ಪೋರ್ಟ್",
+      "prediction": "ಡೇವನ್ಪೋರ್ಟ್",
+      "is_match": false
+    },
+    "kan_0066": {
+      "roman": "merry",
+      "lang_code": "kn-IN",
+      "target": "ಮೆರ್ರಿ",
+      "prediction": "ಮೆರ್ರಿ",
+      "is_match": true
+    },
+    "kan_0076": {
+      "roman": "rohtak",
+      "lang_code": "kn-IN",
+      "target": "ರೋಹ್ಟಕ್",
+      "prediction": "ರೋಹ್ತಕ್",
+      "is_match": false
+    },
+    "kan_0086": {
+      "roman": "hantavaagi",
+      "lang_code": "kn-IN",
+      "target": "ಹಂತವಾಗಿ",
+      "prediction": "ಹಂತವಾಗಿ",
+      "is_match": true
+    },
+    "kan_0096": {
+      "roman": "fasphet",
+      "lang_code": "kn-IN",
+      "target": "ಫಾಸ್ಫೇಟ್",
+      "prediction": "ಫಾಸ್ಫೆಟ್",
+      "is_match": false
+    },
+    "kan_0106": {
+      "roman": "sinha",
+      "lang_code": "kn-IN",
+      "target": "ಸಿನ್ಹಾ",
+      "prediction": "ಸಿನ್ಹಾ",
+      "is_match": true
+    },
+    "kan_0116": {
+      "roman": "holidays",
+      "lang_code": "kn-IN",
+      "target": "ಹಾಲಿಡೇಸ್",
+      "prediction": "ಹಾಲಿಡೇಸ್",
+      "is_match": true
+    },
+    "kan_0126": {
+      "roman": "tejas",
+      "lang_code": "kn-IN",
+      "target": "ತೇಜಸ್",
+      "prediction": "ತೇಜಸ್",
+      "is_match": true
+    },
+    "kan_0136": {
+      "roman": "muthoot",
+      "lang_code": "kn-IN",
+      "target": "ಮುತ್ತೂಟ್",
+      "prediction": "ಮುಥೂಟ್",
+      "is_match": false
+    },
+    "kan_0146": {
+      "roman": "breweries",
+      "lang_code": "kn-IN",
+      "target": "ಬ್ರೆವರೀಸ್",
+      "prediction": "ಬ್ರೂವರೀಸ್",
+      "is_match": false
+    },
+    "kan_0156": {
+      "roman": "shantiniketan",
+      "lang_code": "kn-IN",
+      "target": "ಶಾಂತಿನಿಕೇತನ್",
+      "prediction": "ಶಾಂತಿನಿಕೇತನ್",
+      "is_match": true
+    },
+    "kan_0166": {
+      "roman": "vyaktiyaagiddewe",
+      "lang_code": "kn-IN",
+      "target": "ವ್ಯಕ್ತಿಯಾಗಿದ್ದೇವೆ",
+      "prediction": "ವ್ಯಕ್ತಿಯಾಗಿದ್ದೇವೆ",
+      "is_match": true
+    },
+    "kan_0176": {
+      "roman": "robbert",
+      "lang_code": "kn-IN",
+      "target": "ರಾಬರ್ಟ್",
+      "prediction": "ರಾಬರ್ಟ್",
+      "is_match": true
+    },
+    "kan_0186": {
+      "roman": "pravaahavu",
+      "lang_code": "kn-IN",
+      "target": "ಪ್ರವಾಹವು",
+      "prediction": "ಪ್ರವಾಹವು",
+      "is_match": true
+    },
+    "kan_0196": {
+      "roman": "aadikolluwudakke",
+      "lang_code": "kn-IN",
+      "target": "ಆಡಿಕೊಳ್ಳುವುದಕ್ಕೆ",
+      "prediction": "ಆಡಿಕೊಳ್ಳುವುದಕ್ಕೆ",
+      "is_match": true
+    },
+    "kan_0206": {
+      "roman": "baruvudagi",
+      "lang_code": "kn-IN",
+      "target": "ಬರುವುದಾಗಿ",
+      "prediction": "ಬರುವುದಾಗಿ",
+      "is_match": true
+    },
+    "kan_0216": {
+      "roman": "baralide",
+      "lang_code": "kn-IN",
+      "target": "ಬರಲಿದೆ",
+      "prediction": "ಬರಲಿದೆ",
+      "is_match": true
+    },
+    "kan_0226": {
+      "roman": "jivanadi",
+      "lang_code": "kn-IN",
+      "target": "ಜೀವನದಿ",
+      "prediction": "ಜೀವನದಿ",
+      "is_match": true
+    },
+    "kan_0236": {
+      "roman": "aaru",
+      "lang_code": "kn-IN",
+      "target": "ಆರು",
+      "prediction": "ಆರು",
+      "is_match": true
+    },
+    "kan_0246": {
+      "roman": "sasana",
+      "lang_code": "kn-IN",
+      "target": "ಶಾಸನ",
+      "prediction": "ಸಾಸನ",
+      "is_match": false
+    },
+    "kan_0256": {
+      "roman": "saagisabahudu",
+      "lang_code": "kn-IN",
+      "target": "ಸಾಗಿಸಬಹುದು",
+      "prediction": "ಸಾಗಿಸಬಹುದು",
+      "is_match": true
+    },
+    "kan_0266": {
+      "roman": "sottannu",
+      "lang_code": "kn-IN",
+      "target": "ಸೊತ್ತನ್ನು",
+      "prediction": "ಸೊತ್ತನ್ನು",
+      "is_match": true
+    },
+    "kan_0276": {
+      "roman": "naapatteyaagiruwa",
+      "lang_code": "kn-IN",
+      "target": "ನಾಪತ್ತೆಯಾಗಿರುವ",
+      "prediction": "ನಾಪತ್ತೆಯಾಗಿರುವ",
+      "is_match": true
+    },
+    "kan_0286": {
+      "roman": "abhivruddhiyaaguttade",
+      "lang_code": "kn-IN",
+      "target": "ಅಭಿವೃಧ್ಧಿಯಾಗುತ್ತದೆ",
+      "prediction": "ಅಭಿವೃದ್ಧಿಯಾಗುತ್ತದೆ",
+      "is_match": false
+    },
+    "kan_0296": {
+      "roman": "kaitholeyutthiddu",
+      "lang_code": "kn-IN",
+      "target": "ಕೈತೊಳೆಯುತ್ತಿದ್ದು",
+      "prediction": "ಕೈತೊಳೆಯುತ್ತಿದ್ದು",
+      "is_match": true
+    },
+    "kan_0306": {
+      "roman": "padaarthagalinda",
+      "lang_code": "kn-IN",
+      "target": "ಪದಾರ್ಥಗಳಿಂದ",
+      "prediction": "ಪದಾರ್ಥಗಳಿಂದ",
+      "is_match": true
+    },
+    "kan_0316": {
+      "roman": "jotheyaagiruttiddaru",
+      "lang_code": "kn-IN",
+      "target": "ಜೊತೆಯಾಗಿರುತ್ತಿದ್ದರು",
+      "prediction": "ಜೊತೆಯಾಗಿರುತ್ತಿದ್ದರು",
+      "is_match": true
+    },
+    "kan_0326": {
+      "roman": "gudiyalage",
+      "lang_code": "kn-IN",
+      "target": "ಗುಡಿಯಾಳಗೆ",
+      "prediction": "ಗುಡಿಯಲಗೆ",
+      "is_match": false
+    },
+    "kan_0336": {
+      "roman": "kolkattada",
+      "lang_code": "kn-IN",
+      "target": "ಕೋಲ್ಕತ್ತಾದ",
+      "prediction": "ಕೋಲ್ಕತ್ತದ",
+      "is_match": false
+    },
+    "kan_0346": {
+      "roman": "lynchburg",
+      "lang_code": "kn-IN",
+      "target": "ಲಿಂಚ್ಬರ್ಗ್",
+      "prediction": "ಲಿಂಚ್ಬರ್ಗ್",
+      "is_match": true
+    },
+    "kan_0356": {
+      "roman": "hattiravaagatodagivey",
+      "lang_code": "kn-IN",
+      "target": "ಹತ್ತಿರವಾಗತೊಡಗಿವೆ",
+      "prediction": "ಹತ್ತಿರವಾಗತೊಡಗಿವೆಯ್",
+      "is_match": false
+    },
+    "kan_0366": {
+      "roman": "mratara",
+      "lang_code": "kn-IN",
+      "target": "ಮೃತರ",
+      "prediction": "ಮೃತರ",
+      "is_match": true
+    },
+    "kan_0376": {
+      "roman": "utilities",
+      "lang_code": "kn-IN",
+      "target": "ಯುಟಿಲಿಟೀಸ್",
+      "prediction": "ಯುಟಿಲಿಟೀಸ್",
+      "is_match": true
+    },
+    "kan_0386": {
+      "roman": "bjpyondige",
+      "lang_code": "kn-IN",
+      "target": "ಬಿಜೆಪಿಂುೊಂದಿಗೆ",
+      "prediction": "ಬಿಜೆಪಿಯೊಂದಿಗೆ",
+      "is_match": false
+    },
+    "kan_0396": {
+      "roman": "manikattina",
+      "lang_code": "kn-IN",
+      "target": "ಮಣಿಕಟ್ಟಿನ",
+      "prediction": "ಮಣಿಕಟ್ಟಿನ",
+      "is_match": true
+    },
+    "kan_0406": {
+      "roman": "yaawudannadaroo",
+      "lang_code": "kn-IN",
+      "target": "ಯಾವುದನ್ನಾದರೂ",
+      "prediction": "ಯಾವುದನ್ನಾದರೂ",
+      "is_match": true
+    },
+    "kan_0416": {
+      "roman": "aathmawaagide",
+      "lang_code": "kn-IN",
+      "target": "ಆತ್ಮವಾಗಿದೆ",
+      "prediction": "ಆತ್ಮವಾಗಿದೆ",
+      "is_match": true
+    },
+    "kan_0426": {
+      "roman": "katheyallina",
+      "lang_code": "kn-IN",
+      "target": "ಕಥೆಯಲ್ಲಿನ",
+      "prediction": "ಕಥೆಯಲ್ಲಿನ",
+      "is_match": true
+    },
+    "kan_0436": {
+      "roman": "pandyakkaagi",
+      "lang_code": "kn-IN",
+      "target": "ಪಂದ್ಯಕ್ಕಾಗಿ",
+      "prediction": "ಪಂದ್ಯಕ್ಕಾಗಿ",
+      "is_match": true
+    },
+    "kan_0446": {
+      "roman": "mechchiddakke",
+      "lang_code": "kn-IN",
+      "target": "ಮೆಚ್ಚಿದ್ದಕ್ಕೆ",
+      "prediction": "ಮೆಚ್ಚಿದ್ದಕ್ಕೆ",
+      "is_match": true
+    },
+    "kan_0456": {
+      "roman": "adeshisalaagide",
+      "lang_code": "kn-IN",
+      "target": "ಆದೇಶಿಸಲಾಗಿದೆ",
+      "prediction": "ಅದೇಶಿಸಲಾಗಿದೆ",
+      "is_match": false
+    },
+    "kan_0466": {
+      "roman": "sangameshvara",
+      "lang_code": "kn-IN",
+      "target": "ಸಂಗಮೇಶ್ವರ",
+      "prediction": "ಸಂಗಮೇಶ್ವರ",
+      "is_match": true
+    },
+    "kan_0476": {
+      "roman": "meelmaiyannu",
+      "lang_code": "kn-IN",
+      "target": "ಮೇಲ್ಮೈಯನ್ನು",
+      "prediction": "ಮೇಲ್ಮೈಯನ್ನು",
+      "is_match": true
+    },
+    "kan_0486": {
+      "roman": "stthiravilladiddare",
+      "lang_code": "kn-IN",
+      "target": "ಸ್ಥಿರವಿಲ್ಲದಿದ್ದರೆ",
+      "prediction": "ಸ್ಥಿರವಿಲ್ಲದಿದ್ದರೆ",
+      "is_match": true
+    },
+    "kan_0496": {
+      "roman": "kalachikollutthiruvudu",
+      "lang_code": "kn-IN",
+      "target": "ಕಳಚಿಕೊಳ್ಳುತ್ತಿರುವುದು",
+      "prediction": "ಕಳಚಿಕೊಳ್ಳುತ್ತಿರುವುದು",
+      "is_match": true
+    },
+    "kan_0506": {
+      "roman": "bengalurige swagatha",
+      "lang_code": "kn-IN",
+      "target": "ಬೆಂಗಳೂರಿಗೆ ಸ್ವಾಗತ",
+      "prediction": "ಬೆಂಗಳೂರಿಗೆ ಸ್ವಾಗತ",
+      "is_match": true
+    },
+    "kan_0516": {
+      "roman": "kaayidegala endiruvaaga",
+      "lang_code": "kn-IN",
+      "target": "ಕಾಯಿದೆಗಳ ಎಂದಿರುವಾಗ",
+      "prediction": "ಕಾಯಿದೆಗಳ ಎಂದಿರುವಾಗ",
+      "is_match": true
+    },
+    "kan_0526": {
+      "roman": "nirupisuttiddu bonilla",
+      "lang_code": "kn-IN",
+      "target": "ನಿರೂಪಿಸುತ್ತಿದ್ದು ಬೋನಿಲ್ಲ",
+      "prediction": "ನಿರೂಪಿಸುತ್ತಿದ್ದು ಬೋನಿಲ್ಲ",
+      "is_match": true
+    },
+    "kan_0536": {
+      "roman": "elle gates",
+      "lang_code": "kn-IN",
+      "target": "ಎಲ್ಲೇ ಗೇಟ್ಸ್",
+      "prediction": "ಎಲ್ಲೆ ಗೇಟ್ಸ್",
+      "is_match": false
+    },
+    "kan_0546": {
+      "roman": "holt wipakshagala",
+      "lang_code": "kn-IN",
+      "target": "ಹೊಲ್ಟ್ ವಿಪಕ್ಷಗಳ",
+      "prediction": "ಹೋಲ್ಟ್ ವಿಪಕ್ಷಗಳ",
+      "is_match": false
+    },
+    "kan_0556": {
+      "roman": "delux hottikichchapaa",
+      "lang_code": "kn-IN",
+      "target": "ಡಿಲಕ್ಸ್ ಹೊಟ್ಟಿಕಿಚ್ಚಪಾ",
+      "prediction": "ಡಿಲಕ್ಸ್ ಹೊತ್ತಿಕಿಚ್ಚಪಾ",
+      "is_match": false
+    },
+    "kan_0566": {
+      "roman": "jwaleya kaddaalike",
+      "lang_code": "kn-IN",
+      "target": "ಜ್ವಾಲೆಯ ಕದ್ದಾಲಿಕೆ",
+      "prediction": "ಜ್ವಾಲೆಯ ಕದ್ದಾಲಿಕೆ",
+      "is_match": true
+    },
+    "kan_0576": {
+      "roman": "chakravartiyada parinamakke",
+      "lang_code": "kn-IN",
+      "target": "ಚಕ್ರವರ್ತಿಯಾದ ಪರಿಣಾಮಕ್ಕೆ",
+      "prediction": "ಚಕ್ರವರ್ತಿಯಾದ ಪರಿಣಾಮಕ್ಕೆ",
+      "is_match": true
+    },
+    "kan_0586": {
+      "roman": "hexaware aarambhavadaga",
+      "lang_code": "kn-IN",
+      "target": "ಹೆಕ್ಸಾವೇರ್ ಆರಂಭವಾದಾಗ",
+      "prediction": "ಹೆಕ್ಸಾವೇರ್ ಆರಂಭವಾದಾಗ",
+      "is_match": true
+    },
+    "kan_0596": {
+      "roman": "kadimemaadaballadu kaaluhaakutta",
+      "lang_code": "kn-IN",
+      "target": "ಕಡಿಮೆಮಾಡಬಲ್ಲದು ಕಾಲುಹಾಕುತ್ತ",
+      "prediction": "ಕಡಿಮೆಮಾಡಬಲ್ಲದು ಕಾಲುಹಾಕುತ್ತ",
+      "is_match": true
+    },
+    "kan_0606": {
+      "roman": "asansol anukoolakaravaagiruttade",
+      "lang_code": "kn-IN",
+      "target": "ಆಸನ್ಸೋಲ್ ಅನುಕೂಲಕರವಾಗಿರುತ್ತದೆ",
+      "prediction": "ಅಸನ್ಸೋಲ್ ಅನುಕೂಲಕರವಾಗಿರುತ್ತದೆ",
+      "is_match": false
+    },
+    "kan_0616": {
+      "roman": "tide aaru",
+      "lang_code": "kn-IN",
+      "target": "ಟೈಡ್ ಆರು",
+      "prediction": "ತಿದೆ ಆರು",
+      "is_match": false
+    },
+    "hin_0001": {
+      "roman": "hain",
+      "lang_code": "hi-IN",
+      "target": "हैं",
+      "prediction": "हैं",
+      "is_match": true
+    },
+    "hin_0011": {
+      "roman": "zindagi",
+      "lang_code": "hi-IN",
+      "target": "ज़िंदगी",
+      "prediction": "ज़िंदगी",
+      "is_match": true
+    },
+    "hin_0021": {
+      "roman": "mumbai",
+      "lang_code": "hi-IN",
+      "target": "मुंबई",
+      "prediction": "मुम्बई",
+      "is_match": false
+    },
+    "hin_0031": {
+      "roman": "dikhai",
+      "lang_code": "hi-IN",
+      "target": "दिखायी",
+      "prediction": "दिखाई",
+      "is_match": false
+    },
+    "hin_0041": {
+      "roman": "friendswood",
+      "lang_code": "hi-IN",
+      "target": "फ़्रेंड्सवुड",
+      "prediction": "फ्रेंड्सवुड",
+      "is_match": false
+    },
+    "hin_0051": {
+      "roman": "taadhikaa",
+      "lang_code": "hi-IN",
+      "target": "ताड़िका",
+      "prediction": "ताधिका",
+      "is_match": false
+    },
+    "hin_0061": {
+      "roman": "aaungaa",
+      "lang_code": "hi-IN",
+      "target": "आउंगा",
+      "prediction": "आऊँगा",
+      "is_match": false
+    },
+    "hin_0071": {
+      "roman": "washington",
+      "lang_code": "hi-IN",
+      "target": "वाशिंगटन",
+      "prediction": "वॉशिंगटन",
+      "is_match": false
+    },
+    "hin_0081": {
+      "roman": "mancheeye",
+      "lang_code": "hi-IN",
+      "target": "मंचीय",
+      "prediction": "मंचिये",
+      "is_match": false
+    },
+    "hin_0091": {
+      "roman": "theateron",
+      "lang_code": "hi-IN",
+      "target": "थियेटरों",
+      "prediction": "थिएटरों",
+      "is_match": false
+    },
+    "hin_0101": {
+      "roman": "ashrvatath",
+      "lang_code": "hi-IN",
+      "target": "अश्वत्थ",
+      "prediction": "अश्रवतात",
+      "is_match": false
+    },
+    "hin_0111": {
+      "roman": "altamonte",
+      "lang_code": "hi-IN",
+      "target": "एल्टामोंटे",
+      "prediction": "अल्टामोंटे",
+      "is_match": false
+    },
+    "hin_0121": {
+      "roman": "truth",
+      "lang_code": "hi-IN",
+      "target": "ट्रुथ",
+      "prediction": "ट्रथ",
+      "is_match": false
+    },
+    "hin_0131": {
+      "roman": "thailee",
+      "lang_code": "hi-IN",
+      "target": "थैली",
+      "prediction": "थैली",
+      "is_match": true
+    },
+    "hin_0141": {
+      "roman": "antarmukh",
+      "lang_code": "hi-IN",
+      "target": "अंतर्मुख",
+      "prediction": "अंतर्मुख",
+      "is_match": true
+    },
+    "hin_0151": {
+      "roman": "ghost",
+      "lang_code": "hi-IN",
+      "target": "घोस्ट",
+      "prediction": "घोस्ट्",
+      "is_match": false
+    },
+    "hin_0161": {
+      "roman": "khajjiyaar",
+      "lang_code": "hi-IN",
+      "target": "खज्जियार",
+      "prediction": "खज्जियार",
+      "is_match": true
+    },
+    "hin_0171": {
+      "roman": "contrasting",
+      "lang_code": "hi-IN",
+      "target": "कॉन्ट्रेस्टिंग",
+      "prediction": "कंट्रास्टिंग",
+      "is_match": false
+    },
+    "hin_0181": {
+      "roman": "ikaiyon",
+      "lang_code": "hi-IN",
+      "target": "इकाईयों",
+      "prediction": "इकाइयों",
+      "is_match": false
+    },
+    "hin_0191": {
+      "roman": "lindbhed",
+      "lang_code": "hi-IN",
+      "target": "लिंगभेद",
+      "prediction": "लिंडभेद",
+      "is_match": false
+    },
+    "hin_0201": {
+      "roman": "hai",
+      "lang_code": "hi-IN",
+      "target": "है",
+      "prediction": "है",
+      "is_match": true
+    },
+    "hin_0211": {
+      "roman": "pyaar",
+      "lang_code": "hi-IN",
+      "target": "प्यार",
+      "prediction": "प्यार",
+      "is_match": true
+    },
+    "hin_0221": {
+      "roman": "teji",
+      "lang_code": "hi-IN",
+      "target": "तेजी",
+      "prediction": "तेजी",
+      "is_match": true
+    },
+    "hin_0231": {
+      "roman": "cusex",
+      "lang_code": "hi-IN",
+      "target": "क्यूसैक्स",
+      "prediction": "क्यूसेक्स",
+      "is_match": false
+    },
+    "hin_0241": {
+      "roman": "radico",
+      "lang_code": "hi-IN",
+      "target": "रेडिको",
+      "prediction": "रेडिको",
+      "is_match": true
+    },
+    "hin_0251": {
+      "roman": "sumter",
+      "lang_code": "hi-IN",
+      "target": "समटेर",
+      "prediction": "समटर",
+      "is_match": false
+    },
+    "hin_0261": {
+      "roman": "novi",
+      "lang_code": "hi-IN",
+      "target": "नोवी",
+      "prediction": "नोवी",
+      "is_match": true
+    },
+    "hin_0271": {
+      "roman": "madison",
+      "lang_code": "hi-IN",
+      "target": "मेडिसन",
+      "prediction": "मैडिसन",
+      "is_match": false
+    },
+    "hin_0281": {
+      "roman": "avi",
+      "lang_code": "hi-IN",
+      "target": "अवि",
+      "prediction": "एवीआई",
+      "is_match": false
+    },
+    "hin_0291": {
+      "roman": "ambala",
+      "lang_code": "hi-IN",
+      "target": "अम्बाला",
+      "prediction": "अम्बाला",
+      "is_match": true
+    },
+    "hin_0301": {
+      "roman": "jira",
+      "lang_code": "hi-IN",
+      "target": "जीरा",
+      "prediction": "जीरा",
+      "is_match": true
+    },
+    "hin_0311": {
+      "roman": "atul",
+      "lang_code": "hi-IN",
+      "target": "अतुल",
+      "prediction": "अतुल",
+      "is_match": true
+    },
+    "hin_0321": {
+      "roman": "chaalit",
+      "lang_code": "hi-IN",
+      "target": "चालित",
+      "prediction": "चालित",
+      "is_match": true
+    },
+    "hin_0331": {
+      "roman": "bekaaboo",
+      "lang_code": "hi-IN",
+      "target": "बेकाबू",
+      "prediction": "बेकाबू",
+      "is_match": true
+    },
+    "hin_0341": {
+      "roman": "jivanshaili",
+      "lang_code": "hi-IN",
+      "target": "जीवनशैली",
+      "prediction": "जीवनशैली",
+      "is_match": true
+    },
+    "hin_0351": {
+      "roman": "thakkr",
+      "lang_code": "hi-IN",
+      "target": "ठक्कर",
+      "prediction": "ठक्कर",
+      "is_match": true
+    },
+    "hin_0361": {
+      "roman": "keizer",
+      "lang_code": "hi-IN",
+      "target": "केजर",
+      "prediction": "कीजर",
+      "is_match": false
+    },
+    "hin_0371": {
+      "roman": "aagat",
+      "lang_code": "hi-IN",
+      "target": "आगत",
+      "prediction": "आगत",
+      "is_match": true
+    },
+    "hin_0381": {
+      "roman": "velkan",
+      "lang_code": "hi-IN",
+      "target": "वल्कन",
+      "prediction": "वेलकन",
+      "is_match": false
+    },
+    "hin_0391": {
+      "roman": "sochane",
+      "lang_code": "hi-IN",
+      "target": "सोचने",
+      "prediction": "सोचने",
+      "is_match": true
+    },
+    "hin_0401": {
+      "roman": "anupasthitiyan",
+      "lang_code": "hi-IN",
+      "target": "अनुपस्थितियां",
+      "prediction": "अनुपस्थितियां",
+      "is_match": true
+    },
+    "hin_0411": {
+      "roman": "distributary",
+      "lang_code": "hi-IN",
+      "target": "ड्रिस्ट्रीब्यूट्री",
+      "prediction": "डिस्ट्रिब्यूटरी",
+      "is_match": false
+    },
+    "hin_0421": {
+      "roman": "patrakaarwarta",
+      "lang_code": "hi-IN",
+      "target": "पत्रकारवार्ता",
+      "prediction": "पत्रकारवर्ता",
+      "is_match": false
+    },
+    "hin_0431": {
+      "roman": "pratimurtiyon",
+      "lang_code": "hi-IN",
+      "target": "प्रतिमूर्तियों",
+      "prediction": "प्रतिमूर्तियों",
+      "is_match": true
+    },
+    "hin_0441": {
+      "roman": "shrankhalaaon",
+      "lang_code": "hi-IN",
+      "target": "श्रंखलाओं",
+      "prediction": "श्रृंखलाओं",
+      "is_match": false
+    },
+    "hin_0451": {
+      "roman": "purushottamapur",
+      "lang_code": "hi-IN",
+      "target": "पुरूषोत्तमपुर",
+      "prediction": "पुरुषोत्तमपुर",
+      "is_match": false
+    },
+    "hin_0461": {
+      "roman": "sansaaraawasthaa",
+      "lang_code": "hi-IN",
+      "target": "संसारावस्था",
+      "prediction": "संसारावस्था",
+      "is_match": true
+    },
+    "hin_0471": {
+      "roman": "nividaataaon",
+      "lang_code": "hi-IN",
+      "target": "निविदाताओं",
+      "prediction": "निविदाताओं",
+      "is_match": true
+    },
+    "hin_0481": {
+      "roman": "avishvasniya",
+      "lang_code": "hi-IN",
+      "target": "अविश्वसनीय",
+      "prediction": "अविश्वसनीय",
+      "is_match": true
+    },
+    "hin_0491": {
+      "roman": "shiwalapurwa",
+      "lang_code": "hi-IN",
+      "target": "शिवालापुरवा",
+      "prediction": "शिवालापुरवा",
+      "is_match": true
+    },
+    "hin_0501": {
+      "roman": "pila rang",
+      "lang_code": "hi-IN",
+      "target": "पीला रंग",
+      "prediction": "पीला रांग",
+      "is_match": false
+    },
+    "hin_0511": {
+      "roman": "main theek hoon",
+      "lang_code": "hi-IN",
+      "target": "मैं ठीक हूँ",
+      "prediction": "मैं ठीक हूँ",
+      "is_match": true
+    },
+    "hin_0521": {
+      "roman": "aavrajak photofrem",
+      "lang_code": "hi-IN",
+      "target": "आव्रजक फोटोफ्रेम",
+      "prediction": "आवराजक फोटोफ्रेम",
+      "is_match": false
+    },
+    "hin_0531": {
+      "roman": "byaanaa rajput",
+      "lang_code": "hi-IN",
+      "target": "ब्याना राजपूत",
+      "prediction": "ब्याना राजपुत",
+      "is_match": false
+    },
+    "hin_0541": {
+      "roman": "urbandale dillon",
+      "lang_code": "hi-IN",
+      "target": "अर्बनडेल डिल्लों",
+      "prediction": "अर्बेंडेल डिलोन",
+      "is_match": false
+    },
+    "hin_0551": {
+      "roman": "sumter tansen",
+      "lang_code": "hi-IN",
+      "target": "समटेर तानसेन",
+      "prediction": "समटर टैनसन",
+      "is_match": false
+    },
+    "hin_0561": {
+      "roman": "jammu preranapuree",
+      "lang_code": "hi-IN",
+      "target": "जम्मू प्रेरणापुरी",
+      "prediction": "जम्मू प्रेरणापुरी",
+      "is_match": true
+    },
+    "hin_0571": {
+      "roman": "tulshidas edaamrakoo",
+      "lang_code": "hi-IN",
+      "target": "तुलसीदास एडामराकू",
+      "prediction": "तुलशीदास एडामराकू",
+      "is_match": false
+    },
+    "hin_0581": {
+      "roman": "batalvi maxiyon",
+      "lang_code": "hi-IN",
+      "target": "बटालवी मैक्सियों",
+      "prediction": "बतलवी मैक्सियों",
+      "is_match": false
+    },
+    "hin_0591": {
+      "roman": "mukhyamantriya ambala",
+      "lang_code": "hi-IN",
+      "target": "मुख्यमंत्रीय अम्बाला",
+      "prediction": "मुख्यमंत्रीय अम्बाला",
+      "is_match": true
+    },
+    "hin_0601": {
+      "roman": "mancheeye maloun",
+      "lang_code": "hi-IN",
+      "target": "मंचीय मलौन",
+      "prediction": "मंचिये मलों",
+      "is_match": false
+    },
+    "hin_0611": {
+      "roman": "khelmantree patiyaa",
+      "lang_code": "hi-IN",
+      "target": "खेलमंत्री पटिया",
+      "prediction": "खेलमंत्री पटिया",
+      "is_match": true
+    },
+    "hin_0621": {
+      "roman": "hillsboro chutile",
+      "lang_code": "hi-IN",
+      "target": "हिल्सबोरो चुटीले",
+      "prediction": "हिल्सबोरो चुटिले",
+      "is_match": false
+    },
+    "ben_0006": {
+      "roman": "dhonnobad",
+      "lang_code": "bn-IN",
+      "target": "ধন্যবাদ",
+      "prediction": "ধন্যবাদ",
+      "is_match": true
+    },
+    "ben_0016": {
+      "roman": "oxford",
+      "lang_code": "bn-IN",
+      "target": "অক্সফোর্ড",
+      "prediction": "অক্সফোর্ড",
+      "is_match": true
+    },
+    "ben_0026": {
+      "roman": "jhalakaani",
+      "lang_code": "bn-IN",
+      "target": "ঝলকানি",
+      "prediction": "ঝলকানি",
+      "is_match": true
+    },
+    "ben_0036": {
+      "roman": "teentitio",
+      "lang_code": "bn-IN",
+      "target": "তিনটিও",
+      "prediction": "তিনটিটিও",
+      "is_match": false
+    },
+    "ben_0046": {
+      "roman": "arijina",
+      "lang_code": "bn-IN",
+      "target": "অরিজিন",
+      "prediction": "আরিজিনা",
+      "is_match": false
+    },
+    "ben_0056": {
+      "roman": "shikarpore",
+      "lang_code": "bn-IN",
+      "target": "শিকারপুর",
+      "prediction": "শিকারপুর",
+      "is_match": true
+    },
+    "ben_0066": {
+      "roman": "odhikaron",
+      "lang_code": "bn-IN",
+      "target": "অধিকরণ",
+      "prediction": "অধিকরণ",
+      "is_match": true
+    },
+    "ben_0076": {
+      "roman": "khonjen",
+      "lang_code": "bn-IN",
+      "target": "খোঁজেন",
+      "prediction": "খোঁজেন",
+      "is_match": true
+    },
+    "ben_0086": {
+      "roman": "haasimukhe",
+      "lang_code": "bn-IN",
+      "target": "হাসিমুখে",
+      "prediction": "হাসিমুখে",
+      "is_match": true
+    },
+    "ben_0096": {
+      "roman": "gushtheer",
+      "lang_code": "bn-IN",
+      "target": "গুষ্ঠীর",
+      "prediction": "গুষ্ঠীর",
+      "is_match": true
+    },
+    "ben_0106": {
+      "roman": "auddhatya",
+      "lang_code": "bn-IN",
+      "target": "ঔদ্ধত্য",
+      "prediction": "অউদ্ধত্যা",
+      "is_match": false
+    },
+    "ben_0116": {
+      "roman": "punch",
+      "lang_code": "bn-IN",
+      "target": "পুঁচ",
+      "prediction": "পাঞ্চ",
+      "is_match": false
+    },
+    "ben_0126": {
+      "roman": "jyestho",
+      "lang_code": "bn-IN",
+      "target": "জ্যেষ্ঠ",
+      "prediction": "জ্যেষ্ঠ",
+      "is_match": true
+    },
+    "ben_0136": {
+      "roman": "balteyo",
+      "lang_code": "bn-IN",
+      "target": "বলতেও",
+      "prediction": "বালতেও",
+      "is_match": false
+    },
+    "ben_0146": {
+      "roman": "dwarikesh",
+      "lang_code": "bn-IN",
+      "target": "দ্বারিকেশ",
+      "prediction": "দ্বারিকেশ",
+      "is_match": true
+    },
+    "ben_0156": {
+      "roman": "oiteejyou",
+      "lang_code": "bn-IN",
+      "target": "ঐতিহ্যও",
+      "prediction": "ঐতিহ্যও",
+      "is_match": true
+    },
+    "ben_0166": {
+      "roman": "lagim",
+      "lang_code": "bn-IN",
+      "target": "লগিং",
+      "prediction": "লাগিম",
+      "is_match": false
+    },
+    "ben_0176": {
+      "roman": "kongso",
+      "lang_code": "bn-IN",
+      "target": "কংশ",
+      "prediction": "কংস",
+      "is_match": false
+    },
+    "ben_0186": {
+      "roman": "daaowaar",
+      "lang_code": "bn-IN",
+      "target": "দাওয়ায়",
+      "prediction": "দাওয়ার",
+      "is_match": false
+    },
+    "ben_0196": {
+      "roman": "gronthatir",
+      "lang_code": "bn-IN",
+      "target": "গ্রন্থটির",
+      "prediction": "গ্রন্থাটির",
+      "is_match": false
+    },
+    "ben_0206": {
+      "roman": "shobai",
+      "lang_code": "bn-IN",
+      "target": "সবাই",
+      "prediction": "শোবাই",
+      "is_match": false
+    },
+    "ben_0216": {
+      "roman": "bayonne",
+      "lang_code": "bn-IN",
+      "target": "বায়ন্যে",
+      "prediction": "বায়ন্নে",
+      "is_match": false
+    },
+    "ben_0226": {
+      "roman": "nag",
+      "lang_code": "bn-IN",
+      "target": "নগ",
+      "prediction": "নাগ",
+      "is_match": false
+    },
+    "ben_0236": {
+      "roman": "etodin",
+      "lang_code": "bn-IN",
+      "target": "এতোদিন",
+      "prediction": "এতদিন",
+      "is_match": false
+    },
+    "ben_0246": {
+      "roman": "benifit",
+      "lang_code": "bn-IN",
+      "target": "বেনিফিট",
+      "prediction": "বেনিফিট",
+      "is_match": true
+    },
+    "ben_0256": {
+      "roman": "ederkay",
+      "lang_code": "bn-IN",
+      "target": "এদেরকে",
+      "prediction": "এদেরকে",
+      "is_match": true
+    },
+    "ben_0266": {
+      "roman": "better",
+      "lang_code": "bn-IN",
+      "target": "বেটার",
+      "prediction": "বেটার",
+      "is_match": true
+    },
+    "ben_0276": {
+      "roman": "cambridge",
+      "lang_code": "bn-IN",
+      "target": "কেমব্রিজ",
+      "prediction": "ক্যামব্রিজ",
+      "is_match": false
+    },
+    "ben_0286": {
+      "roman": "samajikota",
+      "lang_code": "bn-IN",
+      "target": "সামাজিকতা",
+      "prediction": "সামাজিকোটা",
+      "is_match": false
+    },
+    "ben_0296": {
+      "roman": "marketer",
+      "lang_code": "bn-IN",
+      "target": "মার্কেটের",
+      "prediction": "মার্কেটের",
+      "is_match": true
+    },
+    "ben_0306": {
+      "roman": "muhammoder",
+      "lang_code": "bn-IN",
+      "target": "মুহাম্মদের",
+      "prediction": "মুহাম্মদের",
+      "is_match": true
+    },
+    "ben_0316": {
+      "roman": "tedi",
+      "lang_code": "bn-IN",
+      "target": "টেডি",
+      "prediction": "টেডি",
+      "is_match": true
+    },
+    "ben_0326": {
+      "roman": "marasume",
+      "lang_code": "bn-IN",
+      "target": "মরসুমে",
+      "prediction": "মারাসুমে",
+      "is_match": false
+    },
+    "ben_0336": {
+      "roman": "digrite",
+      "lang_code": "bn-IN",
+      "target": "ডিগ্রিতে",
+      "prediction": "ডিগ্রিতে",
+      "is_match": true
+    },
+    "ben_0346": {
+      "roman": "pasco",
+      "lang_code": "bn-IN",
+      "target": "পাস্কো",
+      "prediction": "পাস্কো",
+      "is_match": true
+    },
+    "ben_0356": {
+      "roman": "shaphollo",
+      "lang_code": "bn-IN",
+      "target": "সাফল্য",
+      "prediction": "সাফল্লো",
+      "is_match": false
+    },
+    "ben_0366": {
+      "roman": "estex",
+      "lang_code": "bn-IN",
+      "target": "এসটেক্স",
+      "prediction": "এস্টেক্স",
+      "is_match": false
+    },
+    "ben_0376": {
+      "roman": "greenwood",
+      "lang_code": "bn-IN",
+      "target": "গ্রীনউড",
+      "prediction": "গ্রীনওয়াড",
+      "is_match": false
+    },
+    "ben_0386": {
+      "roman": "graham",
+      "lang_code": "bn-IN",
+      "target": "গ্রহম",
+      "prediction": "গ্রাহাম",
+      "is_match": false
+    },
+    "ben_0396": {
+      "roman": "hathat",
+      "lang_code": "bn-IN",
+      "target": "হঠাৎ",
+      "prediction": "হাথাত",
+      "is_match": false
+    },
+    "ben_0406": {
+      "roman": "brihaspatubaa",
+      "lang_code": "bn-IN",
+      "target": "বৃহস্পতিবা",
+      "prediction": "বৃহস্পতুবা",
+      "is_match": false
+    },
+    "ben_0416": {
+      "roman": "manostattwabidader",
+      "lang_code": "bn-IN",
+      "target": "মনোস্তত্ত্ববিদদের",
+      "prediction": "মনস্তত্ত্ববিদাদের",
+      "is_match": false
+    },
+    "ben_0426": {
+      "roman": "prajuktiguli",
+      "lang_code": "bn-IN",
+      "target": "প্রযুক্তিগুলি",
+      "prediction": "প্রযুক্তিগুলি",
+      "is_match": true
+    },
+    "ben_0436": {
+      "roman": "granthagulote",
+      "lang_code": "bn-IN",
+      "target": "গ্রন্থগুলোতে",
+      "prediction": "গ্রন্থগুলোতে",
+      "is_match": true
+    },
+    "ben_0446": {
+      "roman": "shreekhetrer",
+      "lang_code": "bn-IN",
+      "target": "শ্রীক্ষেত্রের",
+      "prediction": "শ্রীক্ষেত্রের",
+      "is_match": true
+    },
+    "ben_0456": {
+      "roman": "admineestrason",
+      "lang_code": "bn-IN",
+      "target": "অ্যাডমিনিস্ট্রেশন",
+      "prediction": "অ্যাডমিনেস্ট্রেশন",
+      "is_match": false
+    },
+    "ben_0466": {
+      "roman": "deambakritir",
+      "lang_code": "bn-IN",
+      "target": "ডিম্বাকৃতির",
+      "prediction": "ডিম্বাকৃতির",
+      "is_match": true
+    },
+    "ben_0476": {
+      "roman": "mantabyasamuh",
+      "lang_code": "bn-IN",
+      "target": "মন্তব্যসমুহ",
+      "prediction": "মন্তব্যসমূহ",
+      "is_match": false
+    },
+    "ben_0486": {
+      "roman": "enaqripashana",
+      "lang_code": "bn-IN",
+      "target": "এনক্রিপশন",
+      "prediction": "এনক্রিপশন",
+      "is_match": true
+    },
+    "ben_0496": {
+      "roman": "sgovaazaatraati",
+      "lang_code": "bn-IN",
+      "target": "শোভাযাত্রাটি",
+      "prediction": "স্গোভাযাত্রাটি",
+      "is_match": false
+    },
+    "ben_0506": {
+      "roman": "aabar dekha hobe",
+      "lang_code": "bn-IN",
+      "target": "আবার দেখা হবে",
+      "prediction": "আবার দেখা হবে",
+      "is_match": true
+    },
+    "ben_0516": {
+      "roman": "marich teemurer",
+      "lang_code": "bn-IN",
+      "target": "মরিচ তিমুরের",
+      "prediction": "মারিচ তিমুরের",
+      "is_match": false
+    },
+    "ben_0526": {
+      "roman": "sharmeen farshii",
+      "lang_code": "bn-IN",
+      "target": "শারমিন ফার্সী",
+      "prediction": "শর্মীন ফার্সি",
+      "is_match": false
+    },
+    "ben_0536": {
+      "roman": "benifit shherver",
+      "lang_code": "bn-IN",
+      "target": "বেনিফিট সার্ভার",
+      "prediction": "বেনিফিট শার্ভার",
+      "is_match": false
+    },
+    "ben_0546": {
+      "roman": "bhukya bayasi",
+      "lang_code": "bn-IN",
+      "target": "ভুক্যা বয়সি",
+      "prediction": "ভুক্যা বয়সী",
+      "is_match": false
+    },
+    "ben_0556": {
+      "roman": "apamrityu paashaapaashai",
+      "lang_code": "bn-IN",
+      "target": "অপমৃত্যু পাশাপাশই",
+      "prediction": "অপমৃত্যু পাশাপাশই",
+      "is_match": true
+    },
+    "ben_0566": {
+      "roman": "moli arijina",
+      "lang_code": "bn-IN",
+      "target": "মলি অরিজিন",
+      "prediction": "মলি আরিজিনা",
+      "is_match": false
+    },
+    "ben_0576": {
+      "roman": "bhejaal chary",
+      "lang_code": "bn-IN",
+      "target": "ভেজাল চেরি",
+      "prediction": "ভেজাল চ্যারি",
+      "is_match": false
+    },
+    "ben_0586": {
+      "roman": "nishpaap porishodh",
+      "lang_code": "bn-IN",
+      "target": "নিষ্পাপ পরিশোধ",
+      "prediction": "নিষ্পাপ পরিশোধ",
+      "is_match": true
+    },
+    "ben_0596": {
+      "roman": "shikkhaamantreer alympics",
+      "lang_code": "bn-IN",
+      "target": "শিক্ষামন্ত্রীর অলিম্পিক্স",
+      "prediction": "শিক্ষামন্ত্রীর অ্যালিম্পিক্স",
+      "is_match": false
+    },
+    "ben_0606": {
+      "roman": "piusa jacinto",
+      "lang_code": "bn-IN",
+      "target": "পিউস জাসিনটো",
+      "prediction": "পিউসা জ্যাসিন্টো",
+      "is_match": false
+    },
+    "ben_0616": {
+      "roman": "lister padei",
+      "lang_code": "bn-IN",
+      "target": "লিস্টের পড়েই",
+      "prediction": "লিস্টার পাড়েই",
+      "is_match": false
+    },
+    "guj_0001": {
+      "roman": "kemcho",
+      "lang_code": "gu-IN",
+      "target": [
+        "કેમ છો",
+        "કેમછો"
+      ],
+      "prediction": "કેમ છો",
+      "is_match": true
+    },
+    "guj_0011": {
+      "roman": "kaachan",
+      "lang_code": "gu-IN",
+      "target": "કાચાં",
+      "prediction": "કાચન",
+      "is_match": false
+    },
+    "guj_0021": {
+      "roman": "ekadhaaraa",
+      "lang_code": "gu-IN",
+      "target": "એકધારા",
+      "prediction": "એકધારા",
+      "is_match": true
+    },
+    "guj_0031": {
+      "roman": "vibhkta",
+      "lang_code": "gu-IN",
+      "target": "વિભક્ત",
+      "prediction": "વિભક્ત",
+      "is_match": true
+    },
+    "guj_0041": {
+      "roman": "patreekamaa",
+      "lang_code": "gu-IN",
+      "target": "પત્રિકામાં",
+      "prediction": "પત્રિકામાં",
+      "is_match": true
+    },
+    "guj_0051": {
+      "roman": "aleebhai",
+      "lang_code": "gu-IN",
+      "target": "અલીભાઈ",
+      "prediction": "અલીભાઈ",
+      "is_match": true
+    },
+    "guj_0061": {
+      "roman": "vijlee",
+      "lang_code": "gu-IN",
+      "target": "વિજળી",
+      "prediction": "વિજૢઈ",
+      "is_match": false
+    },
+    "guj_0071": {
+      "roman": "rahim",
+      "lang_code": "gu-IN",
+      "target": "રહીં",
+      "prediction": "રહીમ",
+      "is_match": false
+    },
+    "guj_0081": {
+      "roman": "pithni",
+      "lang_code": "gu-IN",
+      "target": "પીઠની",
+      "prediction": "પીઠની",
+      "is_match": true
+    },
+    "guj_0091": {
+      "roman": "dhiranmaam",
+      "lang_code": "gu-IN",
+      "target": "ધિરાણમાં",
+      "prediction": "ધીરનમાં",
+      "is_match": false
+    },
+    "guj_0101": {
+      "roman": "orthicsano",
+      "lang_code": "gu-IN",
+      "target": "ઓર્થિક્સનો",
+      "prediction": "ઓર્થિક્સનો",
+      "is_match": true
+    },
+    "guj_0111": {
+      "roman": "theejee",
+      "lang_code": "gu-IN",
+      "target": "થીજી",
+      "prediction": "થીજી",
+      "is_match": true
+    },
+    "guj_0121": {
+      "roman": "pheravo",
+      "lang_code": "gu-IN",
+      "target": "ફેરવો",
+      "prediction": "ફેરવો",
+      "is_match": true
+    },
+    "guj_0131": {
+      "roman": "zadapine",
+      "lang_code": "gu-IN",
+      "target": "ઝડપીને",
+      "prediction": "ઝડપીને",
+      "is_match": true
+    },
+    "guj_0141": {
+      "roman": "madadathi",
+      "lang_code": "gu-IN",
+      "target": "મદદથી",
+      "prediction": "મદદથી",
+      "is_match": true
+    },
+    "guj_0151": {
+      "roman": "sansthaamaa",
+      "lang_code": "gu-IN",
+      "target": "સંસ્થામાં",
+      "prediction": "સંસ્થામાં",
+      "is_match": true
+    },
+    "guj_0161": {
+      "roman": "swaadheen",
+      "lang_code": "gu-IN",
+      "target": "સ્વાધીન",
+      "prediction": "સ્વાધીન",
+      "is_match": true
+    },
+    "guj_0171": {
+      "roman": "sootranum",
+      "lang_code": "gu-IN",
+      "target": "સૂત્રનું",
+      "prediction": "સૂત્રનું",
+      "is_match": true
+    },
+    "guj_0181": {
+      "roman": "halavathi",
+      "lang_code": "gu-IN",
+      "target": "હળવાથી",
+      "prediction": "હળવાથી",
+      "is_match": true
+    },
+    "guj_0191": {
+      "roman": "sthaanomaanthee",
+      "lang_code": "gu-IN",
+      "target": "સ્થાનોમાંથી",
+      "prediction": "સ્થાનોમાંથી",
+      "is_match": true
+    },
+    "guj_0201": {
+      "roman": "tamne",
+      "lang_code": "gu-IN",
+      "target": "તમને",
+      "prediction": "તમણે",
+      "is_match": false
+    },
+    "guj_0211": {
+      "roman": "alochna",
+      "lang_code": "gu-IN",
+      "target": "આલોચના",
+      "prediction": "આલોચના",
+      "is_match": true
+    },
+    "guj_0221": {
+      "roman": "hasi",
+      "lang_code": "gu-IN",
+      "target": "હસી",
+      "prediction": "હસ્ણી",
+      "is_match": false
+    },
+    "guj_0231": {
+      "roman": "jiotii",
+      "lang_code": "gu-IN",
+      "target": "જ્યોતિ",
+      "prediction": "જીઓતી",
+      "is_match": false
+    },
+    "guj_0241": {
+      "roman": "sovai",
+      "lang_code": "gu-IN",
+      "target": "સ્ોવાઇ",
+      "prediction": "સોવાઈ",
+      "is_match": false
+    },
+    "guj_0251": {
+      "roman": "udaadvano",
+      "lang_code": "gu-IN",
+      "target": "ઉડાડવાનો",
+      "prediction": "ઉડાડવાનો",
+      "is_match": true
+    },
+    "guj_0261": {
+      "roman": "keyreena",
+      "lang_code": "gu-IN",
+      "target": "કેરીના",
+      "prediction": "કેરીના",
+      "is_match": true
+    },
+    "guj_0271": {
+      "roman": "rashinee",
+      "lang_code": "gu-IN",
+      "target": "રાશિની",
+      "prediction": "રાશીની",
+      "is_match": false
+    },
+    "guj_0281": {
+      "roman": "padto",
+      "lang_code": "gu-IN",
+      "target": "પડતો",
+      "prediction": "પડતો",
+      "is_match": true
+    },
+    "guj_0291": {
+      "roman": "wiktor",
+      "lang_code": "gu-IN",
+      "target": "વિક્ટર",
+      "prediction": "વિક્ટર",
+      "is_match": true
+    },
+    "guj_0301": {
+      "roman": "repro",
+      "lang_code": "gu-IN",
+      "target": "રેપ્રો",
+      "prediction": "રિપ્રો",
+      "is_match": false
+    },
+    "guj_0311": {
+      "roman": "udadava",
+      "lang_code": "gu-IN",
+      "target": "ઉડાડવા",
+      "prediction": "ઉડાડવા",
+      "is_match": true
+    },
+    "guj_0321": {
+      "roman": "begumni",
+      "lang_code": "gu-IN",
+      "target": "બેગમની",
+      "prediction": "બેગુમની",
+      "is_match": false
+    },
+    "guj_0331": {
+      "roman": "sarkataa",
+      "lang_code": "gu-IN",
+      "target": "સરકતા",
+      "prediction": "સરકટા",
+      "is_match": false
+    },
+    "guj_0341": {
+      "roman": "pravasanni",
+      "lang_code": "gu-IN",
+      "target": "પ્રવાસનની",
+      "prediction": "પ્રવાસનની",
+      "is_match": true
+    },
+    "guj_0351": {
+      "roman": "vaanginee",
+      "lang_code": "gu-IN",
+      "target": "વાનગીની",
+      "prediction": "વાંગીની",
+      "is_match": false
+    },
+    "guj_0361": {
+      "roman": "korneel",
+      "lang_code": "gu-IN",
+      "target": "કોર્નેલ",
+      "prediction": "કોર્નેલ",
+      "is_match": true
+    },
+    "guj_0371": {
+      "roman": "padtaa",
+      "lang_code": "gu-IN",
+      "target": "પડતા",
+      "prediction": "પડતાં",
+      "is_match": false
+    },
+    "guj_0381": {
+      "roman": "roktee",
+      "lang_code": "gu-IN",
+      "target": "રોકતી",
+      "prediction": "રોકતી",
+      "is_match": true
+    },
+    "guj_0391": {
+      "roman": "jadayi",
+      "lang_code": "gu-IN",
+      "target": "જાડાઈ",
+      "prediction": "જડાઈ",
+      "is_match": false
+    },
+    "guj_0401": {
+      "roman": "histreemanthee",
+      "lang_code": "gu-IN",
+      "target": "હિસ્ટ્રીમાંથી",
+      "prediction": "હિસ્ટ્રીમાંથી",
+      "is_match": true
+    },
+    "guj_0411": {
+      "roman": "kaanajeebhaaeenaa",
+      "lang_code": "gu-IN",
+      "target": "કાનજીભાઈના",
+      "prediction": "કાનજીભાઈના",
+      "is_match": true
+    },
+    "guj_0421": {
+      "roman": "netritvavali",
+      "lang_code": "gu-IN",
+      "target": "નેતૃત્વવાળી",
+      "prediction": "નેતૃત્વવાળી",
+      "is_match": true
+    },
+    "guj_0431": {
+      "roman": "notabandheeney",
+      "lang_code": "gu-IN",
+      "target": "નોટબંધીને",
+      "prediction": "નોટબંધીને",
+      "is_match": true
+    },
+    "guj_0441": {
+      "roman": "kendalamaarchano",
+      "lang_code": "gu-IN",
+      "target": "કેન્ડલમાર્ચનો",
+      "prediction": "કેન્ડલમાર્ચનો",
+      "is_match": true
+    },
+    "guj_0451": {
+      "roman": "pratishthaawala",
+      "lang_code": "gu-IN",
+      "target": "પ્રતિષ્ઠાવાળા",
+      "prediction": "પ્રતિષ્ઠાવાળા",
+      "is_match": true
+    },
+    "guj_0461": {
+      "roman": "inningmanthi",
+      "lang_code": "gu-IN",
+      "target": "ઇનિંગમાંથી",
+      "prediction": "ઇનિંગમાંથી",
+      "is_match": true
+    },
+    "guj_0471": {
+      "roman": "umeydavaarona",
+      "lang_code": "gu-IN",
+      "target": "ઉમેદવારોના",
+      "prediction": "ઉમેદવારોના",
+      "is_match": true
+    },
+    "guj_0481": {
+      "roman": "durghatanaawaalee",
+      "lang_code": "gu-IN",
+      "target": "દુર્ઘટનાવાળી",
+      "prediction": "દુર્ઘટનાવાળી",
+      "is_match": true
+    },
+    "guj_0491": {
+      "roman": "paramparaamaan",
+      "lang_code": "gu-IN",
+      "target": "પરંપરામાં",
+      "prediction": "પરંપરામાં",
+      "is_match": true
+    },
+    "guj_0501": {
+      "roman": "khub aabhaar tamaro",
+      "lang_code": "gu-IN",
+      "target": "ખૂબ આભાર તમારો",
+      "prediction": "ખુબ આભાર તમારો",
+      "is_match": false
+    },
+    "guj_0511": {
+      "roman": "mithaimam mahudo",
+      "lang_code": "gu-IN",
+      "target": "મીઠાઇમાં મહુડો",
+      "prediction": "મિઠાઈમાં મહુદો",
+      "is_match": false
+    },
+    "guj_0521": {
+      "roman": "sanchaalakonee tooteene",
+      "lang_code": "gu-IN",
+      "target": "સંચાલકોની તૂટીને",
+      "prediction": "સંચાલકોની ટૂટીને",
+      "is_match": false
+    },
+    "guj_0531": {
+      "roman": "cheykadeym loveland",
+      "lang_code": "gu-IN",
+      "target": "ચેકડેમ લવલ્યાંન્ડ",
+      "prediction": "ચેકડેમ લવલેન્ડ",
+      "is_match": false
+    },
+    "guj_0541": {
+      "roman": "winyee paamelu",
+      "lang_code": "gu-IN",
+      "target": "વિન્ચી પામેલું",
+      "prediction": "વિન્યી પામેલું",
+      "is_match": false
+    },
+    "guj_0551": {
+      "roman": "nasmaa phonene",
+      "lang_code": "gu-IN",
+      "target": "નસમાં ફોનને",
+      "prediction": "નસમાં ફોનને",
+      "is_match": true
+    },
+    "guj_0561": {
+      "roman": "uthay sanvedanasheelataanum",
+      "lang_code": "gu-IN",
+      "target": "ઉઠે સંવેદનશીલતાનું",
+      "prediction": "ઉઠાય સંવેદનાશીલતાનું",
+      "is_match": false
+    },
+    "guj_0571": {
+      "roman": "vijlee netritvavali",
+      "lang_code": "gu-IN",
+      "target": "વિજળી નેતૃત્વવાળી",
+      "prediction": "વિજૢઈ નેતૃત્વવાળી",
+      "is_match": false
+    },
+    "guj_0581": {
+      "roman": "holy muslimono",
+      "lang_code": "gu-IN",
+      "target": "હોલી મુસ્લિમોનો",
+      "prediction": "હોલી મુસ્લિમોનો",
+      "is_match": true
+    },
+    "guj_0591": {
+      "roman": "wideshamantralayanam klayvar",
+      "lang_code": "gu-IN",
+      "target": "વિદેશમંત્રાલયનાં ક્લેવર",
+      "prediction": "વિદેશમંત્રાલયનમ્ ક્લેવર",
+      "is_match": false
+    },
+    "guj_0601": {
+      "roman": "zyoti oonghee",
+      "lang_code": "gu-IN",
+      "target": "જ્યોતિ ઊંઘી",
+      "prediction": "ઝ્યોતિ ઊંઘી",
+      "is_match": false
+    },
+    "guj_0611": {
+      "roman": "taaraoni traansee",
+      "lang_code": "gu-IN",
+      "target": "તારાઓની ત્રાંસી",
+      "prediction": "તારાઓની ટ્રાન્સી",
+      "is_match": false
+    },
+    "guj_0621": {
+      "roman": "vatananaa mohaktaa",
+      "lang_code": "gu-IN",
+      "target": "વટાણાના મોહકતા",
+      "prediction": "વતનના મોહકતા",
+      "is_match": false
+    },
+    "mar_0006": {
+      "roman": "chhan",
+      "lang_code": "mr-IN",
+      "target": "छान",
+      "prediction": "छान",
+      "is_match": true
+    },
+    "mar_0016": {
+      "roman": "bharuch",
+      "lang_code": "mr-IN",
+      "target": "भरुच",
+      "prediction": "भरूच",
+      "is_match": false
+    },
+    "mar_0026": {
+      "roman": "frazier",
+      "lang_code": "mr-IN",
+      "target": "फ्राझीअर",
+      "prediction": "फ्रेझियर",
+      "is_match": false
+    },
+    "mar_0036": {
+      "roman": "englandne",
+      "lang_code": "mr-IN",
+      "target": "इंग्लंडने",
+      "prediction": "इंग्लँडने",
+      "is_match": false
+    },
+    "mar_0046": {
+      "roman": "ajaramadhye",
+      "lang_code": "mr-IN",
+      "target": "आजारामध्ये",
+      "prediction": "अजारामध्ये",
+      "is_match": false
+    },
+    "mar_0056": {
+      "roman": "dipmaal",
+      "lang_code": "mr-IN",
+      "target": "दिपमाळ",
+      "prediction": "दीपमाल",
+      "is_match": false
+    },
+    "mar_0066": {
+      "roman": "zuari",
+      "lang_code": "mr-IN",
+      "target": "झुआरी",
+      "prediction": "झुआरी",
+      "is_match": true
+    },
+    "mar_0076": {
+      "roman": "ji",
+      "lang_code": "mr-IN",
+      "target": "झी",
+      "prediction": "जी",
+      "is_match": false
+    },
+    "mar_0086": {
+      "roman": "miranda",
+      "lang_code": "mr-IN",
+      "target": "मिरांदा",
+      "prediction": "मिरंडा",
+      "is_match": false
+    },
+    "mar_0096": {
+      "roman": "bhaybheeta",
+      "lang_code": "mr-IN",
+      "target": "भयभीत",
+      "prediction": "भयभीता",
+      "is_match": false
+    },
+    "mar_0106": {
+      "roman": "pulaanaivajee",
+      "lang_code": "mr-IN",
+      "target": "पुलांऐवजी",
+      "prediction": "पुलानऐवजी",
+      "is_match": false
+    },
+    "mar_0116": {
+      "roman": "dholveera",
+      "lang_code": "mr-IN",
+      "target": "धोलवीरा",
+      "prediction": "ढोलवीरा",
+      "is_match": false
+    },
+    "mar_0126": {
+      "roman": "namdaraanchea",
+      "lang_code": "mr-IN",
+      "target": "नामदारांच्या",
+      "prediction": "नामदारांचे",
+      "is_match": false
+    },
+    "mar_0136": {
+      "roman": "baaeenee",
+      "lang_code": "mr-IN",
+      "target": "बाईंनी",
+      "prediction": "बाईनी",
+      "is_match": false
+    },
+    "mar_0146": {
+      "roman": "karwaadh",
+      "lang_code": "mr-IN",
+      "target": "करवाढ",
+      "prediction": "करवाढ",
+      "is_match": true
+    },
+    "mar_0156": {
+      "roman": "yansamdarbhateel",
+      "lang_code": "mr-IN",
+      "target": "यांसंदर्भातील",
+      "prediction": "यांसमदार्भातील",
+      "is_match": false
+    },
+    "mar_0166": {
+      "roman": "prasuteegruhaanmadhyehee",
+      "lang_code": "mr-IN",
+      "target": "प्रसुतीगृहांमध्येही",
+      "prediction": "प्रसुतीगृहांमध्येही",
+      "is_match": true
+    },
+    "mar_0176": {
+      "roman": "chenjmadhye",
+      "lang_code": "mr-IN",
+      "target": "चेंजमध्ये",
+      "prediction": "चेंजमध्ये",
+      "is_match": true
+    },
+    "mar_0186": {
+      "roman": "shivmandiraanmadhye",
+      "lang_code": "mr-IN",
+      "target": "शिवमंदिरांमध्ये",
+      "prediction": "शिवमंदिरांमध्ये",
+      "is_match": true
+    },
+    "mar_0196": {
+      "roman": "portugesejancha",
+      "lang_code": "mr-IN",
+      "target": "पोर्तुगीजांचा",
+      "prediction": "पोर्तुगेसेजांचा",
+      "is_match": false
+    },
+    "mar_0206": {
+      "roman": "kay",
+      "lang_code": "mr-IN",
+      "target": "काय",
+      "prediction": "काय",
+      "is_match": true
+    },
+    "mar_0216": {
+      "roman": "menon",
+      "lang_code": "mr-IN",
+      "target": "मेनन",
+      "prediction": "मेनॉन",
+      "is_match": false
+    },
+    "mar_0226": {
+      "roman": "balkachi",
+      "lang_code": "mr-IN",
+      "target": "बालकाची",
+      "prediction": "बालकाची",
+      "is_match": true
+    },
+    "mar_0236": {
+      "roman": "maaltaa",
+      "lang_code": "mr-IN",
+      "target": "माल्टा",
+      "prediction": "मालता",
+      "is_match": false
+    },
+    "mar_0246": {
+      "roman": "ultra",
+      "lang_code": "mr-IN",
+      "target": "अल्ट्रा",
+      "prediction": "अल्ट्रा",
+      "is_match": true
+    },
+    "mar_0256": {
+      "roman": "hajari",
+      "lang_code": "mr-IN",
+      "target": "हजारी",
+      "prediction": "हजारी",
+      "is_match": true
+    },
+    "mar_0266": {
+      "roman": "inaayat",
+      "lang_code": "mr-IN",
+      "target": "इनायत",
+      "prediction": "इनायत",
+      "is_match": true
+    },
+    "mar_0276": {
+      "roman": "bannari",
+      "lang_code": "mr-IN",
+      "target": "बनणारी",
+      "prediction": "बन्नारी",
+      "is_match": false
+    },
+    "mar_0286": {
+      "roman": "baramula",
+      "lang_code": "mr-IN",
+      "target": "बारामुला",
+      "prediction": "बारामुला",
+      "is_match": true
+    },
+    "mar_0296": {
+      "roman": "eeshanyela",
+      "lang_code": "mr-IN",
+      "target": "ईशान्येला",
+      "prediction": "ईशान्येला",
+      "is_match": true
+    },
+    "mar_0306": {
+      "roman": "poostala",
+      "lang_code": "mr-IN",
+      "target": "पोस्टल",
+      "prediction": "पोस्टल",
+      "is_match": true
+    },
+    "mar_0316": {
+      "roman": "machine",
+      "lang_code": "mr-IN",
+      "target": "मशिन",
+      "prediction": "मशीने",
+      "is_match": false
+    },
+    "mar_0326": {
+      "roman": "patine",
+      "lang_code": "mr-IN",
+      "target": "पतीने",
+      "prediction": "पाटीने",
+      "is_match": false
+    },
+    "mar_0336": {
+      "roman": "masharuum",
+      "lang_code": "mr-IN",
+      "target": "मशरूम",
+      "prediction": "मशरूम",
+      "is_match": true
+    },
+    "mar_0346": {
+      "roman": "vagnuk",
+      "lang_code": "mr-IN",
+      "target": "वागणूक",
+      "prediction": "वागणूक",
+      "is_match": true
+    },
+    "mar_0356": {
+      "roman": "talde",
+      "lang_code": "mr-IN",
+      "target": "ताल्डे",
+      "prediction": "तालदे",
+      "is_match": false
+    },
+    "mar_0366": {
+      "roman": "sart",
+      "lang_code": "mr-IN",
+      "target": "शर्ट",
+      "prediction": "सार्ट",
+      "is_match": false
+    },
+    "mar_0376": {
+      "roman": "vaatateel",
+      "lang_code": "mr-IN",
+      "target": "वाटतील",
+      "prediction": "वाटातील",
+      "is_match": false
+    },
+    "mar_0386": {
+      "roman": "balane",
+      "lang_code": "mr-IN",
+      "target": "बलाने",
+      "prediction": "बाळणे",
+      "is_match": false
+    },
+    "mar_0396": {
+      "roman": "meel",
+      "lang_code": "mr-IN",
+      "target": "मेल",
+      "prediction": "मील",
+      "is_match": false
+    },
+    "mar_0406": {
+      "roman": "teancheakadundekhil",
+      "lang_code": "mr-IN",
+      "target": "त्यांच्याकडूनदेखील",
+      "prediction": "टीअँचेकडूंदेखील",
+      "is_match": false
+    },
+    "mar_0416": {
+      "roman": "prashnabaddalcha",
+      "lang_code": "mr-IN",
+      "target": "प्रश्नाबद्दलचा",
+      "prediction": "प्रश्नाबद्दलचा",
+      "is_match": true
+    },
+    "mar_0426": {
+      "roman": "mayboleekrankdey",
+      "lang_code": "mr-IN",
+      "target": "मायबोलीकरांकडे",
+      "prediction": "मायबोलीकरांकडे",
+      "is_match": true
+    },
+    "mar_0436": {
+      "roman": "udhampur",
+      "lang_code": "mr-IN",
+      "target": "उधमपूर",
+      "prediction": "उधमपूर",
+      "is_match": true
+    },
+    "mar_0446": {
+      "roman": "mobaaeelvaroon",
+      "lang_code": "mr-IN",
+      "target": "मोबाईलवरून",
+      "prediction": "मोबाईलवरून",
+      "is_match": true
+    },
+    "mar_0456": {
+      "roman": "bhattacharya",
+      "lang_code": "mr-IN",
+      "target": "भट्टाचार्य",
+      "prediction": "भट्टाचार्य",
+      "is_match": true
+    },
+    "mar_0466": {
+      "roman": "baalaakotavar",
+      "lang_code": "mr-IN",
+      "target": "बालाकोटवर",
+      "prediction": "बालाकोटावर",
+      "is_match": false
+    },
+    "mar_0476": {
+      "roman": "paeraegoniyaachea",
+      "lang_code": "mr-IN",
+      "target": "पॅरॅगोनियाच्या",
+      "prediction": "पॅरेगोनियाचे",
+      "is_match": false
+    },
+    "mar_0486": {
+      "roman": "priyadarshini",
+      "lang_code": "mr-IN",
+      "target": "प्रियदर्शनी",
+      "prediction": "प्रियदर्शिनी",
+      "is_match": false
+    },
+    "mar_0496": {
+      "roman": "samnvayatahi",
+      "lang_code": "mr-IN",
+      "target": "समन्वयातही",
+      "prediction": "समन्वयातही",
+      "is_match": true
+    },
+    "mar_0506": {
+      "roman": "khup khup dhanyavad",
+      "lang_code": "mr-IN",
+      "target": "खूप खूप धन्यवाद",
+      "prediction": "खूप खूप धन्यवाद",
+      "is_match": true
+    },
+    "mar_0516": {
+      "roman": "rikta prasaarmadhyamacha",
+      "lang_code": "mr-IN",
+      "target": "रिक्त प्रसारमाध्यमाचा",
+      "prediction": "रिक्ता प्रसारमाध्यमाचा",
+      "is_match": false
+    },
+    "mar_0526": {
+      "roman": "mandalaanmadhye sudoor",
+      "lang_code": "mr-IN",
+      "target": "मंडळांमध्ये सुदूर",
+      "prediction": "मंडळांमध्ये सुदूर",
+      "is_match": true
+    },
+    "mar_0536": {
+      "roman": "meqsiqan vaahanaachyaa",
+      "lang_code": "mr-IN",
+      "target": "मेक्सिकन वाहनाच्या",
+      "prediction": "मेक्सिकन वाहनाच्या",
+      "is_match": true
+    },
+    "mar_0546": {
+      "roman": "kharchala nirnayache",
+      "lang_code": "mr-IN",
+      "target": "खर्चाला निर्णयाचे",
+      "prediction": "खर्चाला निर्णयाचे",
+      "is_match": true
+    },
+    "mar_0556": {
+      "roman": "vartamanpatrateel teeyreesa",
+      "lang_code": "mr-IN",
+      "target": "वर्तमानपत्रातील टेरेसा",
+      "prediction": "वर्तमानपत्रातील टेरेस",
+      "is_match": false
+    },
+    "mar_0566": {
+      "roman": "naamdaranchea badar",
+      "lang_code": "mr-IN",
+      "target": "नामदारांच्या बेडर",
+      "prediction": "नामदारांचे बदर",
+      "is_match": false
+    },
+    "mar_0576": {
+      "roman": "rawi naheese",
+      "lang_code": "mr-IN",
+      "target": "रवी नाहीसे",
+      "prediction": "रवी नही से",
+      "is_match": false
+    },
+    "mar_0586": {
+      "roman": "infobeans khammam",
+      "lang_code": "mr-IN",
+      "target": "इन्फोबिन्स खामम",
+      "prediction": "इन्फोबियन्स खम्मम",
+      "is_match": false
+    },
+    "mar_0596": {
+      "roman": "cantu reencoat",
+      "lang_code": "mr-IN",
+      "target": "कॅन्टू रेनकोट",
+      "prediction": "कॅन्टू रेनकोट",
+      "is_match": true
+    },
+    "mar_0606": {
+      "roman": "paapi kaapasaache",
+      "lang_code": "mr-IN",
+      "target": "पापी कापसाचे",
+      "prediction": "पापी कापसाचे",
+      "is_match": true
+    },
+    "mar_0616": {
+      "roman": "hari ayenee",
+      "lang_code": "mr-IN",
+      "target": "हरि आयेनी",
+      "prediction": "ʣहरी आयेणी",
+      "is_match": false
+    }
+  }
+}

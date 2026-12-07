@@ -1,0 +1,33 @@
+"=== PART 1: PULLI-EVAL-5K MACRO BENCHMARK (5,000 SAMPLES) ==="
+Language,Samples,IndicXlit_A0_Baseline,Pulli_A2_MT_Tanglish,Pulli_A3_MT_Flagship,Microsoft_Azure,Sarvam_Cloud_API,Pulli_vs_Azure_Advantage,Pulli_vs_Sarvam_Advantage
+Tamil,625,53.8% (336),57.6% (360),59.7% (373),59.5% (372/625),34.2% (212/620),-1.9 pp,+23.4 pp
+Malayalam,625,54.4% (340),59.2% (370),62.6% (391),60.0% (375/625),35.5% (220/620),-0.8 pp,+23.7 pp
+Telugu,625,64.3% (402),66.7% (417),66.7% (417),67.4% (421/625),54.3% (19/35),-0.6 pp,+12.4 pp
+Kannada,625,58.9% (368),64.3% (402),65.3% (408),66.1% (413/625),56.7% (17/30),-1.8 pp,+7.7 pp
+Hindi,625,47.8% (299),51.5% (322),52.3% (327),53.8% (336/625),49.2% (29/59),-2.2 pp,+2.4 pp
+Bengali,625,48.6% (304),53.3% (333),48.8% (305),52.0% (325/625),44.7% (17/38),+1.3 pp,+8.5 pp
+Gujarati,625,49.1% (307),53.1% (332),48.8% (305),50.4% (315/625),39.1% (9/23),+2.7 pp,+14.0 pp
+Marathi,625,54.1% (338),56.5% (353),54.9% (343),57.8% (361/625),60.7% (17/28),-1.3 pp,-4.2 pp
+"OVERALL (5,000)",5000,53.9% (2694),57.8% (2889),57.4% (2869),58.4% (2918/5000),37.2% (540/1453),-0.6 pp,+20.6 pp
+
+
+=== PART 2: IN-THE-WILD GOLDEN DIAGNOSTIC SUITE (216 SAMPLES) ===
+Language_Family,Language,Samples,IndicXlit_A0_Baseline,ValiMeli_A1_MT,Pulli_A2_MT,Pulli_A3_MT_Flagship,Sarvam_Cloud_API,Microsoft_Azure,Pulli_vs_Sarvam_Advantage
+Dravidian,Tamil,50,66.0% (33),66.0% (33),70.0% (35),70.0% (35),70.0% (35),70.0% (35),+0.0 pp
+Dravidian,Malayalam,40,82.5% (33),82.5% (33),85.0% (34),85.0% (34),50.0% (20),87.5% (35),+35.0 pp
+Dravidian,Kannada,15,73.3% (11),73.3% (11),80.0% (12),80.0% (12),80.0% (12),100.0% (15),+0.0 pp
+Dravidian,Telugu,20,85.0% (17),80.0% (16),85.0% (17),85.0% (17),75.0% (15),95.0% (19),+10.0 pp
+Indo-Aryan,Gujarati,16,68.8% (11),75.0% (12),75.0% (12),75.0% (12),50.0% (08),87.5% (14),+25.0 pp
+Indo-Aryan,Bengali,20,80.0% (16),65.0% (13),80.0% (16),80.0% (16),85.0% (17),85.0% (17),-5.0 pp
+Indo-Aryan,Hindi,40,37.5% (15),35.0% (14),45.0% (18),45.0% (18),60.0% (24),67.5% (27),-15.0 pp
+Indo-Aryan,Marathi,15,66.7% (10),73.3% (11),73.3% (11),73.3% (11),86.7% (13),86.7% (13),-13.3 pp
+OVERALL,All 8 Languages,216,67.6% (146),66.2% (143),71.8% (155),71.8% (155),66.7% (144),81.0% (175),+5.1 pp OVERALL
+
+
+"=== PART 3: STRATIFIED BREAKDOWN BY LINGUISTIC CHALLENGE (5,000 SAMPLES) ==="
+Stratum_Category,Total_Samples,IndicXlit_A0_Baseline,ValiMeli_A1_MT,Pulli_A2_MT_Tanglish,Pulli_A3_MT_Flagship,Pulli_A5_PanIndic,Net_Gain_vs_Baseline
+Core_Conversational_Vocab,1600,58.2% (931),56.3% (901),60.8% (973),60.8% (972),54.6% (874),+2.6 pp
+Phonological_Stress_Tests,1600,53.8% (861),54.2% (868),58.8% (940),57.6% (921),52.6% (842),+5.0 pp
+Contextual_Phrases_Disambiguation,1000,34.2% (342),33.8% (338),39.5% (395),39.3% (393),31.7% (317),+5.3 pp
+Named_Entities_Endonyms,800,70.0% (560),68.8% (550),72.6% (581),72.9% (583),66.5% (532),+2.6 pp
+OVERALL,5000,53.9% (2694),53.1% (2657),57.8% (2889),57.4% (2869),51.3% (2565),+3.9 pp

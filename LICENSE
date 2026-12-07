@@ -1,0 +1,66 @@
+# PROJECT PULLI — SOURCE-AVAILABLE & NON-COMMERCIAL RESEARCH LICENCE
+
+Copyright (c) 2026 BalaSundaraRaman (Sundar) Lakshmanan (oligoglot)
+Contact: QuasiLinguist@gmail.com | https://github.com/oligoglot/pulli
+
+This repository is made available for academic and non-commercial research use under
+the following split licensing terms, reserving commercial licensing rights to the
+sole copyright holder:
+
+================================================================================
+PART I: SOURCE CODE & EVALUATION SCRIPTS (POLYFORM NONCOMMERCIAL LICENSE 1.0.0)
+================================================================================
+
+All original software, neural architecture code, phonological regularisation loss
+implementations (`L_pulli`, `L_inv`), Tier-1 lexicon trie engines, training scripts,
+and evaluation harnesses in this repository are licensed under the **PolyForm
+Noncommercial License 1.0.0** (https://polyformproject.org/licenses/noncommercial/1.0.0/).
+
+1. **Acceptance:** In order to get any license under these terms, you must agree to
+   them as both strict obligations and conditions to all your licenses.
+2. **Copyright License:** The licensor grants you a copyright license for the
+   software to do everything you might do with the software that would otherwise
+   infringe the licensor's copyright in it for any **Permitted Purpose** (any
+   personal, academic, scientific, educational, non-profit, or non-commercial
+   research purpose).
+3. **Noncommercial Restriction:** You may not use the software for any commercial
+   purpose, commercial advantage, or monetary compensation without a separate
+   commercial licence from the copyright holder.
+4. **Notices:** You must ensure that anyone who gets a copy of any part of the
+   software from you also gets a copy of these terms and the copyright notice above.
+
+================================================================================
+PART II: BENCHMARKS & DIAGNOSTIC ANNOTATIONS (CC BY-NC 4.0 & UPSTREAM TERMS)
+================================================================================
+
+1. **Original Diagnostic & Benchmark Annotations (`CC BY-NC 4.0`):**
+   Original native-speaker annotations, curated stress probes, and benchmark
+   metadata in the 216-item Golden Diagnostic Suite and `Pulli-Eval-5K` are
+   released for research use under the **Creative Commons Attribution-NonCommercial
+   4.0 International Licence (CC BY-NC 4.0)**
+   (https://creativecommons.org/licenses/by-nc/4.0/).
+
+2. **Upstream Corpora & Third-Party API Terms:**
+   - Portions derived from **Aksharantar** (CC BY 4.0) retain their upstream
+     attribution requirements.
+   - Portions derived from **Dakshina** or **Lingua Libre** (CC BY-SA 4.0) remain
+     governed by their upstream **Creative Commons Attribution-ShareAlike 4.0
+     International (CC BY-SA 4.0)** licence.
+   - Third-party commercial API outputs cached for reproducibility auditing
+     remain subject to their respective providers' Terms of Service.
+
+================================================================================
+PART III: MODEL WEIGHTS & DISCRETIONARY COMMERCIAL LICENSING
+================================================================================
+
+Model weights are governed separately and reserved for non-commercial research
+evaluation unless otherwise specified.
+
+As the sole copyright holder, **BalaSundaraRaman (Sundar) Lakshmanan** reserves the
+right to grant separate commercial licences for integrating Project Pulli's source
+code, phonotactic training pipelines, or trained model weights into commercial
+products, enterprise APIs, or for-profit services at his sole discretion.
+
+For commercial licensing enquiries or permissions, please contact:
+  BalaSundaraRaman (Sundar) Lakshmanan <QuasiLinguist@gmail.com>
+  ORCID: https://orcid.org/0000-0001-5818-4330

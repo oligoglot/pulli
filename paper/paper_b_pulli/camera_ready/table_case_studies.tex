@@ -1,0 +1,27 @@
+\begin{table}[!htbp]
+\caption{Qualitative Mechanical Error Case Studies on Conversational Stress Probes. Wild user-typed inputs are quoted literally in \texttt{typewriter}; model predictions are given in standard ISO 15919 scientific transliteration with literal phonetic glosses.}
+\label{tab:case_studies}
+\centering
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lllp{4.2cm}p{4.2cm}}
+\toprule
+\textbf{Language} & \textbf{Wild Roman Input} & \textbf{Challenge Phenomenon} & \textbf{Commercial Production API} & \textbf{\textsc{Project Pulli}} \\
+\midrule
+Malayalam & \texttt{kambani} & Post-Nasal Voicing \& Conjunct & \textit{k\={a}\.{m}bani} \newline \textit{(Lengthened \={a}, voiced \textit{ba}, anusv\={a}ra for the \textit{mp} conjunct)} & \textbf{\textit{kampani}} [kambani] \newline \textit{(written \textit{mp}, pronounced [mb])} \\
+\midrule
+Malayalam & \texttt{manichitrathazhu} & Retroflex Liquid \& Cluster & \textit{ma\d{n}iccayuttal} \newline \textit{(Severe token collapse on \textit{tra} and \textit{\underline{l}u})} & \textbf{\textit{ma\d{n}icittratt\={a}\underline{l}}} \newline \textit{(Preserves conjunct \textit{ttra} and retroflex coda \textit{\underline{l}})} \\
+\midrule
+Kannada & \texttt{kantara cinema} & Double Long Vowel Retention & \textit{k\={a}tara sinim\={a}} \newline \textit{(Nasal anusv\={a}ra erased: \textit{k\={a}nt\={a}ra} $\to$ \textit{k\={a}tara})} & \textbf{\textit{k\={a}nt\={a}ra sinim\={a}}} \newline \textit{(Preserves long \={a} and homorganic nasal \textit{nta})} \\
+\midrule
+Tamil & \texttt{theedhum nandrum} & Positional Voicing of \textit{vallinam} Stops & \textit{t\={e}tum nantarum pi\b{r}a\b{r}a} \newline \textit{(Corrupted vowels and stops; hallucinates alveolar \textit{\b{r}\b{r}})} & \textbf{\textit{t\={i}tum na\b{n}\b{r}um}} (\textit{theedhum nandrum}) \newline \textit{(Faithful post-nasal \textit{vallinam} voicing and initial voicelessness in classical register)} \\
+\midrule
+Tamil & \texttt{verithanamana} & Fortis Gemination (\textit{pu\d{l}\d{l}i}) & \textit{ve\b{r}ita\b{n}am\={a}\b{n}a} \newline \textit{(De-geminated: missing \textit{pu\d{l}\d{l}i} over plosive \textit{t})} & \textbf{\textit{ve\b{r}itta\b{n}am\={a}\b{n}a}} \newline \textit{(Enforces fortis gemination via \textit{pu\d{l}\d{l}i} loss $\mathcal{L}_{\text{pu\d{l}\d{l}i}}$)} \\
+\midrule
+Gujarati & \texttt{kemcho tame maja} & Conversational Greeting & \textit{k\={e}\~{n}c\={o} tam\={e} maj\={a}m\={a}\d{m}} \newline \textit{(Corrupted nasalisation)} & \textbf{\textit{k\={e}m ch\={o} tam\={e} maj\={a} m\={a}}} \newline \textit{(Clean colloquial greeting tokens)} \\
+\midrule
+Hindi & \texttt{zindagi safar} & Perso-Arabic Nuqta & \textit{zindag\={i} saphar} \newline \textit{(Erroneous double nuqta / aspiration)} & \textbf{\textit{zindag\={i} safar}} \newline \textit{(Standard Perso-Arabic fricative nuqta)} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

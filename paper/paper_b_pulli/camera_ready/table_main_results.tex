@@ -1,0 +1,24 @@
+\begin{table}[t]
+\caption{Top-1 Transliteration Accuracy (\%) across 8 Indic languages on \textsc{Pulli-Eval-5K} ($N=5,000$) with 95\% Wilson CIs. Gain ($\Delta$) is \textsc{Pulli-A2} minus replicated \textsc{IndicXlit-A0} in pp; \textsc{Pulli-A3} results shown for architectural comparison. Overall $b=430, c=235$ (exact McNemar $p = 3.5 \times 10^{-14}$). $^*$Statistically significant under family-wise Bonferroni correction ($\alpha = 0.00625$); $^\dagger$nominal ($\alpha = 0.05$). Complete $2\times 2$ contingency cells are in Appendix~\ref{app:contingency}.}
+\label{tab:main_results}
+\centering
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Language} & \textbf{Samples} & \textbf{IndicXlit-A0 (95\% CI)} & \textbf{\textsc{Pulli}-A1} & \textbf{\textsc{Pulli}-A2 (95\% CI)} & \textbf{\textsc{Pulli}-A3} & \textbf{Gain ($\Delta$ pp)} \\
+\midrule
+Tamil (\texttt{ta-IN})     & 625 & 53.8\% [49.8, 57.6] & 53.3\% & 57.6\% [53.7, 61.4] & \textbf{59.7\%} & \textbf{+3.8}$^\dagger$ \\
+Malayalam (\texttt{ml-IN}) & 625 & 54.4\% [50.5, 58.3] & 53.8\% & 59.2\% [55.3, 63.0] & \textbf{62.6\%} & \textbf{+4.8}$^*$ \\
+Telugu (\texttt{te-IN})    & 625 & 64.3\% [60.5, 68.0] & 63.5\% & \textbf{66.7\% [62.9, 70.3]} & \textbf{66.7\%} & +2.4 \\
+Kannada (\texttt{kn-IN})   & 625 & 58.9\% [55.0, 62.7] & 61.8\% & 64.3\% [60.5, 68.0] & \textbf{65.3\%} & \textbf{+5.4}$^*$ \\
+Hindi (\texttt{hi-IN})     & 625 & 47.8\% [43.9, 51.8] & 46.2\% & 51.5\% [47.6, 55.4] & \textbf{52.3\%} & \textbf{+3.7}$^\dagger$ \\
+Marathi (\texttt{mr-IN})   & 625 & 54.1\% [50.2, 58.0] & 50.6\% & \textbf{56.5\% [52.6, 60.3]} & 54.9\% & +2.4 \\
+Bengali (\texttt{bn-IN})   & 625 & 48.6\% [44.7, 52.6] & 47.0\% & \textbf{53.3\% [49.4, 57.2]} & 48.8\% & \textbf{+4.7}$^*$ \\
+Gujarati (\texttt{gu-IN})  & 625 & 49.1\% [45.2, 53.0] & 49.0\% & \textbf{53.1\% [49.2, 57.0]} & 48.8\% & \textbf{+4.0}$^\dagger$ \\
+\midrule
+\textbf{OVERALL (5,000)}   & 5,000 & 53.9\% [52.5, 55.3] & 53.1\% & \textbf{57.8\% [56.4, 59.2]} & 57.4\% & \textbf{+3.9}$^*$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

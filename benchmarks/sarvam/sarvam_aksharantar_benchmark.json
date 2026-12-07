@@ -1,0 +1,24 @@
+{
+ "tamil": {
+  "valimeli": {
+   "exact_match": 70.0,
+   "cer": 4.852686308492201
+  },
+  "sarvam": {
+   "exact_match": 40.0,
+   "cer": 17.33102253032929
+  },
+  "avg_latency_ms": 353.1077241897583
+ },
+ "malayalam": {
+  "valimeli": {
+   "exact_match": 70.0,
+   "cer": 5.573248407643312
+  },
+  "sarvam": {
+   "exact_match": 24.0,
+   "cer": 49.52229299363057
+  },
+  "avg_latency_ms": 313.88343081754795
+ }
+}

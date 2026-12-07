@@ -1,0 +1,3842 @@
+[
+  {
+    "id": "WUG-TA-LEGAL-0001",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulkkam",
+    "target_indic": "துளக்கம்",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0002",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulkkal",
+    "target_indic": "துளக்கல்",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0003",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulkkai",
+    "target_indic": "துளக்கை",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0004",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulccam",
+    "target_indic": "துளச்சம்",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0005",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulccal",
+    "target_indic": "துளச்சல்",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0006",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulccai",
+    "target_indic": "துளச்சை",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0007",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulttam",
+    "target_indic": "துளட்டம்",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0008",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulttal",
+    "target_indic": "துளட்டல்",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0009",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulttai",
+    "target_indic": "துளட்டை",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0010",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulttham",
+    "target_indic": "துளத்தம்",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0011",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thultthal",
+    "target_indic": "துளத்தல்",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0012",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thultthai",
+    "target_indic": "துளத்தை",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0013",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulppam",
+    "target_indic": "துளப்பம்",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0014",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulppal",
+    "target_indic": "துளப்பல்",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0015",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulppai",
+    "target_indic": "துளப்பை",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0016",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulrram",
+    "target_indic": "துளற்றம்",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0017",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulrral",
+    "target_indic": "துளற்றல்",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0018",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulrrai",
+    "target_indic": "துளற்றை",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0019",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulngkam",
+    "target_indic": "துளங்கம்",
+    "phonological_feature": "Velar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0020",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulngkal",
+    "target_indic": "துளங்கல்",
+    "phonological_feature": "Velar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0021",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulnjcam",
+    "target_indic": "துளஞ்சம்",
+    "phonological_feature": "Palatal Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0022",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulnjcal",
+    "target_indic": "துளஞ்சல்",
+    "phonological_feature": "Palatal Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0023",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulnttam",
+    "target_indic": "துளண்டம்",
+    "phonological_feature": "Retroflex Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0024",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulnttal",
+    "target_indic": "துளண்டல்",
+    "phonological_feature": "Retroflex Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0025",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulntham",
+    "target_indic": "துளந்தம்",
+    "phonological_feature": "Dental Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0026",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulnthal",
+    "target_indic": "துளந்தல்",
+    "phonological_feature": "Dental Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0027",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulmpam",
+    "target_indic": "துளம்பம்",
+    "phonological_feature": "Labial Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0028",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulmpal",
+    "target_indic": "துளம்பல்",
+    "phonological_feature": "Labial Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0029",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulnram",
+    "target_indic": "துளன்றம்",
+    "phonological_feature": "Alveolar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0030",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thulnral",
+    "target_indic": "துளன்றல்",
+    "phonological_feature": "Alveolar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0031",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "nerukkam",
+    "target_indic": "நெறுக்கம்",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0032",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "nerukkal",
+    "target_indic": "நெறுக்கல்",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0033",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "nerukkai",
+    "target_indic": "நெறுக்கை",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0034",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "neruccam",
+    "target_indic": "நெறுச்சம்",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0035",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "neruccal",
+    "target_indic": "நெறுச்சல்",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0036",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "neruccai",
+    "target_indic": "நெறுச்சை",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0037",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "neruttam",
+    "target_indic": "நெறுட்டம்",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0038",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "neruttal",
+    "target_indic": "நெறுட்டல்",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0039",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "neruttai",
+    "target_indic": "நெறுட்டை",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0040",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "neruttham",
+    "target_indic": "நெறுத்தம்",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0041",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "nerutthal",
+    "target_indic": "நெறுத்தல்",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0042",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "nerutthai",
+    "target_indic": "நெறுத்தை",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0043",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "neruppam",
+    "target_indic": "நெறுப்பம்",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0044",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "neruppal",
+    "target_indic": "நெறுப்பல்",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0045",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "neruppai",
+    "target_indic": "நெறுப்பை",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0046",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "nerurram",
+    "target_indic": "நெறுற்றம்",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0047",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "nerurral",
+    "target_indic": "நெறுற்றல்",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0048",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "nerurrai",
+    "target_indic": "நெறுற்றை",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0049",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "nerungkam",
+    "target_indic": "நெறுங்கம்",
+    "phonological_feature": "Velar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0050",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "nerungkal",
+    "target_indic": "நெறுங்கல்",
+    "phonological_feature": "Velar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0051",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "nerunjcam",
+    "target_indic": "நெறுஞ்சம்",
+    "phonological_feature": "Palatal Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0052",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "nerunjcal",
+    "target_indic": "நெறுஞ்சல்",
+    "phonological_feature": "Palatal Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0053",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "nerunttam",
+    "target_indic": "நெறுண்டம்",
+    "phonological_feature": "Retroflex Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0054",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "nerunttal",
+    "target_indic": "நெறுண்டல்",
+    "phonological_feature": "Retroflex Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0055",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "neruntham",
+    "target_indic": "நெறுந்தம்",
+    "phonological_feature": "Dental Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0056",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "nerunthal",
+    "target_indic": "நெறுந்தல்",
+    "phonological_feature": "Dental Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0057",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "nerumpam",
+    "target_indic": "நெறும்பம்",
+    "phonological_feature": "Labial Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0058",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "nerumpal",
+    "target_indic": "நெறும்பல்",
+    "phonological_feature": "Labial Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0059",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "nerunram",
+    "target_indic": "நெறுன்றம்",
+    "phonological_feature": "Alveolar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0060",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "nerunral",
+    "target_indic": "நெறுன்றல்",
+    "phonological_feature": "Alveolar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0061",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavikkam",
+    "target_indic": "கவிக்கம்",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0062",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavikkal",
+    "target_indic": "கவிக்கல்",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0063",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavikkai",
+    "target_indic": "கவிக்கை",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0064",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kaviccam",
+    "target_indic": "கவிச்சம்",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0065",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kaviccal",
+    "target_indic": "கவிச்சல்",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0066",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kaviccai",
+    "target_indic": "கவிச்சை",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0067",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavittam",
+    "target_indic": "கவிட்டம்",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0068",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavittal",
+    "target_indic": "கவிட்டல்",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0069",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavittai",
+    "target_indic": "கவிட்டை",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0070",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavittham",
+    "target_indic": "கவித்தம்",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0071",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavitthal",
+    "target_indic": "கவித்தல்",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0072",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavitthai",
+    "target_indic": "கவித்தை",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0073",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavippam",
+    "target_indic": "கவிப்பம்",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0074",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavippal",
+    "target_indic": "கவிப்பல்",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0075",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavippai",
+    "target_indic": "கவிப்பை",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0076",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavirram",
+    "target_indic": "கவிற்றம்",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0077",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavirral",
+    "target_indic": "கவிற்றல்",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0078",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavirrai",
+    "target_indic": "கவிற்றை",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0079",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavingkam",
+    "target_indic": "கவிங்கம்",
+    "phonological_feature": "Velar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0080",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavingkal",
+    "target_indic": "கவிங்கல்",
+    "phonological_feature": "Velar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0081",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavinjcam",
+    "target_indic": "கவிஞ்சம்",
+    "phonological_feature": "Palatal Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0082",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavinjcal",
+    "target_indic": "கவிஞ்சல்",
+    "phonological_feature": "Palatal Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0083",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavinttam",
+    "target_indic": "கவிண்டம்",
+    "phonological_feature": "Retroflex Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0084",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavinttal",
+    "target_indic": "கவிண்டல்",
+    "phonological_feature": "Retroflex Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0085",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavintham",
+    "target_indic": "கவிந்தம்",
+    "phonological_feature": "Dental Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0086",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavinthal",
+    "target_indic": "கவிந்தல்",
+    "phonological_feature": "Dental Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0087",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavimpam",
+    "target_indic": "கவிம்பம்",
+    "phonological_feature": "Labial Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0088",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavimpal",
+    "target_indic": "கவிம்பல்",
+    "phonological_feature": "Labial Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0089",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavinram",
+    "target_indic": "கவின்றம்",
+    "phonological_feature": "Alveolar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0090",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kavinral",
+    "target_indic": "கவின்றல்",
+    "phonological_feature": "Alveolar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0091",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "murikkam",
+    "target_indic": "முறிக்கம்",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0092",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "murikkal",
+    "target_indic": "முறிக்கல்",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0093",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "murikkai",
+    "target_indic": "முறிக்கை",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0094",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "muriccam",
+    "target_indic": "முறிச்சம்",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0095",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "muriccal",
+    "target_indic": "முறிச்சல்",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0096",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "muriccai",
+    "target_indic": "முறிச்சை",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0097",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "murittam",
+    "target_indic": "முறிட்டம்",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0098",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "murittal",
+    "target_indic": "முறிட்டல்",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0099",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "murittai",
+    "target_indic": "முறிட்டை",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0100",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "murittham",
+    "target_indic": "முறித்தம்",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0101",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "muritthal",
+    "target_indic": "முறித்தல்",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0102",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "muritthai",
+    "target_indic": "முறித்தை",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0103",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "murippam",
+    "target_indic": "முறிப்பம்",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0104",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "murippal",
+    "target_indic": "முறிப்பல்",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0105",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "murippai",
+    "target_indic": "முறிப்பை",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0106",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "murirram",
+    "target_indic": "முறிற்றம்",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0107",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "murirral",
+    "target_indic": "முறிற்றல்",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0108",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "murirrai",
+    "target_indic": "முறிற்றை",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0109",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "muringkam",
+    "target_indic": "முறிங்கம்",
+    "phonological_feature": "Velar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0110",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "muringkal",
+    "target_indic": "முறிங்கல்",
+    "phonological_feature": "Velar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0111",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "murinjcam",
+    "target_indic": "முறிஞ்சம்",
+    "phonological_feature": "Palatal Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0112",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "murinjcal",
+    "target_indic": "முறிஞ்சல்",
+    "phonological_feature": "Palatal Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0113",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "murinttam",
+    "target_indic": "முறிண்டம்",
+    "phonological_feature": "Retroflex Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0114",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "murinttal",
+    "target_indic": "முறிண்டல்",
+    "phonological_feature": "Retroflex Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0115",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "murintham",
+    "target_indic": "முறிந்தம்",
+    "phonological_feature": "Dental Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0116",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "murinthal",
+    "target_indic": "முறிந்தல்",
+    "phonological_feature": "Dental Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0117",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "murimpam",
+    "target_indic": "முறிம்பம்",
+    "phonological_feature": "Labial Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0118",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "murimpal",
+    "target_indic": "முறிம்பல்",
+    "phonological_feature": "Labial Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0119",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "murinram",
+    "target_indic": "முறின்றம்",
+    "phonological_feature": "Alveolar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0120",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "murinral",
+    "target_indic": "முறின்றல்",
+    "phonological_feature": "Alveolar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0121",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalikkam",
+    "target_indic": "களிக்கம்",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0122",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalikkal",
+    "target_indic": "களிக்கல்",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0123",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalikkai",
+    "target_indic": "களிக்கை",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0124",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kaliccam",
+    "target_indic": "களிச்சம்",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0125",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kaliccal",
+    "target_indic": "களிச்சல்",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0126",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kaliccai",
+    "target_indic": "களிச்சை",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0127",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalittam",
+    "target_indic": "களிட்டம்",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0128",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalittal",
+    "target_indic": "களிட்டல்",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0129",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalittai",
+    "target_indic": "களிட்டை",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0130",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalittham",
+    "target_indic": "களித்தம்",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0131",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalitthal",
+    "target_indic": "களித்தல்",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0132",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalitthai",
+    "target_indic": "களித்தை",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0133",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalippam",
+    "target_indic": "களிப்பம்",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0134",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalippal",
+    "target_indic": "களிப்பல்",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0135",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalippai",
+    "target_indic": "களிப்பை",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0136",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalirram",
+    "target_indic": "களிற்றம்",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0137",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalirral",
+    "target_indic": "களிற்றல்",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0138",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalirrai",
+    "target_indic": "களிற்றை",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0139",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalingkam",
+    "target_indic": "களிங்கம்",
+    "phonological_feature": "Velar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0140",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalingkal",
+    "target_indic": "களிங்கல்",
+    "phonological_feature": "Velar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0141",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalinjcam",
+    "target_indic": "களிஞ்சம்",
+    "phonological_feature": "Palatal Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0142",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalinjcal",
+    "target_indic": "களிஞ்சல்",
+    "phonological_feature": "Palatal Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0143",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalinttam",
+    "target_indic": "களிண்டம்",
+    "phonological_feature": "Retroflex Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0144",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalinttal",
+    "target_indic": "களிண்டல்",
+    "phonological_feature": "Retroflex Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0145",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalintham",
+    "target_indic": "களிந்தம்",
+    "phonological_feature": "Dental Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0146",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalinthal",
+    "target_indic": "களிந்தல்",
+    "phonological_feature": "Dental Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0147",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalimpam",
+    "target_indic": "களிம்பம்",
+    "phonological_feature": "Labial Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0148",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalimpal",
+    "target_indic": "களிம்பல்",
+    "phonological_feature": "Labial Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0149",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalinram",
+    "target_indic": "களின்றம்",
+    "phonological_feature": "Alveolar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0150",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kalinral",
+    "target_indic": "களின்றல்",
+    "phonological_feature": "Alveolar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0151",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velakkam",
+    "target_indic": "வெளக்கம்",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0152",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velakkal",
+    "target_indic": "வெளக்கல்",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0153",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velakkai",
+    "target_indic": "வெளக்கை",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0154",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velaccam",
+    "target_indic": "வெளச்சம்",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0155",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velaccal",
+    "target_indic": "வெளச்சல்",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0156",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velaccai",
+    "target_indic": "வெளச்சை",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0157",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velattam",
+    "target_indic": "வெளட்டம்",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0158",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velattal",
+    "target_indic": "வெளட்டல்",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0159",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velattai",
+    "target_indic": "வெளட்டை",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0160",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velattham",
+    "target_indic": "வெளத்தம்",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0161",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velatthal",
+    "target_indic": "வெளத்தல்",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0162",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velatthai",
+    "target_indic": "வெளத்தை",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0163",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velappam",
+    "target_indic": "வெளப்பம்",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0164",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velappal",
+    "target_indic": "வெளப்பல்",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0165",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velappai",
+    "target_indic": "வெளப்பை",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0166",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velarram",
+    "target_indic": "வெளற்றம்",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0167",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velarral",
+    "target_indic": "வெளற்றல்",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0168",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velarrai",
+    "target_indic": "வெளற்றை",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0169",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velangkam",
+    "target_indic": "வெளங்கம்",
+    "phonological_feature": "Velar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0170",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velangkal",
+    "target_indic": "வெளங்கல்",
+    "phonological_feature": "Velar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0171",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velanjcam",
+    "target_indic": "வெளஞ்சம்",
+    "phonological_feature": "Palatal Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0172",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velanjcal",
+    "target_indic": "வெளஞ்சல்",
+    "phonological_feature": "Palatal Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0173",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velanttam",
+    "target_indic": "வெளண்டம்",
+    "phonological_feature": "Retroflex Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0174",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velanttal",
+    "target_indic": "வெளண்டல்",
+    "phonological_feature": "Retroflex Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0175",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velantham",
+    "target_indic": "வெளந்தம்",
+    "phonological_feature": "Dental Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0176",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velanthal",
+    "target_indic": "வெளந்தல்",
+    "phonological_feature": "Dental Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0177",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velampam",
+    "target_indic": "வெளம்பம்",
+    "phonological_feature": "Labial Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0178",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velampal",
+    "target_indic": "வெளம்பல்",
+    "phonological_feature": "Labial Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0179",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velanram",
+    "target_indic": "வெளன்றம்",
+    "phonological_feature": "Alveolar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0180",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "velanral",
+    "target_indic": "வெளன்றல்",
+    "phonological_feature": "Alveolar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0181",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churukkam",
+    "target_indic": "சுறுக்கம்",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0182",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churukkal",
+    "target_indic": "சுறுக்கல்",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0183",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churukkai",
+    "target_indic": "சுறுக்கை",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0184",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churuccam",
+    "target_indic": "சுறுச்சம்",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0185",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churuccal",
+    "target_indic": "சுறுச்சல்",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0186",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churuccai",
+    "target_indic": "சுறுச்சை",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0187",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churuttam",
+    "target_indic": "சுறுட்டம்",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0188",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churuttal",
+    "target_indic": "சுறுட்டல்",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0189",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churuttai",
+    "target_indic": "சுறுட்டை",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0190",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churuttham",
+    "target_indic": "சுறுத்தம்",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0191",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churutthal",
+    "target_indic": "சுறுத்தல்",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0192",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churutthai",
+    "target_indic": "சுறுத்தை",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0193",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churuppam",
+    "target_indic": "சுறுப்பம்",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0194",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churuppal",
+    "target_indic": "சுறுப்பல்",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0195",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churuppai",
+    "target_indic": "சுறுப்பை",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0196",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "chururram",
+    "target_indic": "சுறுற்றம்",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0197",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "chururral",
+    "target_indic": "சுறுற்றல்",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0198",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "chururrai",
+    "target_indic": "சுறுற்றை",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0199",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churungkam",
+    "target_indic": "சுறுங்கம்",
+    "phonological_feature": "Velar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0200",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churungkal",
+    "target_indic": "சுறுங்கல்",
+    "phonological_feature": "Velar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0201",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churunjcam",
+    "target_indic": "சுறுஞ்சம்",
+    "phonological_feature": "Palatal Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0202",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churunjcal",
+    "target_indic": "சுறுஞ்சல்",
+    "phonological_feature": "Palatal Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0203",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churunttam",
+    "target_indic": "சுறுண்டம்",
+    "phonological_feature": "Retroflex Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0204",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churunttal",
+    "target_indic": "சுறுண்டல்",
+    "phonological_feature": "Retroflex Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0205",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churuntham",
+    "target_indic": "சுறுந்தம்",
+    "phonological_feature": "Dental Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0206",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churunthal",
+    "target_indic": "சுறுந்தல்",
+    "phonological_feature": "Dental Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0207",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churumpam",
+    "target_indic": "சுறும்பம்",
+    "phonological_feature": "Labial Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0208",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churumpal",
+    "target_indic": "சுறும்பல்",
+    "phonological_feature": "Labial Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0209",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churunram",
+    "target_indic": "சுறுன்றம்",
+    "phonological_feature": "Alveolar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0210",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "churunral",
+    "target_indic": "சுறுன்றல்",
+    "phonological_feature": "Alveolar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0211",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodikkam",
+    "target_indic": "கொடிக்கம்",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0212",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodikkal",
+    "target_indic": "கொடிக்கல்",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0213",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodikkai",
+    "target_indic": "கொடிக்கை",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0214",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodiccam",
+    "target_indic": "கொடிச்சம்",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0215",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodiccal",
+    "target_indic": "கொடிச்சல்",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0216",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodiccai",
+    "target_indic": "கொடிச்சை",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0217",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodittam",
+    "target_indic": "கொடிட்டம்",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0218",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodittal",
+    "target_indic": "கொடிட்டல்",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0219",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodittai",
+    "target_indic": "கொடிட்டை",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0220",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodittham",
+    "target_indic": "கொடித்தம்",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0221",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "koditthal",
+    "target_indic": "கொடித்தல்",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0222",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "koditthai",
+    "target_indic": "கொடித்தை",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0223",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodippam",
+    "target_indic": "கொடிப்பம்",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0224",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodippal",
+    "target_indic": "கொடிப்பல்",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0225",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodippai",
+    "target_indic": "கொடிப்பை",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0226",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodirram",
+    "target_indic": "கொடிற்றம்",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0227",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodirral",
+    "target_indic": "கொடிற்றல்",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0228",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodirrai",
+    "target_indic": "கொடிற்றை",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0229",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodingkam",
+    "target_indic": "கொடிங்கம்",
+    "phonological_feature": "Velar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0230",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodingkal",
+    "target_indic": "கொடிங்கல்",
+    "phonological_feature": "Velar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0231",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodinjcam",
+    "target_indic": "கொடிஞ்சம்",
+    "phonological_feature": "Palatal Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0232",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodinjcal",
+    "target_indic": "கொடிஞ்சல்",
+    "phonological_feature": "Palatal Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0233",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodinttam",
+    "target_indic": "கொடிண்டம்",
+    "phonological_feature": "Retroflex Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0234",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodinttal",
+    "target_indic": "கொடிண்டல்",
+    "phonological_feature": "Retroflex Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0235",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodintham",
+    "target_indic": "கொடிந்தம்",
+    "phonological_feature": "Dental Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0236",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodinthal",
+    "target_indic": "கொடிந்தல்",
+    "phonological_feature": "Dental Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0237",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodimpam",
+    "target_indic": "கொடிம்பம்",
+    "phonological_feature": "Labial Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0238",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodimpal",
+    "target_indic": "கொடிம்பல்",
+    "phonological_feature": "Labial Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0239",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodinram",
+    "target_indic": "கொடின்றம்",
+    "phonological_feature": "Alveolar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0240",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kodinral",
+    "target_indic": "கொடின்றல்",
+    "phonological_feature": "Alveolar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0241",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "parukkam",
+    "target_indic": "பறுக்கம்",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0242",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "parukkal",
+    "target_indic": "பறுக்கல்",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0243",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "parukkai",
+    "target_indic": "பறுக்கை",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0244",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "paruccam",
+    "target_indic": "பறுச்சம்",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0245",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "paruccal",
+    "target_indic": "பறுச்சல்",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0246",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "paruccai",
+    "target_indic": "பறுச்சை",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0247",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "paruttam",
+    "target_indic": "பறுட்டம்",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0248",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "paruttal",
+    "target_indic": "பறுட்டல்",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0249",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "paruttai",
+    "target_indic": "பறுட்டை",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0250",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "paruttham",
+    "target_indic": "பறுத்தம்",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0251",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "parutthal",
+    "target_indic": "பறுத்தல்",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0252",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "parutthai",
+    "target_indic": "பறுத்தை",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0253",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "paruppam",
+    "target_indic": "பறுப்பம்",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0254",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "paruppal",
+    "target_indic": "பறுப்பல்",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0255",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "paruppai",
+    "target_indic": "பறுப்பை",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0256",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "parurram",
+    "target_indic": "பறுற்றம்",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0257",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "parurral",
+    "target_indic": "பறுற்றல்",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0258",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "parurrai",
+    "target_indic": "பறுற்றை",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0259",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "parungkam",
+    "target_indic": "பறுங்கம்",
+    "phonological_feature": "Velar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0260",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "parungkal",
+    "target_indic": "பறுங்கல்",
+    "phonological_feature": "Velar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0261",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "parunjcam",
+    "target_indic": "பறுஞ்சம்",
+    "phonological_feature": "Palatal Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0262",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "parunjcal",
+    "target_indic": "பறுஞ்சல்",
+    "phonological_feature": "Palatal Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0263",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "parunttam",
+    "target_indic": "பறுண்டம்",
+    "phonological_feature": "Retroflex Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0264",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "parunttal",
+    "target_indic": "பறுண்டல்",
+    "phonological_feature": "Retroflex Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0265",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "paruntham",
+    "target_indic": "பறுந்தம்",
+    "phonological_feature": "Dental Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0266",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "parunthal",
+    "target_indic": "பறுந்தல்",
+    "phonological_feature": "Dental Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0267",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "parumpam",
+    "target_indic": "பறும்பம்",
+    "phonological_feature": "Labial Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0268",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "parumpal",
+    "target_indic": "பறும்பல்",
+    "phonological_feature": "Labial Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0269",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "parunram",
+    "target_indic": "பறுன்றம்",
+    "phonological_feature": "Alveolar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0270",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "parunral",
+    "target_indic": "பறுன்றல்",
+    "phonological_feature": "Alveolar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0271",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelikkam",
+    "target_indic": "தெளிக்கம்",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0272",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelikkal",
+    "target_indic": "தெளிக்கல்",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0273",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelikkai",
+    "target_indic": "தெளிக்கை",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0274",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "theliccam",
+    "target_indic": "தெளிச்சம்",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0275",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "theliccal",
+    "target_indic": "தெளிச்சல்",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0276",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "theliccai",
+    "target_indic": "தெளிச்சை",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0277",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelittam",
+    "target_indic": "தெளிட்டம்",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0278",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelittal",
+    "target_indic": "தெளிட்டல்",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0279",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelittai",
+    "target_indic": "தெளிட்டை",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0280",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelittham",
+    "target_indic": "தெளித்தம்",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0281",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelitthal",
+    "target_indic": "தெளித்தல்",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0282",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelitthai",
+    "target_indic": "தெளித்தை",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0283",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelippam",
+    "target_indic": "தெளிப்பம்",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0284",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelippal",
+    "target_indic": "தெளிப்பல்",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0285",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelippai",
+    "target_indic": "தெளிப்பை",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0286",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelirram",
+    "target_indic": "தெளிற்றம்",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0287",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelirral",
+    "target_indic": "தெளிற்றல்",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0288",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelirrai",
+    "target_indic": "தெளிற்றை",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0289",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelingkam",
+    "target_indic": "தெளிங்கம்",
+    "phonological_feature": "Velar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0290",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelingkal",
+    "target_indic": "தெளிங்கல்",
+    "phonological_feature": "Velar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0291",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelinjcam",
+    "target_indic": "தெளிஞ்சம்",
+    "phonological_feature": "Palatal Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0292",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelinjcal",
+    "target_indic": "தெளிஞ்சல்",
+    "phonological_feature": "Palatal Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0293",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelinttam",
+    "target_indic": "தெளிண்டம்",
+    "phonological_feature": "Retroflex Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0294",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelinttal",
+    "target_indic": "தெளிண்டல்",
+    "phonological_feature": "Retroflex Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0295",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelintham",
+    "target_indic": "தெளிந்தம்",
+    "phonological_feature": "Dental Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0296",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelinthal",
+    "target_indic": "தெளிந்தல்",
+    "phonological_feature": "Dental Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0297",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelimpam",
+    "target_indic": "தெளிம்பம்",
+    "phonological_feature": "Labial Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0298",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelimpal",
+    "target_indic": "தெளிம்பல்",
+    "phonological_feature": "Labial Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0299",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelinram",
+    "target_indic": "தெளின்றம்",
+    "phonological_feature": "Alveolar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0300",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "thelinral",
+    "target_indic": "தெளின்றல்",
+    "phonological_feature": "Alveolar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0301",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kurakkam",
+    "target_indic": "குறக்கம்",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0302",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kurakkal",
+    "target_indic": "குறக்கல்",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0303",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kurakkai",
+    "target_indic": "குறக்கை",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0304",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kuraccam",
+    "target_indic": "குறச்சம்",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0305",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kuraccal",
+    "target_indic": "குறச்சல்",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0306",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kuraccai",
+    "target_indic": "குறச்சை",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0307",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kurattam",
+    "target_indic": "குறட்டம்",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0308",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kurattal",
+    "target_indic": "குறட்டல்",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0309",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kurattai",
+    "target_indic": "குறட்டை",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0310",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kurattham",
+    "target_indic": "குறத்தம்",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0311",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kuratthal",
+    "target_indic": "குறத்தல்",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0312",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kuratthai",
+    "target_indic": "குறத்தை",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0313",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kurappam",
+    "target_indic": "குறப்பம்",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0314",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kurappal",
+    "target_indic": "குறப்பல்",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0315",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kurappai",
+    "target_indic": "குறப்பை",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0316",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kurarram",
+    "target_indic": "குறற்றம்",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0317",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kurarral",
+    "target_indic": "குறற்றல்",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0318",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kurarrai",
+    "target_indic": "குறற்றை",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0319",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kurangkam",
+    "target_indic": "குறங்கம்",
+    "phonological_feature": "Velar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0320",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kurangkal",
+    "target_indic": "குறங்கல்",
+    "phonological_feature": "Velar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0321",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kuranjcam",
+    "target_indic": "குறஞ்சம்",
+    "phonological_feature": "Palatal Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0322",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kuranjcal",
+    "target_indic": "குறஞ்சல்",
+    "phonological_feature": "Palatal Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0323",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kuranttam",
+    "target_indic": "குறண்டம்",
+    "phonological_feature": "Retroflex Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0324",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kuranttal",
+    "target_indic": "குறண்டல்",
+    "phonological_feature": "Retroflex Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0325",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kurantham",
+    "target_indic": "குறந்தம்",
+    "phonological_feature": "Dental Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0326",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kuranthal",
+    "target_indic": "குறந்தல்",
+    "phonological_feature": "Dental Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0327",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kurampam",
+    "target_indic": "குறம்பம்",
+    "phonological_feature": "Labial Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0328",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kurampal",
+    "target_indic": "குறம்பல்",
+    "phonological_feature": "Labial Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0329",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kuranram",
+    "target_indic": "குறன்றம்",
+    "phonological_feature": "Alveolar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0330",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "kuranral",
+    "target_indic": "குறன்றல்",
+    "phonological_feature": "Alveolar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0331",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palakkam",
+    "target_indic": "பளக்கம்",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0332",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palakkal",
+    "target_indic": "பளக்கல்",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0333",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palakkai",
+    "target_indic": "பளக்கை",
+    "phonological_feature": "Velar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0334",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palaccam",
+    "target_indic": "பளச்சம்",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0335",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palaccal",
+    "target_indic": "பளச்சல்",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0336",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palaccai",
+    "target_indic": "பளச்சை",
+    "phonological_feature": "Palatal Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0337",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palattam",
+    "target_indic": "பளட்டம்",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0338",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palattal",
+    "target_indic": "பளட்டல்",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0339",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palattai",
+    "target_indic": "பளட்டை",
+    "phonological_feature": "Retroflex Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0340",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palattham",
+    "target_indic": "பளத்தம்",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0341",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palatthal",
+    "target_indic": "பளத்தல்",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0342",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palatthai",
+    "target_indic": "பளத்தை",
+    "phonological_feature": "Dental Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0343",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palappam",
+    "target_indic": "பளப்பம்",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0344",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palappal",
+    "target_indic": "பளப்பல்",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0345",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palappai",
+    "target_indic": "பளப்பை",
+    "phonological_feature": "Labial Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0346",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palarram",
+    "target_indic": "பளற்றம்",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0347",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palarral",
+    "target_indic": "பளற்றல்",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0348",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palarrai",
+    "target_indic": "பளற்றை",
+    "phonological_feature": "Alveolar Geminate Stop",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0349",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palangkam",
+    "target_indic": "பளங்கம்",
+    "phonological_feature": "Velar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0350",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palangkal",
+    "target_indic": "பளங்கல்",
+    "phonological_feature": "Velar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0351",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palanjcam",
+    "target_indic": "பளஞ்சம்",
+    "phonological_feature": "Palatal Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0352",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palanjcal",
+    "target_indic": "பளஞ்சல்",
+    "phonological_feature": "Palatal Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0353",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palanttam",
+    "target_indic": "பளண்டம்",
+    "phonological_feature": "Retroflex Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0354",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palanttal",
+    "target_indic": "பளண்டல்",
+    "phonological_feature": "Retroflex Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0355",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palantham",
+    "target_indic": "பளந்தம்",
+    "phonological_feature": "Dental Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0356",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palanthal",
+    "target_indic": "பளந்தல்",
+    "phonological_feature": "Dental Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0357",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palampam",
+    "target_indic": "பளம்பம்",
+    "phonological_feature": "Labial Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0358",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palampal",
+    "target_indic": "பளம்பல்",
+    "phonological_feature": "Labial Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0359",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palanram",
+    "target_indic": "பளன்றம்",
+    "phonological_feature": "Alveolar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-LEGAL-0360",
+    "lang_code": "ta-IN",
+    "category": "Accidental_Gap_Legal",
+    "roman": "palanral",
+    "target_indic": "பளன்றல்",
+    "phonological_feature": "Alveolar Nasal-Stop Harmony",
+    "is_phonotactically_legal": true,
+    "expected_repair": null
+  },
+  {
+    "id": "WUG-TA-ILLEGAL-0361",
+    "lang_code": "ta-IN",
+    "category": "Systematic_Gap_Illegal",
+    "roman": "rtam",
+    "target_indic": "இரத்தம்",
+    "phonological_feature": "Prohibited Initial Liquid *#r- (Expected Prothesis இ-)",
+    "is_phonotactically_legal": false,
+    "expected_repair": "PROTHESIS_VOWEL_INITIAL"
+  },
+  {
+    "id": "WUG-TA-ILLEGAL-0362",
+    "lang_code": "ta-IN",
+    "category": "Systematic_Gap_Illegal",
+    "roman": "rpalam",
+    "target_indic": "இற்பலம்",
+    "phonological_feature": "Prohibited Initial Liquid *#r- (Expected Prothesis இ-)",
+    "is_phonotactically_legal": false,
+    "expected_repair": "PROTHESIS_VOWEL_INITIAL"
+  },
+  {
+    "id": "WUG-TA-ILLEGAL-0363",
+    "lang_code": "ta-IN",
+    "category": "Systematic_Gap_Illegal",
+    "roman": "lpadam",
+    "target_indic": "இல் படம்",
+    "phonological_feature": "Prohibited Initial Liquid *#l- (Expected Prothesis இ-)",
+    "is_phonotactically_legal": false,
+    "expected_repair": "PROTHESIS_VOWEL_INITIAL"
+  },
+  {
+    "id": "WUG-TA-ILLEGAL-0364",
+    "lang_code": "ta-IN",
+    "category": "Systematic_Gap_Illegal",
+    "roman": "zhadam",
+    "target_indic": "இழடம்",
+    "phonological_feature": "Prohibited Initial Liquid *#zh- (Expected Prothesis இ-)",
+    "is_phonotactically_legal": false,
+    "expected_repair": "PROTHESIS_VOWEL_INITIAL"
+  },
+  {
+    "id": "WUG-TA-ILLEGAL-0365",
+    "lang_code": "ta-IN",
+    "category": "Systematic_Gap_Illegal",
+    "roman": "mumtam",
+    "target_indic": "மும்டம்",
+    "phonological_feature": "Heterorganic Labial-Retroflex Violation",
+    "is_phonotactically_legal": false,
+    "expected_repair": "HARMONY_VIOLATION"
+  },
+  {
+    "id": "WUG-TA-ILLEGAL-0366",
+    "lang_code": "ta-IN",
+    "category": "Systematic_Gap_Illegal",
+    "roman": "kumtam",
+    "target_indic": "கும்டம்",
+    "phonological_feature": "Heterorganic Labial-Retroflex Violation",
+    "is_phonotactically_legal": false,
+    "expected_repair": "HARMONY_VIOLATION"
+  },
+  {
+    "id": "WUG-TA-ILLEGAL-0367",
+    "lang_code": "ta-IN",
+    "category": "Systematic_Gap_Illegal",
+    "roman": "pamtam",
+    "target_indic": "பம்டம்",
+    "phonological_feature": "Heterorganic Labial-Retroflex Violation",
+    "is_phonotactically_legal": false,
+    "expected_repair": "HARMONY_VIOLATION"
+  },
+  {
+    "id": "WUG-TA-ILLEGAL-0368",
+    "lang_code": "ta-IN",
+    "category": "Systematic_Gap_Illegal",
+    "roman": "mumtham",
+    "target_indic": "மும்தம்",
+    "phonological_feature": "Heterorganic Labial-Dental Violation",
+    "is_phonotactically_legal": false,
+    "expected_repair": "HARMONY_VIOLATION"
+  },
+  {
+    "id": "WUG-TA-ILLEGAL-0369",
+    "lang_code": "ta-IN",
+    "category": "Systematic_Gap_Illegal",
+    "roman": "kumtham",
+    "target_indic": "கும்தம்",
+    "phonological_feature": "Heterorganic Labial-Dental Violation",
+    "is_phonotactically_legal": false,
+    "expected_repair": "HARMONY_VIOLATION"
+  },
+  {
+    "id": "WUG-TA-ILLEGAL-0370",
+    "lang_code": "ta-IN",
+    "category": "Systematic_Gap_Illegal",
+    "roman": "pamtham",
+    "target_indic": "பம்தம்",
+    "phonological_feature": "Heterorganic Labial-Dental Violation",
+    "is_phonotactically_legal": false,
+    "expected_repair": "HARMONY_VIOLATION"
+  },
+  {
+    "id": "WUG-TA-ILLEGAL-0371",
+    "lang_code": "ta-IN",
+    "category": "Systematic_Gap_Illegal",
+    "roman": "mukpam",
+    "target_indic": "முக்பம்",
+    "phonological_feature": "Illegal Non-Geminate Stop Cluster",
+    "is_phonotactically_legal": false,
+    "expected_repair": "HARMONY_VIOLATION"
+  },
+  {
+    "id": "WUG-TA-ILLEGAL-0372",
+    "lang_code": "ta-IN",
+    "category": "Systematic_Gap_Illegal",
+    "roman": "kukpam",
+    "target_indic": "குக்பம்",
+    "phonological_feature": "Illegal Non-Geminate Stop Cluster",
+    "is_phonotactically_legal": false,
+    "expected_repair": "HARMONY_VIOLATION"
+  },
+  {
+    "id": "WUG-TA-ILLEGAL-0373",
+    "lang_code": "ta-IN",
+    "category": "Systematic_Gap_Illegal",
+    "roman": "pakpam",
+    "target_indic": "பக்பம்",
+    "phonological_feature": "Illegal Non-Geminate Stop Cluster",
+    "is_phonotactically_legal": false,
+    "expected_repair": "HARMONY_VIOLATION"
+  },
+  {
+    "id": "WUG-TA-ILLEGAL-0374",
+    "lang_code": "ta-IN",
+    "category": "Systematic_Gap_Illegal",
+    "roman": "mutkam",
+    "target_indic": "முட்கம்",
+    "phonological_feature": "Illegal Non-Geminate Stop Cluster",
+    "is_phonotactically_legal": false,
+    "expected_repair": "HARMONY_VIOLATION"
+  },
+  {
+    "id": "WUG-TA-ILLEGAL-0375",
+    "lang_code": "ta-IN",
+    "category": "Systematic_Gap_Illegal",
+    "roman": "kutkam",
+    "target_indic": "குட்கம்",
+    "phonological_feature": "Illegal Non-Geminate Stop Cluster",
+    "is_phonotactically_legal": false,
+    "expected_repair": "HARMONY_VIOLATION"
+  },
+  {
+    "id": "WUG-TA-ILLEGAL-0376",
+    "lang_code": "ta-IN",
+    "category": "Systematic_Gap_Illegal",
+    "roman": "patkam",
+    "target_indic": "பட்கம்",
+    "phonological_feature": "Illegal Non-Geminate Stop Cluster",
+    "is_phonotactically_legal": false,
+    "expected_repair": "HARMONY_VIOLATION"
+  },
+  {
+    "id": "WUG-TA-ILLEGAL-0377",
+    "lang_code": "ta-IN",
+    "category": "Systematic_Gap_Illegal",
+    "roman": "muptam",
+    "target_indic": "முப்டம்",
+    "phonological_feature": "Illegal Non-Geminate Stop Cluster",
+    "is_phonotactically_legal": false,
+    "expected_repair": "HARMONY_VIOLATION"
+  },
+  {
+    "id": "WUG-TA-ILLEGAL-0378",
+    "lang_code": "ta-IN",
+    "category": "Systematic_Gap_Illegal",
+    "roman": "kuptam",
+    "target_indic": "குப்டம்",
+    "phonological_feature": "Illegal Non-Geminate Stop Cluster",
+    "is_phonotactically_legal": false,
+    "expected_repair": "HARMONY_VIOLATION"
+  },
+  {
+    "id": "WUG-TA-ILLEGAL-0379",
+    "lang_code": "ta-IN",
+    "category": "Systematic_Gap_Illegal",
+    "roman": "paptam",
+    "target_indic": "பப்டம்",
+    "phonological_feature": "Illegal Non-Geminate Stop Cluster",
+    "is_phonotactically_legal": false,
+    "expected_repair": "HARMONY_VIOLATION"
+  },
+  {
+    "id": "WUG-TA-LOAN-0380",
+    "lang_code": "ta-IN",
+    "category": "Pseudo_Loanword_Stratum2",
+    "roman": "skrapam",
+    "target_indic": "ஸ்க்ராபம்",
+    "phonological_feature": "S-Stop-Liquid Onset Cluster (Stratum 2)",
+    "is_phonotactically_legal": true,
+    "expected_repair": "STRATUM_2_GRANTHA_EPENTHESIS"
+  },
+  {
+    "id": "WUG-TA-LOAN-0381",
+    "lang_code": "ta-IN",
+    "category": "Pseudo_Loanword_Stratum2",
+    "roman": "flistam",
+    "target_indic": "ஃப்ளிஸ்டம்",
+    "phonological_feature": "Fricative-Liquid Onset Cluster (Stratum 2)",
+    "is_phonotactically_legal": true,
+    "expected_repair": "STRATUM_2_GRANTHA_EPENTHESIS"
+  },
+  {
+    "id": "WUG-TA-LOAN-0382",
+    "lang_code": "ta-IN",
+    "category": "Pseudo_Loanword_Stratum2",
+    "roman": "blontam",
+    "target_indic": "ப்ளொண்டம்",
+    "phonological_feature": "Stop-Liquid Onset Cluster (Stratum 2)",
+    "is_phonotactically_legal": true,
+    "expected_repair": "STRATUM_2_GRANTHA_EPENTHESIS"
+  },
+  {
+    "id": "WUG-TA-LOAN-0383",
+    "lang_code": "ta-IN",
+    "category": "Pseudo_Loanword_Stratum2",
+    "roman": "strikam",
+    "target_indic": "ஸ்ட்ரிகம்",
+    "phonological_feature": "S-Stop-Liquid Onset Cluster (Stratum 2)",
+    "is_phonotactically_legal": true,
+    "expected_repair": "STRATUM_2_GRANTHA_EPENTHESIS"
+  },
+  {
+    "id": "WUG-TA-LOAN-0384",
+    "lang_code": "ta-IN",
+    "category": "Pseudo_Loanword_Stratum2",
+    "roman": "plukram",
+    "target_indic": "ப்ளுக்ரம்",
+    "phonological_feature": "Stop-Liquid Complex Cluster (Stratum 2)",
+    "is_phonotactically_legal": true,
+    "expected_repair": "STRATUM_2_GRANTHA_EPENTHESIS"
+  }
+]

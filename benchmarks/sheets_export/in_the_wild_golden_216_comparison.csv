@@ -1,0 +1,217 @@
+Item_No,Language,Lang_Code,Linguistic_Challenge,Roman_Input,Ground_Truth_Target,IndicXlit_A0_Baseline,A0_Match,ValiMeli_A1_MT,A1_Match,Pulli_A2_MT,A2_Match,Pulli_A3_MT_Flagship,A3_Match,Sarvam_Match,Azure_Match
+1,Tamil,ta-IN,Conversational Vocative,thalaivaa,தலைவா,தலைவா,TRUE,தலைவா,TRUE,தலைவா,TRUE,தலைவா,TRUE,TRUE,TRUE
+2,Tamil,ta-IN,Colloquial Vowel Shift (e <-> i),neraya,நிறைய,நேராய,FALSE,நேரயா,FALSE,நேராய,FALSE,நேராய,FALSE,FALSE,FALSE
+3,Tamil,ta-IN,Lossy Short/Long Vowel (o -> போ),podunga,போடுங்க,பொடுங்க,FALSE,பொடுங்க,FALSE,பொடுங்க,FALSE,பொடுங்க,FALSE,TRUE,TRUE
+4,Tamil,ta-IN,Conversational Present Verb,solren,சொல்றேன்,சோல்ரன்,FALSE,சொல்ரென்,FALSE,சோல்ரென்,FALSE,சோல்ரென்,FALSE,FALSE,TRUE
+5,Tamil,ta-IN,Interrogative Vocative Particle,engada,எங்கடா,எங்கட,FALSE,எங்கடா,TRUE,எங்கட,FALSE,எங்கட,FALSE,TRUE,TRUE
+6,Tamil,ta-IN,Spoken Participle Gemination,sollitu,சொல்லிட்டு,சொல்லிட்டு,TRUE,சொல்லிட்டு,TRUE,சொல்லிட்டு,TRUE,சொல்லிட்டு,TRUE,TRUE,TRUE
+7,Tamil,ta-IN,Colloquial Slang Exclamation,gommala,கொம்மால,கொம்மல,FALSE,கொம்மலா,FALSE,கோம்மலா,FALSE,கோம்மலா,FALSE,FALSE,FALSE
+8,Tamil,ta-IN,Negative Colloquial Modal,theriyala,தெரியல,தெரியல,TRUE,தெரியல,TRUE,தெரியல,TRUE,தெரியல,TRUE,FALSE,TRUE
+9,Tamil,ta-IN,Spoken Locative Contraction,kadaisila,கடைசில,கடைசில,TRUE,கடைசில,TRUE,கடைசில,TRUE,கடைசில,TRUE,TRUE,TRUE
+10,Tamil,ta-IN,Syncopated Spoken Infinitive,saapda,சாப்பிட,சாப்ட,FALSE,சாப்ட,FALSE,சாப்ட,FALSE,சாப்ட,FALSE,FALSE,FALSE
+11,Tamil,ta-IN,Negative Finite Verb,vidamaten,விடமாட்டேன்,விடமதென்,FALSE,விடமாட்டன்,FALSE,விடமாட்டேன்,TRUE,விடமாட்டேன்,TRUE,FALSE,FALSE
+12,Tamil,ta-IN,Sangam Initial Voiceless Stop,theedhum,தீதும்,தீதும்,TRUE,தீதும்,TRUE,தீதும்,TRUE,தீதும்,TRUE,FALSE,TRUE
+13,Tamil,ta-IN,Post-Nasal Mellinam Assimilation,nandrum,நன்றும்,நன்றும்,TRUE,நன்றும்,TRUE,நன்றும்,TRUE,நன்றும்,TRUE,FALSE,TRUE
+14,Tamil,ta-IN,Sangam Minimal Pair Invariance,pirarthara,பிறர்தர,பிறர்தர,TRUE,பிறர்தர,TRUE,பிரார்த்தர,FALSE,பிரார்த்தர,FALSE,FALSE,TRUE
+15,Tamil,ta-IN,Intervocalic Geminate Disambiguation,vaathiyaar,வாத்தியார்,வாதியார்,FALSE,வாதியார்,FALSE,வாதியார்,FALSE,வாதியார்,FALSE,FALSE,TRUE
+16,Tamil,ta-IN,Intra-family Short Vowel Invariance,vettukku,வெட்டுக்கு,வெட்டுக்கு,TRUE,வெட்டுக்கு,TRUE,வெட்டுக்கு,TRUE,வெட்டுக்கு,TRUE,TRUE,TRUE
+17,Tamil,ta-IN,Intra-family Long Vowel Invariance,veettukku,வீட்டுக்கு,வீட்டுக்கு,TRUE,வீட்டுக்கு,TRUE,வீட்டுக்கு,TRUE,வீட்டுக்கு,TRUE,TRUE,TRUE
+18,Tamil,ta-IN,English Loanword Geminate,automation,ஆட்டோமேஷன்,ஆட்டோமேஷன்,TRUE,ஆட்டோமேஷன்,TRUE,ஆட்டோமேஷன்,TRUE,ஆட்டோமேஷன்,TRUE,TRUE,TRUE
+19,Tamil,ta-IN,English Loanword Vowel Quality,camera,கேமரா,கேமரா,TRUE,கேமரா,TRUE,கேமரா,TRUE,கேமரா,TRUE,TRUE,FALSE
+20,Tamil,ta-IN,Everyday Media Loanword,acting,ஆக்டிங்,ஆக்டிங்,TRUE,ஆக்டிங்,TRUE,ஆக்டிங்,TRUE,ஆக்டிங்,TRUE,FALSE,TRUE
+21,Tamil,ta-IN,Everyday Media Loanword,interview,இன்டர்வியூ,இன்டர்வியூ,TRUE,இன்டர்வியூ,TRUE,இன்டர்வியூ,TRUE,இன்டர்வியூ,TRUE,TRUE,FALSE
+22,Tamil,ta-IN,Everyday Media Loanword,director,டைரக்டர்,டைரக்டர்,TRUE,டைரக்டர்,TRUE,டைரக்டர்,TRUE,டைரக்டர்,TRUE,TRUE,TRUE
+23,Tamil,ta-IN,Colloquial Loanword,super,சூப்பர்,சூப்பர்,TRUE,சூப்பர்,TRUE,சூப்பர்,TRUE,சூப்பர்,TRUE,FALSE,TRUE
+24,Tamil,ta-IN,Colloquial Intensity Adjective,semma,செம்ம,செம்மா,FALSE,செம்மா,FALSE,செம்மா,FALSE,செம்மா,FALSE,TRUE,FALSE
+25,Tamil,ta-IN,Colloquial Adverb,romba,ரொம்ப,ரோம்பா,FALSE,ரோம்பா,FALSE,ரோம்பா,FALSE,ரோம்பா,FALSE,TRUE,TRUE
+26,Tamil,ta-IN,Colloquial Social Media Slang,verithanam,வெறித்தனம்,வெறிதனம்,FALSE,வெறிதனம்,FALSE,வெறித்தனம்,TRUE,வெறித்தனம்,TRUE,TRUE,FALSE
+27,Tamil,ta-IN,Colloquial Pop-culture Noun,sambavam,சம்பவம்,சம்பவம்,TRUE,சம்பவம்,TRUE,சம்பவம்,TRUE,சம்பவம்,TRUE,TRUE,TRUE
+28,Tamil,ta-IN,Colloquial Intensity Prefix,marana,மரண,மரண,TRUE,மரண,TRUE,மரண,TRUE,மரண,TRUE,TRUE,TRUE
+29,Tamil,ta-IN,Honorific Title,thalaivar,தலைவர்,தலைவர்,TRUE,தலைவர்,TRUE,தலைவர்,TRUE,தலைவர்,TRUE,TRUE,TRUE
+30,Tamil,ta-IN,Stative Copula Verb,irukku,இருக்கு,இருக்கு,TRUE,இருக்கு,TRUE,இருக்கு,TRUE,இருக்கு,TRUE,TRUE,TRUE
+31,Tamil,ta-IN,First Person Stative Verb,irukken,இருக்கேன்,இருக்கென்,FALSE,இருக்கென்,FALSE,இருக்கென்,FALSE,இருக்கென்,FALSE,TRUE,TRUE
+32,Tamil,ta-IN,Third Person Plural Verb,irukanga,இருக்காங்க,இருகங்க,FALSE,இருகங்க,FALSE,இருகாங்க,FALSE,இருகாங்க,FALSE,TRUE,FALSE
+33,Tamil,ta-IN,Imperative Colloquial Verb,panunga,பண்ணுங்க,பணுங்க,FALSE,பனுங்க,FALSE,பணுங்க,FALSE,பணுங்க,FALSE,FALSE,FALSE
+34,Tamil,ta-IN,Imperative Colloquial Verb,pesunga,பேசுங்க,பேசுங்க,TRUE,பேசுங்கா,FALSE,பேசுங்க,TRUE,பேசுங்க,TRUE,TRUE,TRUE
+35,Tamil,ta-IN,Spoken Participle,paathu,பார்த்து,பாது,FALSE,பாது,FALSE,பாது,FALSE,பாது,FALSE,FALSE,FALSE
+36,Tamil,ta-IN,Post-nasal Dental Participle,vanthu,வந்து,வந்து,TRUE,வந்து,TRUE,வந்து,TRUE,வந்து,TRUE,TRUE,TRUE
+37,Tamil,ta-IN,Post-nasal Voiced Spelling Variant,vandhu,வந்து,வந்து,TRUE,வந்து,TRUE,வந்து,TRUE,வந்து,TRUE,TRUE,FALSE
+38,Tamil,ta-IN,Major Indic Toponym,chennai,சென்னை,சென்னை,TRUE,சென்னை,TRUE,சென்னை,TRUE,சென்னை,TRUE,TRUE,TRUE
+39,Tamil,ta-IN,Major Indic Toponym,madurai,மதுரை,மதுரை,TRUE,மதுரை,TRUE,மதுரை,TRUE,மதுரை,TRUE,TRUE,TRUE
+40,Tamil,ta-IN,Anglicized Toponym Mapping,coimbatore,கோயம்புத்தூர்,கோயிம்பேட்டோர்,FALSE,காய்ம்பேட்டர்,FALSE,கொயிம்பட்டோர்,FALSE,கொயிம்பட்டோர்,FALSE,TRUE,FALSE
+41,Tamil,ta-IN,Classical Named Entity,thiruvalluvar,திருவள்ளுவர்,திருவல்லுவர்,FALSE,திருவள்ளுவர்,TRUE,திருவள்ளுவர்,TRUE,திருவள்ளுவர்,TRUE,TRUE,TRUE
+42,Tamil,ta-IN,Classical Named Entity,kamban,கம்பன்,கம்பன்,TRUE,கம்பன்,TRUE,கம்பன்,TRUE,கம்பன்,TRUE,FALSE,TRUE
+43,Tamil,ta-IN,Modern Classical Poet,bharathiyar,பாரதியார்,பாரதியார்,TRUE,பாரதியார்,TRUE,பாரதியார்,TRUE,பாரதியார்,TRUE,TRUE,TRUE
+44,Tamil,ta-IN,Retroflex Approximant (zh),azhagu,அழகு,அழகு,TRUE,அழகு,TRUE,அழகு,TRUE,அழகு,TRUE,TRUE,TRUE
+45,Tamil,ta-IN,Language Endonym (zh),tamizh,தமிழ்,தமிழ்,TRUE,தமிழ்,TRUE,தமிழ்,TRUE,தமிழ்,TRUE,TRUE,TRUE
+46,Tamil,ta-IN,Intervocalic Voicing (th -> த),kavithai,கவிதை,கவிதை,TRUE,கவிதை,TRUE,கவிதை,TRUE,கவிதை,TRUE,TRUE,FALSE
+47,Tamil,ta-IN,Post-nasal Velar Voicing (ng -> ங்க),singam,சிங்கம்,சிங்கம்,TRUE,சிங்கம்,TRUE,சிங்கம்,TRUE,சிங்கம்,TRUE,TRUE,TRUE
+48,Tamil,ta-IN,Post-nasal Palatal Voicing (nj -> ஞ்ச),panju,பஞ்சு,பஞ்சு,TRUE,பஞ்சு,TRUE,பஞ்சு,TRUE,பஞ்சு,TRUE,TRUE,FALSE
+49,Tamil,ta-IN,Retroflex Nasal Plural (ngal),kangal,கண்கள்,கண்கள்,TRUE,கங்கல்,FALSE,கண்கள்,TRUE,கண்கள்,TRUE,TRUE,TRUE
+50,Tamil,ta-IN,Alveolar Stop-Nasal (ndri),nandri,நன்றி,நன்றி,TRUE,நன்றி,TRUE,நன்றி,TRUE,நன்றி,TRUE,TRUE,TRUE
+51,Malayalam,ml-IN,Honorific Geminate Contraction,lalettan,ലാലേട്ടൻ,ലാലേട്ടൻ,TRUE,ലാലെട്ടൻ,FALSE,ലലേട്ടൻ,FALSE,ലലേട്ടൻ,FALSE,FALSE,TRUE
+52,Malayalam,ml-IN,Honorific Retroflex Geminate,mammookka,മമ്മൂക്ക,മമ്മൂക്ക,TRUE,മമ്മൂക്ക,TRUE,മമ്മൂക്ക,TRUE,മമ്മൂക്ക,TRUE,TRUE,TRUE
+53,Malayalam,ml-IN,Colloquial Approval Slang,adipoli,അടിപൊളി,അടിപൊളി,TRUE,അടിപൊളി,TRUE,അടിപൊളി,TRUE,അടിപൊളി,TRUE,TRUE,TRUE
+54,Malayalam,ml-IN,Palatal Geminate Past Verb,polichu,പൊളിച്ചു,പൊളിച്ചു,TRUE,പൊളിച്ചു,TRUE,പൊളിച്ചു,TRUE,പൊളിച്ചു,TRUE,TRUE,TRUE
+55,Malayalam,ml-IN,Spoken Copula (aanu),aanu,ആണ്,ആണ്,TRUE,ആണ്,TRUE,ആണ്,TRUE,ആണ്,TRUE,TRUE,TRUE
+56,Malayalam,ml-IN,Interrogative Copula,aano,ആണോ,ആനോ,FALSE,ആനോ,FALSE,ആനോ,FALSE,ആനോ,FALSE,TRUE,TRUE
+57,Malayalam,ml-IN,Existential Copula,undu,ഉണ്ട്,ഉണ്ട്,TRUE,ഉണ്ട്,TRUE,ഉണ്ട്,TRUE,ഉണ്ട്,TRUE,TRUE,TRUE
+58,Malayalam,ml-IN,Interrogative Existential,undo,ഉണ്ടോ,യുണ്ടോ,FALSE,ഉണ്ടോ,TRUE,ഉണ്ടോ,TRUE,ഉണ്ടോ,TRUE,FALSE,TRUE
+59,Malayalam,ml-IN,Negative Particle,illa,ഇല്ല,ഇല്ല,TRUE,ഇല്ല,TRUE,ഇല്ല,TRUE,ഇല്ല,TRUE,TRUE,TRUE
+60,Malayalam,ml-IN,Conditional Conjunction,engil,എങ്കിൽ,എങ്കിൽ,TRUE,എങ്കിൽ,TRUE,എങ്കിൽ,TRUE,എങ്കിൽ,TRUE,FALSE,TRUE
+61,Malayalam,ml-IN,Genitive Pronoun (nte),ente,എന്റെ,എന്റെ,TRUE,എന്റെ,TRUE,എന്റെ,TRUE,എന്റെ,TRUE,TRUE,TRUE
+62,Malayalam,ml-IN,First Person Pronoun (Palatal Nasal),njan,ഞാൻ,ഞാൻ,TRUE,ഞാൻ,TRUE,ഞാൻ,TRUE,ഞാൻ,TRUE,FALSE,TRUE
+63,Malayalam,ml-IN,Temporal Adverb,ippol,ഇപ്പോൾ,ഇപ്പോൾ,TRUE,ഇപ്പോൾ,TRUE,ഇപ്പോൾ,TRUE,ഇപ്പോൾ,TRUE,FALSE,TRUE
+64,Malayalam,ml-IN,Colloquial Temporal Adverb,ippo,ഇപ്പോ,ഇപ്പോ,TRUE,ഇപ്പോ,TRUE,ഇപ്പോ,TRUE,ഇപ്പോ,TRUE,FALSE,TRUE
+65,Malayalam,ml-IN,Temporal Adverb,appol,അപ്പോൾ,അപ്പോൾ,TRUE,അപ്പോൾ,TRUE,അപ്പോൾ,TRUE,അപ്പോൾ,TRUE,FALSE,TRUE
+66,Malayalam,ml-IN,Approval Particle / Toponym / Year,kollam,"['കൊള്ളാം', 'കൊല്ലം']",കൊല്ലം,TRUE,കൊല്ലം,TRUE,കൊല്ലം,TRUE,കൊല്ലം,TRUE,FALSE,TRUE
+67,Malayalam,ml-IN,Optative Modal Verb,cheyyaam,ചെയ്യാം,ചെയ്യാം,TRUE,ചെയ്യാം,TRUE,ചെയ്യാം,TRUE,ചെയ്യാം,TRUE,TRUE,TRUE
+68,Malayalam,ml-IN,Optative Modal Verb,pokaam,പോകാം,പോകാം,TRUE,പോകാം,TRUE,പോകാം,TRUE,പോകാം,TRUE,TRUE,TRUE
+69,Malayalam,ml-IN,Interrogative Present Verb,pokunno,പോകുന്നോ,പോകുന്നോ,TRUE,പോകുന്നോ,TRUE,പോകുന്നോ,TRUE,പോകുന്നോ,TRUE,TRUE,TRUE
+70,Malayalam,ml-IN,Infinitive Verb,varaan,വരാൻ,വരാൻ,TRUE,വരാൻ,TRUE,വരാൻ,TRUE,വരാൻ,TRUE,TRUE,TRUE
+71,Malayalam,ml-IN,Formal Greeting,namaskaram,നമസ്കാരം,നമസ്കാരം,TRUE,നമസ്കാരം,TRUE,നമസ്കാരം,TRUE,നമസ്കാരം,TRUE,TRUE,TRUE
+72,Malayalam,ml-IN,Conversational Inquiry,sughamaano,സുഖമാണോ,സുഖമാണോ,TRUE,സുഖമാണോ,TRUE,സുഖമാണോ,TRUE,സുഖമാണോ,TRUE,FALSE,FALSE
+73,Malayalam,ml-IN,Conversational Noun,visheshangal,വിശേഷങ്ങൾ,വിശേഷങ്ങൾ,TRUE,വിശേഷങ്ങൾ,TRUE,വിശേഷങ്ങൾ,TRUE,വിശേഷങ്ങൾ,TRUE,FALSE,TRUE
+74,Malayalam,ml-IN,Iconic Film / Compound,manichitrathazhu,മണിച്ചിത്രത്താഴ്,മണിചിത്രത്തഴ്,FALSE,മണിചിത്രത്തഴ്,FALSE,മണിചിത്രത്താഴ്,FALSE,മണിചിത്രത്താഴ്,FALSE,FALSE,TRUE
+75,Malayalam,ml-IN,Major Capital Toponym,thiruvananthapuram,തിരുവനന്തപുരം,തിരുവനന്തപുരം,TRUE,തിരുവനന്തപുരം,TRUE,തിരുവനന്തപുരം,TRUE,തിരുവനന്തപുരം,TRUE,TRUE,TRUE
+76,Malayalam,ml-IN,Major Toponym,kochi,കൊച്ചി,കൊച്ചി,TRUE,കൊച്ചി,TRUE,കൊച്ചി,TRUE,കൊച്ചി,TRUE,TRUE,TRUE
+77,Malayalam,ml-IN,Major Toponym (zh/d),kozhikode,കോഴിക്കോട്,കോഴിക്കോട്,TRUE,കോഴിക്കോട്,TRUE,കോഴിക്കോട്,TRUE,കോഴിക്കോട്,TRUE,TRUE,TRUE
+78,Malayalam,ml-IN,State Endonym,keralam,കേരളം,കേരളം,TRUE,കേരളം,TRUE,കേരളം,TRUE,കേരളം,TRUE,FALSE,TRUE
+79,Malayalam,ml-IN,Language Endonym,malayalam,മലയാളം,മലയാളം,TRUE,മലയാളം,TRUE,മലയാളം,TRUE,മലയാളം,TRUE,TRUE,TRUE
+80,Malayalam,ml-IN,Initial Palatal Stop,chiri,ചിരി,ചിരി,TRUE,ചിരി,TRUE,ചിരി,TRUE,ചിരി,TRUE,TRUE,TRUE
+81,Malayalam,ml-IN,Retroflex Post-nasal Stop,kandu,കണ്ടു,കണ്ട്,FALSE,കണ്ടു,TRUE,കണ്ടു,TRUE,കണ്ടു,TRUE,FALSE,FALSE
+82,Malayalam,ml-IN,Velar Post-nasal Stop,thangam,തങ്കം,തങ്കം,TRUE,തങ്ങം,FALSE,തങ്കം,TRUE,തങ്കം,TRUE,TRUE,TRUE
+83,Malayalam,ml-IN,Alveolar Geminate / Thanks,nanni,നന്ദി,നന്നി,FALSE,നന്നി,FALSE,നന്നി,FALSE,നന്നി,FALSE,FALSE,FALSE
+84,Malayalam,ml-IN,Bilabial Post-nasal Stop (Company/Friends),kambani,കമ്പനി,കമ്പനി,TRUE,കമ്പനി,TRUE,കമ്പനി,TRUE,കമ്പനി,TRUE,FALSE,TRUE
+85,Malayalam,ml-IN,Bilabial Geminate Stop,appam,അപ്പം,അപ്പം,TRUE,അപ്പം,TRUE,അപ്പം,TRUE,അപ്പം,TRUE,TRUE,TRUE
+86,Malayalam,ml-IN,Retroflex Geminate Stop,kettu,കെട്ട്,കെട്ടു,FALSE,കെട്ടു,FALSE,കെട്ടു,FALSE,കെട്ടു,FALSE,FALSE,FALSE
+87,Malayalam,ml-IN,Loanword,super,സൂപ്പർ,സൂപ്പർ,TRUE,സൂപ്പർ,TRUE,സൂപ്പർ,TRUE,സൂപ്പർ,TRUE,FALSE,TRUE
+88,Malayalam,ml-IN,Loanword,acting,ആക്ടിംഗ്,ആക്ടിംഗ്,TRUE,ആക്ടിംഗ്,TRUE,ആക്ടിംഗ്,TRUE,ആക്ടിംഗ്,TRUE,FALSE,TRUE
+89,Malayalam,ml-IN,YouTube Code-Mixed Term,dislike,ഡിസ്‌ലൈക്ക്,ഡിസ്ലൈക്ക്,FALSE,ഡിസ്ലൈക്ക്,FALSE,ഡിസ്ലൈക്ക്,FALSE,ഡിസ്ലൈക്ക്,FALSE,FALSE,FALSE
+90,Malayalam,ml-IN,Media Loanword,trailer,ട്രെയിലർ,ട്രെയിലർ,TRUE,ട്രെയിലർ,TRUE,ട്രെയിലർ,TRUE,ട്രെയിലർ,TRUE,FALSE,TRUE
+91,Hindi,hi-IN,Plural Copula Anusvara,hain,हैं,हैन,FALSE,हैन,FALSE,हैन,FALSE,हैन,FALSE,TRUE,TRUE
+92,Hindi,hi-IN,Singular Copula,hai,है,है,TRUE,हाई,FALSE,है,TRUE,है,TRUE,TRUE,TRUE
+93,Hindi,hi-IN,Postposition Vowel Nasalization,mein,में,मेन,FALSE,मेन,FALSE,में,TRUE,में,TRUE,TRUE,TRUE
+94,Hindi,hi-IN,Negative Particle Coda Nasalization,nahin,नहीं,नहीं,TRUE,नाहिन,FALSE,नाहिन,FALSE,नाहिन,FALSE,TRUE,TRUE
+95,Hindi,hi-IN,Interrogative Vowel Nasalisation (Formal/Informal),kyun,"['क्यों', 'क्यूं']",क्यून,FALSE,क्यून,FALSE,क्यून,FALSE,क्यून,FALSE,FALSE,FALSE
+96,Hindi,hi-IN,Optative Verb Nasalization,karein,करें,करें,TRUE,करें,TRUE,करें,TRUE,करें,TRUE,TRUE,TRUE
+97,Hindi,hi-IN,Polite Imperative Nasalization,aayein,आएं,आयें,FALSE,आयें,FALSE,आयें,FALSE,आयें,FALSE,FALSE,TRUE
+98,Hindi,hi-IN,Candrabindu Locative Adverb,yahan,यहाँ,यहन,FALSE,यहान,FALSE,यहान,FALSE,यहान,FALSE,FALSE,TRUE
+99,Hindi,hi-IN,Candrabindu Locative Adverb,vahan,वहाँ,वहन,FALSE,वहन,FALSE,वाहन,FALSE,वाहन,FALSE,FALSE,TRUE
+100,Hindi,hi-IN,Candrabindu Interrogative,kahan,कहाँ,कहन,FALSE,कहान,FALSE,कहान,FALSE,कहान,FALSE,FALSE,TRUE
+101,Hindi,hi-IN,Candrabindu Relative Adverb,jahan,जहाँ,जहां,FALSE,जहान,FALSE,जहान,FALSE,जहान,FALSE,TRUE,TRUE
+102,Hindi,hi-IN,Perso-Arabic Nuqta (z),zindagi,ज़िंदगी,जिंदगी,FALSE,ज़िंदगी,TRUE,ज़िंदगी,TRUE,ज़िंदगी,TRUE,FALSE,FALSE
+103,Hindi,hi-IN,Perso-Arabic Nuqta (z),zarurat,ज़रूरत,ज़रुरत,FALSE,जरूरत,FALSE,जरुरत,FALSE,जरुरत,FALSE,TRUE,TRUE
+104,Hindi,hi-IN,Perso-Arabic Nuqta (f),film,फ़िल्म,फिल्म,FALSE,फिल्म,FALSE,फिल्म,FALSE,फिल्म,FALSE,FALSE,FALSE
+105,Hindi,hi-IN,Perso-Arabic Nuqta (f),safal,सफ़ल,सफल,FALSE,सफल,FALSE,सफल,FALSE,सफल,FALSE,FALSE,FALSE
+106,Hindi,hi-IN,Perso-Arabic Nuqta (kh),khabar,ख़बर,खबर,FALSE,खबर,FALSE,खबर,FALSE,खबर,FALSE,FALSE,FALSE
+107,Hindi,hi-IN,Perso-Arabic Nuqta (kh),khuda,ख़ुदा,खुड़ा,FALSE,खुदा,FALSE,खुदा,FALSE,खुदा,FALSE,FALSE,FALSE
+108,Hindi,hi-IN,Perso-Arabic Nuqta (q),qanoon,क़ानून,क़ानून,TRUE,क़ानून,TRUE,क़ानून,TRUE,क़ानून,TRUE,TRUE,FALSE
+109,Hindi,hi-IN,Affricate Geminate Aspirate,accha,अच्छा,अच्चा,FALSE,अच्चा,FALSE,अच्छा,TRUE,अच्छा,TRUE,TRUE,TRUE
+110,Hindi,hi-IN,Spelling Variant Aspirate,achha,अच्छा,अछा,FALSE,अछा,FALSE,अछा,FALSE,अछा,FALSE,TRUE,TRUE
+111,Hindi,hi-IN,High-Frequency Adverb,bahut,बहुत,बहुत,TRUE,बहुत,TRUE,बहुत,TRUE,बहुत,TRUE,TRUE,TRUE
+112,Hindi,hi-IN,Spoken Lowering Vowel Variant,bohot,"['बहुत', 'बोहोत']",बोहोत,TRUE,बोहोट,FALSE,बोहोट,FALSE,बोहोट,FALSE,FALSE,FALSE
+113,Hindi,hi-IN,Everyday Courtesy,shukriya,शुक्रिया,शुक्रिया,TRUE,शुक्रिया,TRUE,शुक्रिया,TRUE,शुक्रिया,TRUE,TRUE,TRUE
+114,Hindi,hi-IN,Formal Thanks (dh/y),dhanyawad,धन्यवाद,धान्यवाद,FALSE,धन्यावाद,FALSE,धान्यवाद,FALSE,धान्यवाद,FALSE,TRUE,TRUE
+115,Hindi,hi-IN,Universal Greeting,namaste,नमस्ते,नमस्ते,TRUE,नमस्ते,TRUE,नमस्ते,TRUE,नमस्ते,TRUE,TRUE,TRUE
+116,Hindi,hi-IN,Formal Greeting,namaskar,नमस्कार,नमस्कार,TRUE,नमस्कर,FALSE,नमस्कार,TRUE,नमस्कार,TRUE,TRUE,TRUE
+117,Hindi,hi-IN,Honorific Second Person,aap,आप,एएपी,FALSE,आप,TRUE,आप,TRUE,आप,TRUE,TRUE,TRUE
+118,Hindi,hi-IN,Interrogative Pronoun,kaise,कैसे,कैसे,TRUE,कैसे,TRUE,कैसे,TRUE,कैसे,TRUE,TRUE,TRUE
+119,Hindi,hi-IN,Capital Toponym,dilli,दिल्ली,डिल्ली,FALSE,दिल्ली,TRUE,दिल्ली,TRUE,दिल्ली,TRUE,TRUE,TRUE
+120,Hindi,hi-IN,Major Toponym Anusvara,mumbai,मुंबई,मुम्बई,FALSE,मुंबई,TRUE,मुम्बई,FALSE,मुम्बई,FALSE,TRUE,FALSE
+121,Hindi,hi-IN,Aspirated Bilabial Stop (bh),bhai,भाई,भाई,TRUE,भाई,TRUE,भाई,TRUE,भाई,TRUE,FALSE,TRUE
+122,Hindi,hi-IN,Dental S-cluster Noun,dost,दोस्त,डोस्ट,FALSE,डॉस्ट,FALSE,डोस्ट,FALSE,डोस्ट,FALSE,TRUE,TRUE
+123,Hindi,hi-IN,Semivowel Cluster Noun,pyaar,प्यार,प्यार,TRUE,प्यार,TRUE,प्यार,TRUE,प्यार,TRUE,TRUE,TRUE
+124,Hindi,hi-IN,CDIAL *candrá- Etymon (Nasal),chand,चाँद,चंद,FALSE,चंद,FALSE,चंद,FALSE,चंद,FALSE,FALSE,FALSE
+125,Hindi,hi-IN,CDIAL *dánta- Etymon (Nasal),dant,दांत,डांट,FALSE,डांट,FALSE,डांट,FALSE,डांट,FALSE,FALSE,FALSE
+126,Hindi,hi-IN,CDIAL *akṣí- Etymon (Nasal),aankh,आंख,आंख,TRUE,आँख,FALSE,आंख,TRUE,आंख,TRUE,FALSE,TRUE
+127,Hindi,hi-IN,CDIAL *grā́ma- Etymon (Nasal),gaav,गाँव,गाव,FALSE,गाव,FALSE,गाव,FALSE,गाव,FALSE,TRUE,FALSE
+128,Hindi,hi-IN,CDIAL *pāda- Etymon (Nasal),paav,पाँव,पाव,FALSE,पाव,FALSE,पाव,FALSE,पाव,FALSE,FALSE,FALSE
+129,Hindi,hi-IN,CDIAL *rā́tri- Etymon,raat,रात,रात,TRUE,रात,TRUE,रात,TRUE,रात,TRUE,TRUE,TRUE
+130,Hindi,hi-IN,CDIAL *gṛhá- Etymon,ghar,घर,घर,TRUE,घर,TRUE,घर,TRUE,घर,TRUE,TRUE,TRUE
+131,Bengali,bn-IN,Iconic Bengali Vowel-Rounded Greeting,nomoshkar,নমস্কার,নমস্কার,TRUE,নমস্কার,TRUE,নমস্কার,TRUE,নমস্কার,TRUE,TRUE,TRUE
+132,Bengali,bn-IN,Pan-Indic Spelling Robustness,namaskar,নমস্কার,নমস্কার,TRUE,নামাসকর,FALSE,নমস্কার,TRUE,নমস্কার,TRUE,TRUE,TRUE
+133,Bengali,bn-IN,Inherent Vowel Shift (shonar bangla),shonar,সোনার,শোনার,FALSE,শোনার,FALSE,শোনার,FALSE,শোনার,FALSE,FALSE,FALSE
+134,Bengali,bn-IN,Affectionate Verb (Native sh / তালব্য শ),bhalobashi,ভালোবাসি,ভালবাসী,FALSE,ভালোবাসী,FALSE,ভালোবাসী,FALSE,ভালোবাসী,FALSE,FALSE,FALSE
+135,Bengali,bn-IN,Colloquial Sibilant Variant (s -> sh),bhalobasi,ভালোবাসি,ভালবাসী,FALSE,ভালোবাসী,FALSE,ভালোবাসী,FALSE,ভালোবাসী,FALSE,TRUE,FALSE
+136,Bengali,bn-IN,Honorific Present Copula,achhen,আছেন,আছেন,TRUE,আছেন,TRUE,আছেন,TRUE,আছেন,TRUE,TRUE,TRUE
+137,Bengali,bn-IN,Interrogative (/o/ Vowel),kemon,কেমন,কেমন,TRUE,কেমন,TRUE,কেমন,TRUE,কেমন,TRUE,TRUE,TRUE
+138,Bengali,bn-IN,Major Toponym,kolkata,কলকাতা,কলকাতা,TRUE,কলকাটা,FALSE,কলকাতা,TRUE,কলকাতা,TRUE,TRUE,TRUE
+139,Bengali,bn-IN,Language Endonym,bangla,বাংলা,বাংলা,TRUE,বাঙ্গলা,FALSE,বাংলা,TRUE,বাংলা,TRUE,TRUE,TRUE
+140,Bengali,bn-IN,Iconic Named Entity (Robindronath),rabindranath,রবীন্দ্রনাথ,রবীন্দ্রনাথ,TRUE,রবীন্দ্রনাথ,TRUE,রবীন্দ্রনাথ,TRUE,রবীন্দ্রনাথ,TRUE,TRUE,TRUE
+141,Bengali,bn-IN,Bengali Inherent Vowel /o/ Thanks (Dhonyobaad),dhonnobad,ধন্যবাদ,ধন্যবাদ,TRUE,ধন্যবাদ,TRUE,ধন্যবাদ,TRUE,ধন্যবাদ,TRUE,TRUE,TRUE
+142,Bengali,bn-IN,Collective Pronoun,shobai,সবাই,শোবাই,FALSE,শোবাই,FALSE,শোবাই,FALSE,শোবাই,FALSE,FALSE,TRUE
+143,Bengali,bn-IN,Temporal Adverb,ekhon,এখন,এখন,TRUE,এখন,TRUE,এখন,TRUE,এখন,TRUE,TRUE,TRUE
+144,Bengali,bn-IN,Compound Temporal Adverb,protidin,প্রতিদিন,প্রতিদিন,TRUE,প্রতিদিন,TRUE,প্রতিদিন,TRUE,প্রতিদিন,TRUE,TRUE,TRUE
+145,Bengali,bn-IN,Sibilant Cluster Noun,shobdo,শব্দ,শব্দ,TRUE,শব্দ,TRUE,শব্দ,TRUE,শব্দ,TRUE,TRUE,TRUE
+146,Bengali,bn-IN,Inherent Vowel Quantifier,onek,অনেক,অনেক,TRUE,অনেক,TRUE,অনেক,TRUE,অনেক,TRUE,TRUE,TRUE
+147,Bengali,bn-IN,CDIAL Root (Candrabindu Nasalization),chand,চাঁদ,চাঁদ,TRUE,চাঁদ,TRUE,চাঁদ,TRUE,চাঁদ,TRUE,TRUE,TRUE
+148,Bengali,bn-IN,CDIAL *agní- Root (a/aa Initial),agun,আগুন,আগুন,TRUE,আগুন,TRUE,আগুন,TRUE,আগুন,TRUE,TRUE,TRUE
+149,Bengali,bn-IN,CDIAL *dūgdha- Root,dudh,দুধ,দুধ,TRUE,দুধ,TRUE,দুধ,TRUE,দুধ,TRUE,TRUE,TRUE
+150,Bengali,bn-IN,Common Adjective,bhalo,ভালো,ভালো,TRUE,ভালো,TRUE,ভালো,TRUE,ভালো,TRUE,TRUE,TRUE
+151,Telugu,te-IN,Aspirated Stop + Iconic Name,baahubali,బాహుబలి,బాహుబలి,TRUE,బాహుబలి,TRUE,బాహుబలి,TRUE,బాహుబలి,TRUE,TRUE,TRUE
+152,Telugu,te-IN,Conversational Stative Verb,bagundi,బాగుంది,బాగుంది,TRUE,బాగుంది,TRUE,బాగుంది,TRUE,బాగుంది,TRUE,TRUE,TRUE
+153,Telugu,te-IN,Formal Greeting,namaskaram,నమస్కారం,నమస్కారం,TRUE,నమస్కారం,TRUE,నమస్కారం,TRUE,నమస్కారం,TRUE,TRUE,TRUE
+154,Telugu,te-IN,Short Dravidian /e/ Interrogative,ela,ఎలా,ఎలా,TRUE,ఎలా,TRUE,ఎలా,TRUE,ఎలా,TRUE,FALSE,TRUE
+155,Telugu,te-IN,Honorific Present Verb,unnaru,ఉన్నారు,ఉన్నారు,TRUE,ఉన్నారు,TRUE,ఉన్నారు,TRUE,ఉన్నారు,TRUE,TRUE,TRUE
+156,Telugu,te-IN,Formal Plural Thanks,dhanyavaadalu,ధన్యవాదాలు,ధన్యవాదలు,FALSE,ధన్యవాదలు,FALSE,ధన్యవాదలు,FALSE,ధన్యవాదలు,FALSE,TRUE,TRUE
+157,Telugu,te-IN,Major Capital Toponym,hyderabad,హైదరాబాద్,హైదరాబాద్,TRUE,హైదరాబాద్,TRUE,హైదరాబాద్,TRUE,హైదరాబాద్,TRUE,FALSE,TRUE
+158,Telugu,te-IN,State Endonym (ndhr Cluster),andhra,ఆంధ్ర,ఆంధ్ర,TRUE,ఆంధ్రా,FALSE,ఆంధ్ర,TRUE,ఆంధ్ర,TRUE,TRUE,TRUE
+159,Telugu,te-IN,Language Endonym,telugu,తెలుగు,తెలుగు,TRUE,తెలుగు,TRUE,తెలుగు,TRUE,తెలుగు,TRUE,TRUE,TRUE
+160,Telugu,te-IN,Polite Imperative Verb,cheppandi,చెప్పండి,చెప్పండి,TRUE,చెప్పండి,TRUE,చెప్పండి,TRUE,చెప్పండి,TRUE,TRUE,TRUE
+161,Telugu,te-IN,Polite Imperative Verb,choodandi,చూడండి,చూడండి,TRUE,చూడండి,TRUE,చూడండి,TRUE,చూడండి,TRUE,TRUE,TRUE
+162,Telugu,te-IN,Optative / Modal Verb,raavali,రావాలి,రావలి,FALSE,రావలి,FALSE,రావళి,FALSE,రావళి,FALSE,FALSE,TRUE
+163,Telugu,te-IN,Dravidian Common Adjective,manchi,మంచి,మంచి,TRUE,మంచి,TRUE,మంచి,TRUE,మంచి,TRUE,TRUE,TRUE
+164,Telugu,te-IN,Interrogative Pronoun,evaru,ఎవరు,ఎవరు,TRUE,ఎవరు,TRUE,ఎవరు,TRUE,ఎవరు,TRUE,FALSE,TRUE
+165,Telugu,te-IN,Temporal Adverb,ippudu,ఇప్పుడు,ఇప్పుడు,TRUE,ఇప్పుడు,TRUE,ఇప్పుడు,TRUE,ఇప్పుడు,TRUE,TRUE,TRUE
+166,Telugu,te-IN,Temporal Adverb,appudu,అప్పుడు,అప్పుడు,TRUE,అప్పుడు,TRUE,అప్పుడు,TRUE,అప్పుడు,TRUE,TRUE,TRUE
+167,Telugu,te-IN,Abstract Noun,prema,ప్రేమ,ప్రేమ,TRUE,ప్రేమ,TRUE,ప్రేమ,TRUE,ప్రేమ,TRUE,TRUE,TRUE
+168,Telugu,te-IN,Media Loanword,cinema,సినిమా,సినిమా,TRUE,సినిమా,TRUE,సినిమా,TRUE,సినిమా,TRUE,TRUE,TRUE
+169,Telugu,te-IN,Modal Verb,kaavali,కావాలి,కావలి,FALSE,కావలి,FALSE,కావలి,FALSE,కావలి,FALSE,FALSE,FALSE
+170,Telugu,te-IN,Affirmative Particle,avunu,అవును,అవును,TRUE,అవును,TRUE,అవును,TRUE,అవును,TRUE,TRUE,TRUE
+171,Kannada,kn-IN,Iconic Film / Noun,kantara,ಕಾಂತಾರ,ಕಂತರ,FALSE,ಕಾಂತಾರಾ,FALSE,ಕಾಂತರ,FALSE,ಕಾಂತರ,FALSE,FALSE,TRUE
+172,Kannada,kn-IN,Standard Greeting,namaskara,ನಮಸ್ಕಾರ,ನಮಸ್ಕಾರ,TRUE,ನಮಸ್ಕಾರ,TRUE,ನಮಸ್ಕಾರ,TRUE,ನಮಸ್ಕಾರ,TRUE,TRUE,TRUE
+173,Kannada,kn-IN,Conversational Stative Verb,chennagide,ಚೆನ್ನಾಗಿದೆ,ಚೆನ್ನಾಗಿದೆ,TRUE,ಚೆನ್ನಾಗಿದೆ,TRUE,ಚೆನ್ನಾಗಿದೆ,TRUE,ಚೆನ್ನಾಗಿದೆ,TRUE,TRUE,TRUE
+174,Kannada,kn-IN,Honorific Inquiry,hegiddira,ಹೇಗಿದ್ದೀರಾ,ಹೇಗಿದ್ದಿರ,FALSE,ಹೇಗಿದ್ದೀರ,FALSE,ಹೇಗಿದ್ದೀರ,FALSE,ಹೇಗಿದ್ದೀರ,FALSE,TRUE,TRUE
+175,Kannada,kn-IN,Formal Thanks,dhanyavada,ಧನ್ಯವಾದ,ಧನ್ಯವಾದ,TRUE,ಧನ್ಯವಾದ,TRUE,ಧನ್ಯವಾದ,TRUE,ಧನ್ಯವಾದ,TRUE,TRUE,TRUE
+176,Kannada,kn-IN,Major Capital Toponym,bengaluru,ಬೆಂಗಳೂರು,ಬೆಂಗಳೂರು,TRUE,ಬೆಂಗಳೂರು,TRUE,ಬೆಂಗಳೂರು,TRUE,ಬೆಂಗಳೂರು,TRUE,TRUE,TRUE
+177,Kannada,kn-IN,State Endonym,karnataka,ಕರ್ನಾಟಕ,ಕರ್ನಾಟಕ,TRUE,ಕರ್ನಾಟಕ,TRUE,ಕರ್ನಾಟಕ,TRUE,ಕರ್ನಾಟಕ,TRUE,TRUE,TRUE
+178,Kannada,kn-IN,Language Endonym,kannada,ಕನ್ನಡ,ಕನ್ನಡ,TRUE,ಕನ್ನಡ,TRUE,ಕನ್ನಡ,TRUE,ಕನ್ನಡ,TRUE,TRUE,TRUE
+179,Kannada,kn-IN,Common Adverb / Much,tumba,"['ತುಂಬಾ', 'ಟುಂಬಾ']",ತುಂಬ,FALSE,ತುಂಬಾ,TRUE,ತುಂಬಾ,TRUE,ತುಂಬಾ,TRUE,FALSE,TRUE
+180,Kannada,kn-IN,Dravidian Food / Meal Noun,oota,ಊಟ,ಊಟ,TRUE,ಓಟ,FALSE,ಓಟ,FALSE,ಓಟ,FALSE,TRUE,TRUE
+181,Kannada,kn-IN,Modal Verb,beku,ಬೇಕು,ಬೇಕು,TRUE,ಬೇಕು,TRUE,ಬೇಕು,TRUE,ಬೇಕು,TRUE,TRUE,TRUE
+182,Kannada,kn-IN,Negative Modal Verb,beda,ಬೇಡ,ಬೆಡಾ,FALSE,ಬೇಡಾ,FALSE,ಬೇಡ,TRUE,ಬೇಡ,TRUE,TRUE,TRUE
+183,Kannada,kn-IN,Interrogative Pronoun,yaru,"['ಯಾರು', 'ಯರು']",ಯಾರು,TRUE,ಯಾರು,TRUE,ಯಾರು,TRUE,ಯಾರು,TRUE,TRUE,TRUE
+184,Kannada,kn-IN,Temporal Adverb,ivattu,ಇವತ್ತು,ಇವತ್ತು,TRUE,ಇವತ್ತು,TRUE,ಇವತ್ತು,TRUE,ಇವತ್ತು,TRUE,FALSE,TRUE
+185,Kannada,kn-IN,Abstract Noun,preethi,ಪ್ರೀತಿ,ಪ್ರೀತಿ,TRUE,ಪ್ರೀತಿ,TRUE,ಪ್ರೀತಿ,TRUE,ಪ್ರೀತಿ,TRUE,TRUE,TRUE
+186,Gujarati,gu-IN,Iconic Greeting,kemcho,"['કેમ છો', 'કેમછો']",કેમચો,FALSE,કેમચો,FALSE,કેમચો,FALSE,કેમચો,FALSE,FALSE,FALSE
+187,Gujarati,gu-IN,Copula Verb,chhe,છે,છે,TRUE,છે,TRUE,છે,TRUE,છે,TRUE,FALSE,TRUE
+188,Gujarati,gu-IN,Dative Pronoun,tamne,તમને,તમને,TRUE,તમને,TRUE,તમને,TRUE,તમને,TRUE,TRUE,TRUE
+189,Gujarati,gu-IN,Spoken Colloquial Response,majama,મજામાં,મજમાં,FALSE,મજામાં,TRUE,મજામાં,TRUE,મજામાં,TRUE,FALSE,TRUE
+190,Gujarati,gu-IN,Formal Thanks,aabhar,આભાર,આભાર,TRUE,આભાર,TRUE,આભાર,TRUE,આભાર,TRUE,TRUE,TRUE
+191,Gujarati,gu-IN,Authentic Vernacular Endonym,amdavad,અમદાવાદ,અમદાવાદ,TRUE,અમદાવાદ,TRUE,અમદાવાદ,TRUE,અમદાવાદ,TRUE,FALSE,TRUE
+192,Gujarati,gu-IN,State Endonym,gujarat,ગુજરાત,ગુજરાત,TRUE,ગુજરાત,TRUE,ગુજરાત,TRUE,ગુજરાત,TRUE,TRUE,TRUE
+193,Gujarati,gu-IN,Language Endonym,gujarati,ગુજરાતી,ગુજરાતી,TRUE,ગુજરાતી,TRUE,ગુજરાતી,TRUE,ગુજરાતી,TRUE,TRUE,TRUE
+194,Gujarati,gu-IN,Everyday Adjective,saras,સરસ,સરસ,TRUE,સરસ,TRUE,સરસ,TRUE,સરસ,TRUE,TRUE,TRUE
+195,Gujarati,gu-IN,Anusvara Interrogative,su,શું,સુ,FALSE,સુ,FALSE,સુ,FALSE,સુ,FALSE,FALSE,FALSE
+196,Gujarati,gu-IN,Aspirated Quantifier,ghano,ઘણો,ઘણો,TRUE,ઘણો,TRUE,ઘણો,TRUE,ઘણો,TRUE,FALSE,TRUE
+197,Gujarati,gu-IN,Common Noun,dost,દોસ્ત,ડોસ્ટ,FALSE,ડોસ્ટ,FALSE,ડોસ્ટ,FALSE,ડોસ્ટ,FALSE,TRUE,TRUE
+198,Gujarati,gu-IN,CDIAL Root,chand,ચાંદ,ચાંદ,TRUE,ચંદ,FALSE,ચાંદ,TRUE,ચાંદ,TRUE,TRUE,TRUE
+199,Gujarati,gu-IN,CDIAL Root,dudh,દૂધ,દુધ,FALSE,દૂધ,TRUE,દૂધ,TRUE,દૂધ,TRUE,TRUE,TRUE
+200,Gujarati,gu-IN,CDIAL *grā́ma- Root,gam,ગામ,ગામ,TRUE,ગામ,TRUE,ગેમ,FALSE,ગેમ,FALSE,FALSE,TRUE
+201,Marathi,mr-IN,Formal Greeting,namaskar,नमस्कार,नमस्कार,TRUE,नमस्कार,TRUE,नमस्कार,TRUE,नमस्कार,TRUE,TRUE,TRUE
+202,Marathi,mr-IN,Retroflex Lateral Flap (ळ),dola,डोळा,डोला,FALSE,डोला,FALSE,डोला,FALSE,डोला,FALSE,TRUE,TRUE
+203,Marathi,mr-IN,Flap Day Name (ळ),mangalwar,मंगळवार,मंगलवार,FALSE,मंगळवार,TRUE,मंगळवार,TRUE,मंगळवार,TRUE,FALSE,FALSE
+204,Marathi,mr-IN,Plural Honorific Copula,ahet,आहेत,अहेत,FALSE,अहेत,FALSE,अहेत,FALSE,अहेत,FALSE,TRUE,TRUE
+205,Marathi,mr-IN,Interrogative Pronoun,kase,कसे,कसे,TRUE,कसे,TRUE,कासे,FALSE,कासे,FALSE,TRUE,TRUE
+206,Marathi,mr-IN,Formal Thanks,dhanyawad,धन्यवाद,धान्यवाड,FALSE,धान्यावाद,FALSE,धान्यवाड,FALSE,धान्यवाड,FALSE,TRUE,TRUE
+207,Marathi,mr-IN,Capital Toponym,mumbai,मुंबई,मुंबई,TRUE,मुंबई,TRUE,मुंबई,TRUE,मुंबई,TRUE,TRUE,TRUE
+208,Marathi,mr-IN,Major Toponym,pune,पुणे,पुणे,TRUE,पुणे,TRUE,पुणे,TRUE,पुणे,TRUE,TRUE,TRUE
+209,Marathi,mr-IN,State Endonym,maharashtra,महाराष्ट्र,महाराष्ट्र,TRUE,महाराष्ट्र,TRUE,महाराष्ट्र,TRUE,महाराष्ट्र,TRUE,TRUE,TRUE
+210,Marathi,mr-IN,Language Endonym (Flap ळ),marathi,मराठी,मराठी,TRUE,मराठी,TRUE,मराठी,TRUE,मराठी,TRUE,TRUE,TRUE
+211,Marathi,mr-IN,Common Approval Adjective,chhan,छान,छान,TRUE,छान,TRUE,छान,TRUE,छान,TRUE,TRUE,TRUE
+212,Marathi,mr-IN,Interrogative Pronoun,kay,काय,काय,TRUE,काय,TRUE,काय,TRUE,काय,TRUE,FALSE,TRUE
+213,Marathi,mr-IN,CDIAL *candrá- Tadbhava Root,chand,"['चांद', 'चंद्र']",चांद,TRUE,चांद,TRUE,चांद,TRUE,चांद,TRUE,TRUE,FALSE
+214,Marathi,mr-IN,CDIAL Root,dudh,दूध,दुध,FALSE,दुध,FALSE,दूध,TRUE,दूध,TRUE,TRUE,TRUE
+215,Marathi,mr-IN,CDIAL *grā́ma- Root,gav,गाव,गाव,TRUE,गाव,TRUE,गाव,TRUE,गाव,TRUE,TRUE,TRUE
+216,Gujarati,gu-IN,Major Gujarati City Variant (Ahmedabad),ahmedabad,અમદાવાદ,અમદાવાદ,TRUE,અમદાવાદ,TRUE,અમદાવાદ,TRUE,અમદાવાદ,TRUE,FALSE,TRUE
